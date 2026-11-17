@@ -10,9 +10,20 @@ Matching Client and SelfHost setup, Play Outlands file updates, private player a
 | New installation | Use the [current complete download](#current-download), extract it outside the game folder and follow its included Client or SelfHost instructions. |
 | Existing matching client | Connect your approved Tailscale access, close the game and launcher, then use **Play Outlands**. Hosted play needs maintainer-approved access and a private host profile; a download does not grant access. |
 | Independent host | Review [SelfHost setup](SELF-HOSTING.md) and use the matching package, policy and your own private settings. |
-| Current status | Host-tool checks and backend recovery rehearsals are documented below. Fresh Windows installation and a shared two-player Ground Zero acceptance run remain separate, pending checks. |
+| Current status | [Shared-host session checks](SHARED-HOST-STATUS.md): two-player SPT activity and automatic CPU priority verified; owner reported good gameplay. Fresh Windows installation, the specific Ground Zero extraction/save sequence and candidate acceptance remain separate. |
 
 The detailed release notes below distinguish the complete download, frozen gameplay payload and updater versions. Start with the current download rather than an older archive from the history.
+
+## Hosted play and resource priority — November 16, 2026
+
+A real two-player session confirmed player detection and automatic CPU priority
+for both the SPT backend and Fika headless container. Raid telemetry reported two
+players and a connected headless host in raid. The owner reported that SPT and
+BO2 both played very well. [Read the dated results and remaining checks](SHARED-HOST-STATUS.md).
+
+The shared-host governor is maintained separately; it is not added to the stable
+Client/SelfHost ZIP by this documentation update. This session does not complete
+the specific fresh-install, candidate, extraction/save or second-raid checklist.
 
 ## Reviewed source updates — November 16, 2026
 
