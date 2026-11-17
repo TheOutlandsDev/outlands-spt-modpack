@@ -1,0 +1,1914 @@
+{
+  "schemaVersion": 1,
+  "packageId": "outlands-client-pack",
+  "packageVersion": "2026.10.24.3",
+  "curatedAtUtc": "2026-10-25T03:43:21.798381+00:00",
+  "selection": {
+    "pluginRoot": "BepInEx/plugins",
+    "excludedRoots": [
+      "codexdiagnostics",
+      "fika",
+      "fikadynamicai",
+      "spt"
+    ],
+    "excludedExtensions": [
+      ".pdb"
+    ],
+    "personalBepInExConfigIncluded": false,
+    "modLocalGameplayConfigIncluded": true
+  },
+  "managedFiles": [
+    {
+      "path": "BepInEx/plugins/BackdoorBanditClient/DoorBreach.dll",
+      "size": 41984,
+      "sha256": "ac47c445be34d4cc389a8b3aaaf537a19055e264795e0d91fbb9b7b7c27b6c90"
+    },
+    {
+      "path": "BepInEx/plugins/BackdoorBanditClient/audio/Beep.mp3",
+      "size": 2612,
+      "sha256": "2a1bc0b00606c41e27d014a3e48cd587ce3c3df6db18692816b0fc7c224038d1"
+    },
+    {
+      "path": "BepInEx/plugins/BackdoorBanditClient/audio/FinalBeepTone.mp3",
+      "size": 22320,
+      "sha256": "7a436a0b0c5484f14d42fddd878ba6f687d14b0d3de78f80da84f8d269793356"
+    },
+    {
+      "path": "BepInEx/plugins/BetterBackpacks.dll",
+      "size": 10240,
+      "sha256": "6ce71079ae7784708df9865227eea8054367cae6a9c36198dc632103b71385a7"
+    },
+    {
+      "path": "BepInEx/plugins/BetterThermalNightVision/BetterThermalNightVision.dll",
+      "size": 20480,
+      "sha256": "fab82dc3b79927e742fe9941ae2d7108598422ea158dad085e07b26b2410e1cf"
+    },
+    {
+      "path": "BepInEx/plugins/BetterThermalNightVision/ColorRamp.png",
+      "size": 883,
+      "sha256": "1e391ef23bbcedffc96096b1fe6599ab32e3c4a6719b29ed10a3ee2c5cc1c365"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-BigBrain.dll",
+      "size": 43008,
+      "sha256": "958b6e228e23cdcb5654731df2504e5c1982371e087fe25ce875e29ad864e58e"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/DrakiaXYZ-Waypoints.dll",
+      "size": 29696,
+      "sha256": "7a600d2e1b54496b4f244b4a96f2c0ef243d76abe93bc7bc33f47f0b60a8c060"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/LICENSE",
+      "size": 1088,
+      "sha256": "c90210b69c3102af897f57b150ecb0e51a4863c823af3634a5954e0e725f77a9"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/bigmap-navmesh.bundle",
+      "size": 3436848,
+      "sha256": "bb8b9a4e3969090ace95207bcb18a1fca2e7c7b61de30ed8d57478ed68c22e36"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/factory4-navmesh.bundle",
+      "size": 369289,
+      "sha256": "07bc184f68ad9b2b7694056379587c698e715f1a70a3e4184776d29244a4eeab"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/interchange-navmesh.bundle",
+      "size": 3955458,
+      "sha256": "1c3bdb72ed339583717c868b0ba3f95b785e008c59ce5b516b1130e928982d3e"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/laboratory-navmesh.bundle",
+      "size": 501619,
+      "sha256": "b751ee23c388a13c0e304e2c11faa61cbf010527e09ec5ca5d9d1903533c6584"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/labyrinth-navmesh.bundle",
+      "size": 81850,
+      "sha256": "6fb3c59efeb5958e4e5b01225d2bbf3321528aacb0de861de3f5eabe888ed8bc"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/lighthouse-navmesh.bundle",
+      "size": 11274734,
+      "sha256": "e3d9e2dcaf4ac91c5a2aa30ba2829628cd18fe2d2bbf46cc35a7eb08eda86d79"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/rezervbase-navmesh.bundle",
+      "size": 2667864,
+      "sha256": "d7ef5400d7f0b849e50f0b8b49a99cc3760aee96f2d5abc775c89d101605c7cd"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/sandbox-navmesh.bundle",
+      "size": 1342236,
+      "sha256": "8c5f2ccdb64243d90235bf92792c5c55dfb5b3a703c9dfaab8d769b97fa1a407"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/shoreline-navmesh.bundle",
+      "size": 11917446,
+      "sha256": "bb3344be2958ffb43a4d5aac25eb1bb773e7c8044131032803630d2f7aa4c5c5"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/tarkovstreets-navmesh.bundle",
+      "size": 4345000,
+      "sha256": "4a197eadcf6a983a6d11103b3f9f6b4e9109bdc98dab8de1a11cf64ddad44e52"
+    },
+    {
+      "path": "BepInEx/plugins/DrakiaXYZ-Waypoints/navmesh/woods-navmesh.bundle",
+      "size": 10436051,
+      "sha256": "1141b4b1f65f19795dbbc1b9f94e00f1386da9c4bcd286300f96b196533ab928"
+    },
+    {
+      "path": "BepInEx/plugins/Kat.FastSellInFlea.dll",
+      "size": 26624,
+      "sha256": "a8529e14fbaba5b80b67f29372d3eed68fbb5ec14037e8b6de781be02f2cc0dc"
+    },
+    {
+      "path": "BepInEx/plugins/MadManBeavis-NarcoNet/NarcoNet.UI.dll",
+      "size": 35840,
+      "sha256": "af6849277230dfc4c703a65346c1e1805132d0ac979711d281e916b1a4a29c73"
+    },
+    {
+      "path": "BepInEx/plugins/MadManBeavis-NarcoNet/NarcoNet.Utilities.dll",
+      "size": 13824,
+      "sha256": "c091f21d08c3a47f00d04a7c87c0cc98de3f6f76352583ba890cd7a38b2ee463"
+    },
+    {
+      "path": "BepInEx/plugins/MadManBeavis-NarcoNet/NarcoNet.dll",
+      "size": 86528,
+      "sha256": "2704da21cc9945804ee9b974e0140bf021204b9afe054a96efa39cf3f9d2ed17"
+    },
+    {
+      "path": "BepInEx/plugins/MergeConsumables/LICENSE.md",
+      "size": 18000,
+      "sha256": "067399f19edd5cd143532d0a9c8cdc6bd945e093ce0c887c7dc805638cfb8964"
+    },
+    {
+      "path": "BepInEx/plugins/MergeConsumables/MergeConsumables.dll",
+      "size": 20480,
+      "sha256": "46bfbe28311112d670d4ce15b0bf15ccec5164be2508c19afb76e177064a0b4e"
+    },
+    {
+      "path": "BepInEx/plugins/MoreBotsAPI/MoreBotsPlugin.dll",
+      "size": 46080,
+      "sha256": "6f8792812b745f1c3ee0b216059e934c7987c136940d89887774ed64df192ee6"
+    },
+    {
+      "path": "BepInEx/plugins/MortarStrikes.dll",
+      "size": 54784,
+      "sha256": "e595700de7a4c072b90eed7428410f09432bbaba56581fc48fc3767a508a8ea2"
+    },
+    {
+      "path": "BepInEx/plugins/MortarStrikes/config.json",
+      "size": 2313,
+      "sha256": "963ee57b8bbca9040980611622f7ab3ba082da98742655b6f5e3871239c55107"
+    },
+    {
+      "path": "BepInEx/plugins/OldTarkovMovement.dll",
+      "size": 32768,
+      "sha256": "1d6aab9e247dd95a2c424d9599ebb0eb0f98356a508f73d8a242ba3df712ce7b"
+    },
+    {
+      "path": "BepInEx/plugins/OrionsMods/LevelEnduranceAndStrength/LICENSE",
+      "size": 1081,
+      "sha256": "b588e8027675321fc92ac10face4aeec05db4f2739935c07954a259f777cdd76"
+    },
+    {
+      "path": "BepInEx/plugins/OrionsMods/LevelEnduranceAndStrength/LevelEnduranceAndStrength.dll",
+      "size": 18432,
+      "sha256": "9ee0c3e93276d15868e6499199c2d1eeca770ab463f0df771498a27e3f57efdb"
+    },
+    {
+      "path": "BepInEx/plugins/OutlandsRemoteQuests/Outlands.RemoteQuests.dll",
+      "size": 22016,
+      "sha256": "caf78aad59af455cd768c85275e32f55ce073c9c67d400aed4f93894f5cbcd7a"
+    },
+    {
+      "path": "BepInEx/plugins/RZEssentialsClient.dll",
+      "size": 12800,
+      "sha256": "9fa1de745b8e1fdcc36b0b6b9f2d919f7f045f44059c129e70ce6760573e18d9"
+    },
+    {
+      "path": "BepInEx/plugins/RaiRai.ColorConverterAPI.dll",
+      "size": 9728,
+      "sha256": "915a9f8a1baab3f13a51f3d1cc6f0bf6a3a40241e39245a00e4cb48994563afb"
+    },
+    {
+      "path": "BepInEx/plugins/ReduceFakeInteriorShadow.dll",
+      "size": 9216,
+      "sha256": "e9c647e3fbb38e8af7a5750eec82cab0da6e7308e419928471354dea5d31b460"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/BotTypes.json",
+      "size": 7542,
+      "sha256": "6cdf16090bbf91de4b621e30d1ebe70933899211448ee5d2209e3ee4c1669941"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/CoreOverrides.json",
+      "size": 595,
+      "sha256": "250b187a41df901ecf4a87e34aa4a2813fdb68fb5391447ca67df794058eee04"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Basmach.json",
+      "size": 145105,
+      "sha256": "7eb17b56080b2239b83c9ad57d32878b0776ccb5a09fc7e03b209305787825db"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Bear.json",
+      "size": 141669,
+      "sha256": "c7d162f2c1cea963ba7328eb50d6a263a409fe8ea795d9abe1e4db4fe996e256"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/BigPipe.json",
+      "size": 142366,
+      "sha256": "0cc9317b6ae167c92d50e8396ad1ec0b608e73022c622a2bb8394f6bbdc9247c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/BirdEye.json",
+      "size": 145226,
+      "sha256": "e0f5d351252a69bf1d22bed13060b0471d02d86669ac5d05d4537c2337a3be05"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Bloodhound.json",
+      "size": 141735,
+      "sha256": "0dc1dac168227716d00cb333ed09a01b148f7479c9bc2251dcdd05fe29b07412"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Crazy Scav Event.json",
+      "size": 144833,
+      "sha256": "1cf984ea06171345ddcf14c77a9bf99ba1c58a78e05a3f1c3a8200de913dc5d4"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Cultist Priest.json",
+      "size": 141687,
+      "sha256": "676b195b75fd084f6d0ae5daf1a903d8ca23f2600949198ed25525c20f533920"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Cultist.json",
+      "size": 141641,
+      "sha256": "75f14f684519c01787fa84d3f0684b6c4040a36f8a435dbbde127e88af1a1fa4"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Assault.json",
+      "size": 145249,
+      "sha256": "2814e67da112150c7441d994e6c4efa676024ff74cdb74b54ebcfaa7c089d550"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Scout.json",
+      "size": 145241,
+      "sha256": "095ca7089283f796a546321ac3a17fef21b3ee7a32299ad3e1831707280cdd60"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Security.json",
+      "size": 145243,
+      "sha256": "bd14cc124032e5685ba8eec8f98146ecf93024584140ef804194b78ca3104a79"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Snipe.json",
+      "size": 144905,
+      "sha256": "fcda853f8e4476705bb77faf43784c238949c46eb1864894737099cddee97be0"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar.json",
+      "size": 145200,
+      "sha256": "39c8fc08058f8af1146879ee00cafd547c5e0b946341fbe0f06e16f936620481"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gus.json",
+      "size": 145101,
+      "sha256": "9b5d55c95365e8c8733fd14ed350dda712ef32ea915547ebe018d95c092f4119"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kaban Guard.json",
+      "size": 145103,
+      "sha256": "5170bf2d2c420be578b19f76bd26047e307c853880f8dc26de3c0d579ba33158"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kaban Sniper.json",
+      "size": 145186,
+      "sha256": "b5c029ac83e91dd0abb0f512d83e46476eeb5b626f3a24e1e779fd76394f792a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kaban.json",
+      "size": 145101,
+      "sha256": "da2a8e601abb2b0276e5a8a80b20e5a6f8b3d7824f03111fb336cf6c4837c815"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Killa.json",
+      "size": 145198,
+      "sha256": "d3b7d22353dfe2a6a6a6def095e6b12683643272d7409eaf47b67b0189e2ebc2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Knight.json",
+      "size": 144628,
+      "sha256": "80c4874e4e64c5b3f3d191cea353dbae9c6a5753dde9be1be4d4ead2d7c6b77e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kollantay Assault.json",
+      "size": 145256,
+      "sha256": "3e4c8c30a805d74d49c7ba7f904893871530214eefaa3d8c6f4445c5ac31bff2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kollantay Security.json",
+      "size": 145254,
+      "sha256": "4b32a850c20aa122adeac38624790ba34c556c13ca97b0316d1eaace7369a075"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kollontay.json",
+      "size": 145093,
+      "sha256": "5d2147deb8ad12a02a5fcd7f6ae64779de288ccc38fabffec22ebd681ea5e91a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Partisan.json",
+      "size": 145324,
+      "sha256": "a0ed78e43631dd0129cb656c5751e34dee0f44c1f3542dc22d84a403225917aa"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Autorifleman.json",
+      "size": 175309,
+      "sha256": "6c35d5eae47fe660145ffe1a63b082954dc729d439ab98b3211b2c52ee94b5df"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Grenadier.json",
+      "size": 175303,
+      "sha256": "a672aebfd06f2f8b01ea1db62ca63fad87dcf6fae4b8f565b276e08360d9bc49"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Machinegunner.json",
+      "size": 175311,
+      "sha256": "0fddba95da4608c09767781fe737a41a5f9bcd8fe9ab9b315c2b8f2d1a82451f"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Marksman.json",
+      "size": 175301,
+      "sha256": "eb998934a5a6562ddaa397905d8e14fc23651b48a2067bd5480a79c20d0edefc"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Rifleman.json",
+      "size": 175301,
+      "sha256": "e3514d3880764c8c4cf500b309200d4f8746c04561a0def160059757838a7a83"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Senior Rifleman.json",
+      "size": 175314,
+      "sha256": "6d9ce70a3677b7f274341f923eda33aa27dad547d1bbd85c99511227e6826a4a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Raider.json",
+      "size": 141780,
+      "sha256": "b05873262bb40b972618c1cd85f6b766c115cab1e7b3c608f4b07cd155ba706e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Rashala Guard.json",
+      "size": 145194,
+      "sha256": "be90ec81fb6b0c83908c277daa03998799a4a4bac9890d927ccaab124171c4aa"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Rashala.json",
+      "size": 145196,
+      "sha256": "460587c43ddcbc7608959e0335b33cd87a4e73fdde5aa46b18a61892b119d283"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Remnant Rifleman.json",
+      "size": 149543,
+      "sha256": "d6a1d72019273a3c8c2fcf81ef92b97a6c5f0a68eff8b6d0303f658ce136e83b"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Rogue.json",
+      "size": 142123,
+      "sha256": "ef797bc34b06775db49882cca35089422e70f1d612588231d3b35c4ba6702bd8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Sanitar Guard.json",
+      "size": 145212,
+      "sha256": "c6aca88d9ddf21f17015efbb8200f9477fd449c1bb62240ebf4aa7b1952876c0"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Sanitar.json",
+      "size": 147590,
+      "sha256": "d4020a1992f32b7da748685af997192ad542afce6a1c5cb929fd0a7168694450"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Santa Claus.json",
+      "size": 144845,
+      "sha256": "60ecaa908458d818cebdb0482e5dfa934002c17ddb7ca1993737cb9949ec405f"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Scav Group.json",
+      "size": 144886,
+      "sha256": "7c657cd00392e4a51631d3399a30ca60fcbf2df549744cf5aa201bce5a2f192a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Scav.json",
+      "size": 144870,
+      "sha256": "130b168ab7fc0adcf433223447ff0d58748c83677e64416b3030cec7190f381c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shadow of Tagilla Guard.json",
+      "size": 145184,
+      "sha256": "3c9cbc2a5ea89d1557adabd771bb326c4496000c6eee41ca246671cc3e1f5ca3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shadow of Tagilla.json",
+      "size": 145156,
+      "sha256": "cce6070fa6f07b0208fcd727b0ef3312c83ff541578ab089d5a26d56a14f9f66"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shturman Guard.json",
+      "size": 145233,
+      "sha256": "44006a92e788b053a99295fd7d2899eaef7bf5359eec5c82738de3800e905efc"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shturman.json",
+      "size": 145259,
+      "sha256": "2f4b47bd4153a41653ca16f3e365092725ad260274758ffbdb88b093ab1b9ff3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Tagged and Cursed Scav.json",
+      "size": 144849,
+      "sha256": "add5fcfaf3961e20151a3d07753c816c52cc3cb3fc0082077100d18e407dafad"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Tagilla Guard.json",
+      "size": 144896,
+      "sha256": "c684ea9c3ead5f986985bf5ca745a1647980ed56ee658a8f48a752a66beb6fab"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Tagilla.json",
+      "size": 145198,
+      "sha256": "e51b4628b16163b0b5031d7c4e0e4ad55afd9ba1441ae759da08be4cbbc5770f"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Follower.json",
+      "size": 144935,
+      "sha256": "9217883f01b2925f97087a4a47a8bd41e1f19c4b3bb756469782c9185a9dbf75"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Marksman.json",
+      "size": 144939,
+      "sha256": "9344e7efe43494a33685e74c547a53c28ca3dd9e76ce3cf7b8d110ff336d8a73"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Officer.json",
+      "size": 144933,
+      "sha256": "1aef89734a6fff42abeedd5fbf8dc937792e4c41c8fd924e8551bb17483cff72"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Squad Leader.json",
+      "size": 144943,
+      "sha256": "1e68242fdfe3132dea568ea642bfbfa39dfcc47f9ed2097a1e82f05325443ed2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Usec.json",
+      "size": 141659,
+      "sha256": "19251aef3de6574d0be65548516e7001fbf786c5888d3d7fd4487d637378b6a5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Vengeful Killa.json",
+      "size": 145159,
+      "sha256": "9fb732d3f2f639415b126684dd9bd0779c4d27cf463071afce64f28d456a2f87"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/ConfigSettings.json",
+      "size": 441,
+      "sha256": "11f8b28acd4452475c208dd767afb4d7773df70407a8aa0dfbb0d566e57963dd"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Basmach.json",
+      "size": 12906,
+      "sha256": "f682b92aa264d8d02d40060491fc92181ae1020e9c110d982da2b8ce4200ee8e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Bear.json",
+      "size": 12899,
+      "sha256": "2c3c2ebc028dd1ecc2442eef4a65506775639571ab9344cd1578c5510f126be3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/BigPipe.json",
+      "size": 12893,
+      "sha256": "ed168e3a066733171edddadd12641e4dfc075b8ce4a8bc02db5a5fb08ed947b9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/BirdEye.json",
+      "size": 12901,
+      "sha256": "8a6b0cbe09ffb5a2d2ea5d6ebcfcc646c80ede431e0b108c945d6bd2aaf280a2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Assault.json",
+      "size": 12916,
+      "sha256": "f6efe56c9881a9fc6b9c319be1e6acf0313c85c49adf6efe52921c9561c27bda"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Breacher.json",
+      "size": 12918,
+      "sha256": "c047bf1b80fc90b329b65909051d3a2bb7c259912718b4d9afb697024b1cf011"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Lead.json",
+      "size": 12910,
+      "sha256": "9bc7cc00d41e63899d001cf03efb1ad0acf1b2099eae1bcb4ef8d7a838ae3bd2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Support.json",
+      "size": 12916,
+      "sha256": "975de400790cf4eea9716bf12f8b1a64f4f4a2125901cb1a9d657bf1da650e6e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Bloodhound.json",
+      "size": 12908,
+      "sha256": "d276578f44d68c499f4eff2a965a74d4f47464ca0b99e33a5a6a57ae732324e1"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Crazy Scav Event.json",
+      "size": 12980,
+      "sha256": "1b81c07deb12f57c483c1d1466b5cbe41c7ff58c7aa4703be404a568398e5d54"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Cultist Priest.json",
+      "size": 12908,
+      "sha256": "9b1501933433a5d84e910fdd298c0a786049236d0ea259c3ae0bda73da02a71f"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Cultist.json",
+      "size": 12901,
+      "sha256": "8508fa9edb74620b318e986d6e372bb42cd84af968db6e71b77ba596c468d649"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Assault.json",
+      "size": 12922,
+      "sha256": "965b909000f1c697aede67fe5330736af4de75d65176201ac135f16d46858d07"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Scout.json",
+      "size": 12918,
+      "sha256": "313af378d727a226072a33fb9121c1a8f66af40eb8d9dfc58c73a6052aac094e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Security.json",
+      "size": 12924,
+      "sha256": "7a9e407d762684341716a06d0c8e9f3504db7b1d5252b2a057c938b10c882d26"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Snipe.json",
+      "size": 12910,
+      "sha256": "163f66fad82a9c6c59944e67db4300970579b1c69f5e85858667ce28359b5eb7"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar.json",
+      "size": 12901,
+      "sha256": "18d8f00acdcc01a277a5dbceb03e2f64f515f1a62c93ee662387ea6de9fa7e65"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gus.json",
+      "size": 12902,
+      "sha256": "cbc82baafb062fee557220ee7a20a56243b232bf5352c37a3b200bd812679065"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kaban Guard.json",
+      "size": 12904,
+      "sha256": "65bd87d36bc9c729b4ff03b4e7d43b0eaef11145b143b14e5bdeca555d7aad8a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kaban Sniper.json",
+      "size": 12895,
+      "sha256": "8cb124b5a87ed72edc4918f0fd8d083e2bdededb8fc7f2049a8f93292412eb17"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kaban.json",
+      "size": 12898,
+      "sha256": "1ec992513e661e27f64f8856b70721c32ea9b8df1986268630ed6a16a9664dd4"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Killa.json",
+      "size": 12888,
+      "sha256": "cfa4bbdbd02e2693baf8f30691851850ef7c4092f82300a0bc4f0eb05c7b1f0c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Knight.json",
+      "size": 12895,
+      "sha256": "45b65920624e22a2ad47f4d63fbce9016a5b16f588225398b9255409698b0af3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kollantay Assault.json",
+      "size": 12921,
+      "sha256": "0683257035a65741aa151a89f9d8fd679bc8f51d713fe0a9b568ee5edb8c5314"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kollantay Security.json",
+      "size": 12923,
+      "sha256": "47d9c14d69363918fd34af01c790d8406068524317abe1c7949957e3908af807"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kollontay.json",
+      "size": 12905,
+      "sha256": "abd2c80b83df66ade31865e2bc85ba8a5ff8a989a2d66a80dfde085fd93dbb95"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Partisan.json",
+      "size": 12905,
+      "sha256": "cd024c7980a1fcba043bfcfe4b03acca0605684850f5f28db6b53b1504dab83b"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Raider.json",
+      "size": 12891,
+      "sha256": "c60169abf08c7e01bc6dc9e60a3a6f378c6649c49481bed27b6533b57ea71594"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Rashala Guard.json",
+      "size": 12907,
+      "sha256": "9e99f64347a3f2a7f00c904e354f18f83c29a3a7dd6014fec37cd6a75daf7eb5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Rashala.json",
+      "size": 12893,
+      "sha256": "511af899877568c29f810b045e0641034eea0e82422532fa160572e33c4cafea"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Rogue.json",
+      "size": 12894,
+      "sha256": "efbf50e8445d0a4bfa8f79cfb8cd096687440a1fe35b3d0a34f9c4d0a241363d"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Sanitar Guard.json",
+      "size": 12909,
+      "sha256": "97f6b347169997c94cea279f8f357088ec9de79afcdfc65b31c76f460e3ae393"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Sanitar.json",
+      "size": 12903,
+      "sha256": "bd066fdf1f0cbf7f0e71ddfe1533b6db5c1e50260f106800d1acded312ab0338"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Santa Claus.json",
+      "size": 12899,
+      "sha256": "b800412793a8571c2c5b26ca0cff317238064bb15042eea24d6397ac94a7ed85"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Scav Group.json",
+      "size": 12963,
+      "sha256": "c90b0cf6022f054ac1d751fc89e245975781324dc0df0d472526b473067304d8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Scav.json",
+      "size": 12932,
+      "sha256": "6f92cd79e7ac0332b0da80d53aa0e4c753a87a152e135c408a009dd9df85abc8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shadow of Tagilla Guard.json",
+      "size": 12915,
+      "sha256": "4b06c2cfd940511e4218fb9fa1c8bc81e09d52c8471e8ea773b5e3fd2c2137a1"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shadow of Tagilla.json",
+      "size": 12906,
+      "sha256": "2089729499593b2778649580ccff46f8d6e921a43d19a605053daac281c6a65e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shturman Guard.json",
+      "size": 12910,
+      "sha256": "ca68abed8dc2a8c6d96ca360f8ebfa3d2eb64a4d86b39d988ba6e8a936a570ba"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shturman.json",
+      "size": 12901,
+      "sha256": "87427d13c3a360e76aece3afebadc828a9d7a349829bda37e64eec7ed712ae8e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Tagged and Cursed Scav.json",
+      "size": 12981,
+      "sha256": "11600bec0d80ec86575c472d1e9d620a8c01962f4e005acf14ab2bf28fc557c7"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Tagilla Guard.json",
+      "size": 12901,
+      "sha256": "72d4e33a2601c4146750d87b69e3283924db77a4aa94d188cde670ad515b2914"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Tagilla.json",
+      "size": 12894,
+      "sha256": "cca780955407f3370d984b12be42416d89a19e1e236f7153ee40a28dce4efb4a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Usec.json",
+      "size": 12900,
+      "sha256": "bd3638d911a5b40d19321a0314712b131bcc20e84a20dc55da4611cfbb10c799"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Vengeful Killa.json",
+      "size": 12902,
+      "sha256": "e715bc8c89c830b510262c441d65bfa1b3302b9d4a4a8ed520eb735d970d6552"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/GlobalSettings.json",
+      "size": 27778,
+      "sha256": "a42b0711e4bedba5cf8a8d3933f5303148b6e5abac2bcea9fa8a5c1242eae69a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Info.json",
+      "size": 337,
+      "sha256": "8fb4a7a87dc9a216af5a6c4caae209de0b8b3aac941acbe71005068918172741"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/CHIMERA.json",
+      "size": 122,
+      "sha256": "c70be80717ea0dc2fc9d4f1f08e47ae10acbdea5df76393a35d6fbbf22d89bf5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/DOORKICKER.json",
+      "size": 125,
+      "sha256": "4d6fd9f7bf72a6962fa22e79dac39e8a84850637da2823e11d7b3a58cf2f52aa"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/JACK_PYKE.json",
+      "size": 124,
+      "sha256": "b557beb2177f014bc879f2ae8cbf7fad8296a90fdd7b23cf43aadb4207d8868e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/MILTEC.json",
+      "size": 121,
+      "sha256": "3627fd28d5c3aef66363a1e6f76abff22874cbf895e0f0384bca8c2afb526c9e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/Pilgrim.json",
+      "size": 123,
+      "sha256": "08f313b5adaa41983ceed052396ed996cbe424ef13e2a31ac9e328dd95d8e5a8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/Raid.json",
+      "size": 121,
+      "sha256": "d6c909f6334faa6698c4b17f55f24d539e1e439b98b9c60ec2dccadb1ec59c09"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/TAN_ULACH.json",
+      "size": 124,
+      "sha256": "ed0ec2fc8cda78a660941df3e1f2131d7bc748f5358345e471dd65e5a18f3ce6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/UNTAR_BLUE.json",
+      "size": 126,
+      "sha256": "1a5bb7f03785a6c8360b75d944d939ce1295faa44a1481792f762bf6e99d97d0"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Chad.json",
+      "size": 2905,
+      "sha256": "0928f55deb75120dc22231b6b1cb53a48f10d5a01aa43ec587e91a19486e2d51"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Coward.json",
+      "size": 3863,
+      "sha256": "74ec36eb7623de4f5fac662689746af173da9985c666180c4d40476fed5a5ea8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/GigaChad.json",
+      "size": 2889,
+      "sha256": "7d3c4dc9920d83f9daa07c40e04851f15aa4b8d0e4b337ab924f589926e97088"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Normal.json",
+      "size": 3787,
+      "sha256": "30822afdef40ddb4e717f39bb7240760c46bd43682e129745e88f4089fce1ab7"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Rat.json",
+      "size": 3817,
+      "sha256": "a9fb50755c88e8f09da89da81f436be16f5c4c1cdf4054946bc0992221e109e6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/SnappingTurtle.json",
+      "size": 2938,
+      "sha256": "e4ef529736cb0f685d0e8b88668d3f358fa676307e6cfc1e9a1bc95b65cd779c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Timmy.json",
+      "size": 3762,
+      "sha256": "bacf34661db85f5aa9374f09e0dc97f1b5c863050408708e751be990bb68323e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Wreckless.json",
+      "size": 3959,
+      "sha256": "7cfca8e05d54f3b55afb6b15f6b1a900b01f24bfdc52bf420a01d4d18546182b"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Possible Item Types For Stealth Modifiers.json",
+      "size": 89,
+      "sha256": "5ad80257bdc674915113d8128fb07083eeaf6ab94caa829ac0c28eeb00116601"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Basmach.json",
+      "size": 12913,
+      "sha256": "eb74ae0a42ca40dfafd88119737550de9c8ebe46319dcb33307056d9984420b9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Bear.json",
+      "size": 12897,
+      "sha256": "85a238e2ee75d8554a289c8ab42ca8add7a4f029f578c03cfc350d298c818585"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/BigPipe.json",
+      "size": 12898,
+      "sha256": "b84ff2258de0e966d614e0abc81c34db81909eedeaf5bfaffe39324c00973fd5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/BirdEye.json",
+      "size": 12906,
+      "sha256": "9f860ef83681eaf03938c012e58207370c5df3c4649ac41863a588c629300f43"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Bloodhound.json",
+      "size": 12910,
+      "sha256": "03f0e2e364f9e69ccbbafc10cf9c30642d6a89939e504ad7b46f80853a4908af"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Crazy Scav Event.json",
+      "size": 12918,
+      "sha256": "90edaf0cbd3563fc7783e6162340cad770013de445b2b0be7251d85b6a3168b5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Cultist Priest.json",
+      "size": 12911,
+      "sha256": "0b95e9ce9a888751d3b538862268223060a04f107ebdc86b116c0a2990aae5cc"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Cultist.json",
+      "size": 12904,
+      "sha256": "4d835bd44cb8990f9ba0ea8f74c54df3f9f898718abfeb9da1bfaa01c683cd58"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Assault.json",
+      "size": 12929,
+      "sha256": "5a45cb999bf168c047a591a3a89efbd09e48e6a93fb71f9283f7b125208e5fed"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Scout.json",
+      "size": 12925,
+      "sha256": "4651cc8da4a66363027369bcf18065c72b80c3e4a56b1b0a2d0515ce320c4e49"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Security.json",
+      "size": 12931,
+      "sha256": "2a7d86d80383096ce5972f39c798028db761eb40556c9aeffbbc7cf9c09f6739"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Snipe.json",
+      "size": 12917,
+      "sha256": "234b707c9e8a07a7930d4f67e50035a17cf7f4912056f903ce743ce7db459ce2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar.json",
+      "size": 12904,
+      "sha256": "cc9fb3e83bc1b09c004a2a14dbcc3c519fb84f5a06b934cdefaa2d8bbce9c0c6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gus.json",
+      "size": 12909,
+      "sha256": "e1d93711ad59807186842f2c38f9efa6aedb23d256645a7bd7338aa677e8e687"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kaban Guard.json",
+      "size": 12911,
+      "sha256": "02e68ea141b3f12bd95128b7f2b7eb6a6741166eb87d564503d724a89122fbff"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kaban Sniper.json",
+      "size": 12902,
+      "sha256": "6bb9dd6ea5d55034e70f8fe0643a20578daf0156cd8eed637da6696dc4090583"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kaban.json",
+      "size": 12901,
+      "sha256": "6032a5f1cd44f41c92ac2198ca8c305f6933560259a0eddea721745808014f07"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Killa.json",
+      "size": 12894,
+      "sha256": "f2cc62c3aaaac2e5ad662abd5310196f7f65e836b0d8edd26bc92e971b06d5bc"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Knight.json",
+      "size": 12900,
+      "sha256": "c401b779b01cd458fac7ce79da12e2a6fcd043f3910184138296d7bd38dc392e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kollantay Assault.json",
+      "size": 12928,
+      "sha256": "70190a1449f96362bbc08c71a879bd68746e9e6d7ce9815a9eda03a245b32499"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kollantay Security.json",
+      "size": 12930,
+      "sha256": "c6347ab802fe59eea92d222b821d5c209a2fc1fb74b60467cccce0713e5e2e36"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kollontay.json",
+      "size": 12909,
+      "sha256": "e05197d985f48dafc7ee3d1fc5204fb77c5e7b8882453f6f3c5396abe1778eab"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Partisan.json",
+      "size": 12908,
+      "sha256": "2c31fe16ed4c1729c8b6d0b4bbbd965e10ee08bfdfa7253d845be0d3794e48ab"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Raider.json",
+      "size": 12895,
+      "sha256": "9a647fca5cc842815229ded9ea84a921f5081f893c13bc32c07999e9286a14db"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Rashala Guard.json",
+      "size": 12914,
+      "sha256": "577fc95ad7452b64db2278cceede14f1a7e68ce4d5e19c16be83e4e3fb9f2d62"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Rashala.json",
+      "size": 12896,
+      "sha256": "ecd055105a6c043b084dc88201f79b315f9a18f50aec3956481abf72eca39808"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Rogue.json",
+      "size": 12898,
+      "sha256": "2a84f44502dd57b8524c988887cdb13391eb0044e8d1201bec73fa2ff1cdc519"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Sanitar Guard.json",
+      "size": 12916,
+      "sha256": "9e1a19d23ae96ca5f71725df366e49d66a82cea788bac80549d81a6dacba1e23"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Sanitar.json",
+      "size": 12906,
+      "sha256": "c5eb91aaf801c3bd88a1f7db0c37d2a56b7f1158537ac65c63b4e6512e436276"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Santa Claus.json",
+      "size": 12901,
+      "sha256": "21feac30829d6feeeeaaa21472ac4ea8629f9330bf647d49a6237d171301595a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Scav Group.json",
+      "size": 12912,
+      "sha256": "09231bb83abaea5be2061b1c411f23a4738fc2e412034ee63adf8fbbaf593a50"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Scav.json",
+      "size": 12898,
+      "sha256": "746d4a23e0db64cc6a1571a91af508c17a8764cbb930ff8401c27e89718411bd"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shadow of Tagilla Guard.json",
+      "size": 12921,
+      "sha256": "c0731a6de51e74bc20ef6f18362b7e6b5af5bbe3302e04844907a959421cbef9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shadow of Tagilla.json",
+      "size": 12912,
+      "sha256": "e4012d445c0b992f6f962311a683805c545cfb251f8e9411e322b9d77a5c6d12"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shturman Guard.json",
+      "size": 12917,
+      "sha256": "4a186c816ecaf78697bda391467b41533dce8dd7693fc6141df19b69c3e9fc68"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shturman.json",
+      "size": 12907,
+      "sha256": "9a48a7eab46333fbe7484ff2208512c7f05ba8707189c12bfcf8c24c129d6476"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Tagged and Cursed Scav.json",
+      "size": 12920,
+      "sha256": "32be0ce94f96a5a96f7bf15aaa4a12fa5e7dbdd7c3bc2ce2c45d1725ac22791c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Tagilla Guard.json",
+      "size": 12908,
+      "sha256": "9f7826e9346ce0ef562e7eb1f188fa2c9aff308d97139257fe499b68fb77b575"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Tagilla.json",
+      "size": 12898,
+      "sha256": "24a607e7218dbcf54b354e7972a29f6f379719091579a798cff4cefc3e9a7a6a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Usec.json",
+      "size": 12898,
+      "sha256": "a22015a99d4f55d2451a4fbcef1e2e1c54afb5fc20eb713d0bc5db64b301d41d"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Vengeful Killa.json",
+      "size": 12907,
+      "sha256": "59803c99c1592baffbca18b6f1bde4efb58fafd2d32f2c02364e7a82b05513f9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/GlobalSettings.json",
+      "size": 27997,
+      "sha256": "0a60729501b9a072b41557bea47434bbb1e23a78dddc236c5760efdf1738e46e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Info.json",
+      "size": 346,
+      "sha256": "e5747954928a39e5da1d3256f0b7e878a6af23ddf8cd303e23a5bc5a078b6ca7"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/CHIMERA.json",
+      "size": 122,
+      "sha256": "c70be80717ea0dc2fc9d4f1f08e47ae10acbdea5df76393a35d6fbbf22d89bf5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/DOORKICKER.json",
+      "size": 125,
+      "sha256": "4d6fd9f7bf72a6962fa22e79dac39e8a84850637da2823e11d7b3a58cf2f52aa"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/JACK_PYKE.json",
+      "size": 124,
+      "sha256": "b557beb2177f014bc879f2ae8cbf7fad8296a90fdd7b23cf43aadb4207d8868e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/MILTEC.json",
+      "size": 121,
+      "sha256": "3627fd28d5c3aef66363a1e6f76abff22874cbf895e0f0384bca8c2afb526c9e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/Pilgrim.json",
+      "size": 123,
+      "sha256": "08f313b5adaa41983ceed052396ed996cbe424ef13e2a31ac9e328dd95d8e5a8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/Raid.json",
+      "size": 121,
+      "sha256": "d6c909f6334faa6698c4b17f55f24d539e1e439b98b9c60ec2dccadb1ec59c09"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/TAN_ULACH.json",
+      "size": 124,
+      "sha256": "ed0ec2fc8cda78a660941df3e1f2131d7bc748f5358345e471dd65e5a18f3ce6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/UNTAR_BLUE.json",
+      "size": 126,
+      "sha256": "1a5bb7f03785a6c8360b75d944d939ce1295faa44a1481792f762bf6e99d97d0"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Chad.json",
+      "size": 2901,
+      "sha256": "40d6fa7993614278a50f0eb33bd56a83416dfe1f7fceae149ae07c4365da6325"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Coward.json",
+      "size": 3876,
+      "sha256": "d5177a3d61888e1cce856ad96b53e0db07a30dc129e5967ae9ae207aaf3bf8e6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/GigaChad.json",
+      "size": 2887,
+      "sha256": "0e7b5b1afd6c5a66958bba61fb1230b64ed69c4c60ad4671661c4bd081dafc66"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Normal.json",
+      "size": 3800,
+      "sha256": "ff7964c01357d74ffedd4b8c20d5bbca0dd9a0368e12032ed6ab85b3eba209e2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Rat.json",
+      "size": 3833,
+      "sha256": "75e2aef9960c3ce5df14b7035585b2ade2018e653b69541f352bcf0f5c92e343"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/SnappingTurtle.json",
+      "size": 2936,
+      "sha256": "1becbd76bcac1a3c1e2b08ed029714ec562da6e9d981465338f5114b5c5e33f3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Timmy.json",
+      "size": 3775,
+      "sha256": "64b7e7b68386fed24f301bc66c99ce17384b13cc7ac8f2ca044889b7b24870be"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Wreckless.json",
+      "size": 3930,
+      "sha256": "b6f2980ef3db1845a8d85f3cb9ed9a5f5e460fc6530b1788e49991090eaad4b5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Possible Item Types For Stealth Modifiers.json",
+      "size": 89,
+      "sha256": "5ad80257bdc674915113d8128fb07083eeaf6ab94caa829ac0c28eeb00116601"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Basmach.json",
+      "size": 12913,
+      "sha256": "eb74ae0a42ca40dfafd88119737550de9c8ebe46319dcb33307056d9984420b9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Bear.json",
+      "size": 12897,
+      "sha256": "85a238e2ee75d8554a289c8ab42ca8add7a4f029f578c03cfc350d298c818585"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/BigPipe.json",
+      "size": 12898,
+      "sha256": "b84ff2258de0e966d614e0abc81c34db81909eedeaf5bfaffe39324c00973fd5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/BirdEye.json",
+      "size": 12906,
+      "sha256": "9f860ef83681eaf03938c012e58207370c5df3c4649ac41863a588c629300f43"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Bloodhound.json",
+      "size": 12910,
+      "sha256": "03f0e2e364f9e69ccbbafc10cf9c30642d6a89939e504ad7b46f80853a4908af"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Crazy Scav Event.json",
+      "size": 12918,
+      "sha256": "90edaf0cbd3563fc7783e6162340cad770013de445b2b0be7251d85b6a3168b5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Cultist Priest.json",
+      "size": 12911,
+      "sha256": "0b95e9ce9a888751d3b538862268223060a04f107ebdc86b116c0a2990aae5cc"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Cultist.json",
+      "size": 12904,
+      "sha256": "4d835bd44cb8990f9ba0ea8f74c54df3f9f898718abfeb9da1bfaa01c683cd58"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Assault.json",
+      "size": 12929,
+      "sha256": "5a45cb999bf168c047a591a3a89efbd09e48e6a93fb71f9283f7b125208e5fed"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Scout.json",
+      "size": 12925,
+      "sha256": "4651cc8da4a66363027369bcf18065c72b80c3e4a56b1b0a2d0515ce320c4e49"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Security.json",
+      "size": 12931,
+      "sha256": "2a7d86d80383096ce5972f39c798028db761eb40556c9aeffbbc7cf9c09f6739"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Snipe.json",
+      "size": 12917,
+      "sha256": "234b707c9e8a07a7930d4f67e50035a17cf7f4912056f903ce743ce7db459ce2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar.json",
+      "size": 12904,
+      "sha256": "cc9fb3e83bc1b09c004a2a14dbcc3c519fb84f5a06b934cdefaa2d8bbce9c0c6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gus.json",
+      "size": 12909,
+      "sha256": "e1d93711ad59807186842f2c38f9efa6aedb23d256645a7bd7338aa677e8e687"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kaban Guard.json",
+      "size": 12911,
+      "sha256": "02e68ea141b3f12bd95128b7f2b7eb6a6741166eb87d564503d724a89122fbff"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kaban Sniper.json",
+      "size": 12902,
+      "sha256": "6bb9dd6ea5d55034e70f8fe0643a20578daf0156cd8eed637da6696dc4090583"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kaban.json",
+      "size": 12901,
+      "sha256": "6032a5f1cd44f41c92ac2198ca8c305f6933560259a0eddea721745808014f07"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Killa.json",
+      "size": 12894,
+      "sha256": "f2cc62c3aaaac2e5ad662abd5310196f7f65e836b0d8edd26bc92e971b06d5bc"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Knight.json",
+      "size": 12900,
+      "sha256": "c401b779b01cd458fac7ce79da12e2a6fcd043f3910184138296d7bd38dc392e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kollantay Assault.json",
+      "size": 12928,
+      "sha256": "70190a1449f96362bbc08c71a879bd68746e9e6d7ce9815a9eda03a245b32499"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kollantay Security.json",
+      "size": 12930,
+      "sha256": "c6347ab802fe59eea92d222b821d5c209a2fc1fb74b60467cccce0713e5e2e36"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kollontay.json",
+      "size": 12909,
+      "sha256": "e05197d985f48dafc7ee3d1fc5204fb77c5e7b8882453f6f3c5396abe1778eab"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Partisan.json",
+      "size": 12908,
+      "sha256": "2c31fe16ed4c1729c8b6d0b4bbbd965e10ee08bfdfa7253d845be0d3794e48ab"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Autorifleman.json",
+      "size": 12917,
+      "sha256": "f0fcc23472516e51a3a5d4a65657bd9b9dcac02c200b843e1a6f6d24a23d9ead"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Grenadier.json",
+      "size": 12911,
+      "sha256": "68c764a24d6e897d1157ebf0b4360ece3aa78e1a240101edecc14531a121e043"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Machinegunner.json",
+      "size": 12919,
+      "sha256": "2c1c178fe76308b61da45980efa9891bde2597704c1d1feab3092bc2351b18c0"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Marksman.json",
+      "size": 12909,
+      "sha256": "0c2cd900f49e06b50d817861c9f0c17f45e5a0ea7a028e2b7cc3aa8152b11305"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Rifleman.json",
+      "size": 12909,
+      "sha256": "9000be50ca61adf3ffae88b6aa75692dc8a59dc8638794329e0411db590e1bf4"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Senior Rifleman.json",
+      "size": 12922,
+      "sha256": "fcc518d71d16acf758206361a4f92450e0d72f37f42d3f5e5e912740a5fa375c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Raider.json",
+      "size": 12895,
+      "sha256": "9a647fca5cc842815229ded9ea84a921f5081f893c13bc32c07999e9286a14db"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Rashala Guard.json",
+      "size": 12914,
+      "sha256": "577fc95ad7452b64db2278cceede14f1a7e68ce4d5e19c16be83e4e3fb9f2d62"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Rashala.json",
+      "size": 12896,
+      "sha256": "ecd055105a6c043b084dc88201f79b315f9a18f50aec3956481abf72eca39808"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Remnant Rifleman.json",
+      "size": 12918,
+      "sha256": "f516c7f133c53a9b240bd03f21cbdefdfc895ba44f4b0a6d9a3355a12c0242d3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Rogue.json",
+      "size": 12898,
+      "sha256": "2a84f44502dd57b8524c988887cdb13391eb0044e8d1201bec73fa2ff1cdc519"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Sanitar Guard.json",
+      "size": 12916,
+      "sha256": "9e1a19d23ae96ca5f71725df366e49d66a82cea788bac80549d81a6dacba1e23"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Sanitar.json",
+      "size": 12906,
+      "sha256": "c5eb91aaf801c3bd88a1f7db0c37d2a56b7f1158537ac65c63b4e6512e436276"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Santa Claus.json",
+      "size": 12901,
+      "sha256": "21feac30829d6feeeeaaa21472ac4ea8629f9330bf647d49a6237d171301595a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Scav Group.json",
+      "size": 12912,
+      "sha256": "09231bb83abaea5be2061b1c411f23a4738fc2e412034ee63adf8fbbaf593a50"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Scav.json",
+      "size": 12898,
+      "sha256": "746d4a23e0db64cc6a1571a91af508c17a8764cbb930ff8401c27e89718411bd"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shadow of Tagilla Guard.json",
+      "size": 12921,
+      "sha256": "c0731a6de51e74bc20ef6f18362b7e6b5af5bbe3302e04844907a959421cbef9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shadow of Tagilla.json",
+      "size": 12912,
+      "sha256": "e4012d445c0b992f6f962311a683805c545cfb251f8e9411e322b9d77a5c6d12"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shturman Guard.json",
+      "size": 12917,
+      "sha256": "4a186c816ecaf78697bda391467b41533dce8dd7693fc6141df19b69c3e9fc68"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shturman.json",
+      "size": 12907,
+      "sha256": "9a48a7eab46333fbe7484ff2208512c7f05ba8707189c12bfcf8c24c129d6476"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Tagged and Cursed Scav.json",
+      "size": 12920,
+      "sha256": "32be0ce94f96a5a96f7bf15aaa4a12fa5e7dbdd7c3bc2ce2c45d1725ac22791c"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Tagilla Guard.json",
+      "size": 12908,
+      "sha256": "9f7826e9346ce0ef562e7eb1f188fa2c9aff308d97139257fe499b68fb77b575"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Tagilla.json",
+      "size": 12898,
+      "sha256": "24a607e7218dbcf54b354e7972a29f6f379719091579a798cff4cefc3e9a7a6a"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Follower.json",
+      "size": 12911,
+      "sha256": "fb01c96b2f3026813be1431c59f8a1ebb623aed25443f9fe4f826b98a84c423f"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Marksman.json",
+      "size": 12919,
+      "sha256": "8948744b6dcf6581c3024ac7caf81de99be1f9daad37b6030b59fd62c8a479e5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Officer.json",
+      "size": 12912,
+      "sha256": "d36b8eed1ac68f04b674330af14433029f9d1497381ad6e23856e425a1e10f71"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Squad Leader.json",
+      "size": 12915,
+      "sha256": "460fc70288a3df3ea4a167c4a5724580dbafb12845c3c26cc725b9b62d417503"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Usec.json",
+      "size": 12898,
+      "sha256": "a22015a99d4f55d2451a4fbcef1e2e1c54afb5fc20eb713d0bc5db64b301d41d"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Vengeful Killa.json",
+      "size": 12907,
+      "sha256": "59803c99c1592baffbca18b6f1bde4efb58fafd2d32f2c02364e7a82b05513f9"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/GlobalSettings.json",
+      "size": 27997,
+      "sha256": "0a60729501b9a072b41557bea47434bbb1e23a78dddc236c5760efdf1738e46e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Info.json",
+      "size": 338,
+      "sha256": "13e0c535e15c6be7e2f4bec71ee1e580f21c055260bb77e346d04d655631b1c3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/CHIMERA.json",
+      "size": 122,
+      "sha256": "c70be80717ea0dc2fc9d4f1f08e47ae10acbdea5df76393a35d6fbbf22d89bf5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/DOORKICKER.json",
+      "size": 125,
+      "sha256": "4d6fd9f7bf72a6962fa22e79dac39e8a84850637da2823e11d7b3a58cf2f52aa"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/JACK_PYKE.json",
+      "size": 124,
+      "sha256": "b557beb2177f014bc879f2ae8cbf7fad8296a90fdd7b23cf43aadb4207d8868e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/MILTEC.json",
+      "size": 121,
+      "sha256": "3627fd28d5c3aef66363a1e6f76abff22874cbf895e0f0384bca8c2afb526c9e"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/Pilgrim.json",
+      "size": 123,
+      "sha256": "08f313b5adaa41983ceed052396ed996cbe424ef13e2a31ac9e328dd95d8e5a8"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/Raid.json",
+      "size": 121,
+      "sha256": "d6c909f6334faa6698c4b17f55f24d539e1e439b98b9c60ec2dccadb1ec59c09"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/TAN_ULACH.json",
+      "size": 124,
+      "sha256": "ed0ec2fc8cda78a660941df3e1f2131d7bc748f5358345e471dd65e5a18f3ce6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/UNTAR_BLUE.json",
+      "size": 126,
+      "sha256": "1a5bb7f03785a6c8360b75d944d939ce1295faa44a1481792f762bf6e99d97d0"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Chad.json",
+      "size": 2901,
+      "sha256": "40d6fa7993614278a50f0eb33bd56a83416dfe1f7fceae149ae07c4365da6325"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Coward.json",
+      "size": 3876,
+      "sha256": "d5177a3d61888e1cce856ad96b53e0db07a30dc129e5967ae9ae207aaf3bf8e6"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/GigaChad.json",
+      "size": 2887,
+      "sha256": "0e7b5b1afd6c5a66958bba61fb1230b64ed69c4c60ad4671661c4bd081dafc66"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Normal.json",
+      "size": 3800,
+      "sha256": "ff7964c01357d74ffedd4b8c20d5bbca0dd9a0368e12032ed6ab85b3eba209e2"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Rat.json",
+      "size": 3833,
+      "sha256": "75e2aef9960c3ce5df14b7035585b2ade2018e653b69541f352bcf0f5c92e343"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/SnappingTurtle.json",
+      "size": 2936,
+      "sha256": "1becbd76bcac1a3c1e2b08ed029714ec562da6e9d981465338f5114b5c5e33f3"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Timmy.json",
+      "size": 3775,
+      "sha256": "64b7e7b68386fed24f301bc66c99ce17384b13cc7ac8f2ca044889b7b24870be"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Wreckless.json",
+      "size": 3930,
+      "sha256": "b6f2980ef3db1845a8d85f3cb9ed9a5f5e460fc6530b1788e49991090eaad4b5"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Possible Item Types For Stealth Modifiers.json",
+      "size": 89,
+      "sha256": "5ad80257bdc674915113d8128fb07083eeaf6ab94caa829ac0c28eeb00116601"
+    },
+    {
+      "path": "BepInEx/plugins/SAIN/SAIN.dll",
+      "size": 928768,
+      "sha256": "5935ce75a5f8056796f8ba34096fb3e1b0ef44122fe5487f9cece2a3e7d1f2a1"
+    },
+    {
+      "path": "BepInEx/plugins/SmajlecStamina.dll",
+      "size": 10752,
+      "sha256": "1b538e3f0e23caaa49e660df4cff3539a3973ee946bbdfdaf36eee02f25720d1"
+    },
+    {
+      "path": "BepInEx/plugins/Terkoiz.FlareEventNotifier.dll",
+      "size": 7168,
+      "sha256": "75bf11cc62b5584af15ebceedec3d0d46425d1f93719d1cf56f2ddd7c4d80b9c"
+    },
+    {
+      "path": "BepInEx/plugins/Tyfon.HideoutInProgress.dll",
+      "size": 20480,
+      "sha256": "7dc2b3a204729fbc49bc04c34b4bbb662a3c7e0d00812ad36cb4a8cf58049b05"
+    },
+    {
+      "path": "BepInEx/plugins/Tyfon.UIFixes.Net.dll",
+      "size": 4608,
+      "sha256": "91671491581fe377bb46fd8dcb78cff39f2583168250307a25ad63d3460935a0"
+    },
+    {
+      "path": "BepInEx/plugins/Tyfon.UIFixes.dll",
+      "size": 446976,
+      "sha256": "de833e143f30d817a1fbbcef05e6af0c75614f9386ce6e62750ab48d8e5c1fcf"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/Assemblies.jsonc",
+      "size": 298,
+      "sha256": "3918ca15cd04295a5c129241a5defc3932b50baa0fbabe9b88e1fd7e3e6568e7"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/UniTask.Addressables.dll",
+      "size": 3584,
+      "sha256": "913b8efd93a996a463bceb777968fc3c1f69a751b2ba3a6139876a172a28b939"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/UniTask.DOTween.dll",
+      "size": 3584,
+      "sha256": "82c500d2c1d985f0a91b6cbdba1b8c0f625702a22c4691d40a4d85a80029fa02"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/UniTask.Linq.dll",
+      "size": 676864,
+      "sha256": "2f16cfa0d91a66a980a98eeea51e31c17e68998ac91795d2f9023cfef13082ad"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/UniTask.TextMeshPro.dll",
+      "size": 11776,
+      "sha256": "a8eab5dd1313628f6dcd90bc0715bad14815ee3aec1f9bdcb7e869654e02ae30"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/UniTask.dll",
+      "size": 505856,
+      "sha256": "ecf2f94e53f217cfb2d941f874b0d4db4b4966b4677ab628044b9e416a5c7531"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/Unity.Collections.dll",
+      "size": 452608,
+      "sha256": "87bf6e681fb0c8a508caa823c499d20c3b7da7a7b6f5ed6c7f46e0425862dc1d"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/UnityToolkit.dll",
+      "size": 8704,
+      "sha256": "a2ec73858992a6e573a1c53e2c1f7af142e339adbdfbc087faeee6a8ea1b6575"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/VContainer.dll",
+      "size": 96768,
+      "sha256": "921f6c91479fee2dbf0106527672eb1422274a76576aa0a310283fca6bc94365"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/ZLinq.Unity.UnityCollectoins.dll",
+      "size": 4096,
+      "sha256": "2fc7c8ad0e3b8b6c97cb6b838413c20bd0f95dae2d1ff31f6d456025cc416894"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/ZLinq.Unity.dll",
+      "size": 19968,
+      "sha256": "84eee9f9468911cba75d53a9f776eca4989d5e395606a4ddee4bdf94db67a227"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/ZLinq.dll",
+      "size": 246272,
+      "sha256": "d82d892059e9b2b15ebb26dd095cca25be30b6106221f66d59bec044230b9649"
+    },
+    {
+      "path": "BepInEx/plugins/UnityToolkit/ZString.dll",
+      "size": 266240,
+      "sha256": "12f4b553c49ae250cf17aa5885e895cbd798e1825d4822ea7dacf5f0763ead6b"
+    },
+    {
+      "path": "BepInEx/plugins/UseItemsFromAnywhere.dll",
+      "size": 13824,
+      "sha256": "e8787da7712a57c21960b41bf823b0bd783e6bd52544b608243c547977348461"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ArmoryClient/WTT-ArmoryClient.dll",
+      "size": 11264,
+      "sha256": "360d928775413de511df2a1b04237bf3c15d1c809e3962c8c790258861601c0d"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ClientCommonLib/WTT-ClientCommonLib.dll",
+      "size": 142848,
+      "sha256": "affc3646a162e244900bb36b820cfcba696f69ca99d4dc658f17ef83da1c87b1"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ClientCommonLib/WTT-ClientCommonLibFika.dll",
+      "size": 9216,
+      "sha256": "34808fb3abd862f634f8cefdab4f99018fe6384f24d4298a8fa001aa07cf0740"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings.meta",
+      "size": 172,
+      "sha256": "694ba6c6de489a8506accaa87bd75f83591b87e53b1776a88727ff7f8ab438fe"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/AndSurvived.meta",
+      "size": 172,
+      "sha256": "4de7814e7a285a5c114f39318bede688d48ad0583cbd8c326694bbe9a921730c"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/AndSurvived/MAIN_...and survived_prod.webm",
+      "size": 45055537,
+      "sha256": "3ab208f412c340c1d548c79cd54154c3ede7c47d43c5535fd28caeec4fd97449"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/AndSurvived/MAIN_...and survived_prod.webm.meta",
+      "size": 354,
+      "sha256": "f2478d2d8e7414add330f58a3ed988468a0c338bd009fd37f7b008d767c59c65"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/DidntEscape.meta",
+      "size": 172,
+      "sha256": "969ac528fa75ca2e7b1da23a3ef75a886525547931fe25552b01b0761257f71a"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/DidntEscape/MAIN_You did not escape from yourself.webm",
+      "size": 13279170,
+      "sha256": "0a190955066d63a01fd9f9178aa7d68b3d177b5d93ba57520ba1fe31aafd2a0d"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/DidntEscape/MAIN_You did not escape from yourself.webm.meta",
+      "size": 354,
+      "sha256": "3fbb327b6f9328057159538ef5f6656fe2ebb95108bdf47a48c516c0677a47cb"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/FallInTheDarkness.meta",
+      "size": 172,
+      "sha256": "a5d3de0a654ca2dda225663879f5cdb5e023b8f58a819a49d1c3ed40a44c7511"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/FallInTheDarkness/MAIN_to fall in the darkness_it2.webm",
+      "size": 13052948,
+      "sha256": "0e6bb7e1fb13fec1d31169e94efe353cc29be0574ec35b18ac90f998ed8f9720"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/FallInTheDarkness/MAIN_to fall in the darkness_it2.webm.meta",
+      "size": 354,
+      "sha256": "544cf96507c1328e7ebaf12267e491f6a36fe415d465b7105aa0cc7debb89af8"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/ForHumanity.meta",
+      "size": 172,
+      "sha256": "cb4f1a316ffb2ce51fefc8a869508b42078374bc1958a61788dc7caf9d5ae7a4"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/ForHumanity/MAIN_For Humanity_it2.webm",
+      "size": 12440845,
+      "sha256": "141f1c52ff3dcb66f1a906b8eabb1fa55e1e38632d9df7a2801f813f44317232"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/EnvironmentUIBg/Endings/ForHumanity/MAIN_For Humanity_it2.webm.meta",
+      "size": 354,
+      "sha256": "03d22f549a56294728f726a247072fac15d9761b96ca334e487f95c159bb08a5"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/WTT-ContentBackport-MainMenu.dll",
+      "size": 8704,
+      "sha256": "2b249319f44e672cb0b53137ef5fe6d4b8672b3495eeb5874ed5b00108b474e6"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/WTT-ContentBackportClient.dll",
+      "size": 15360,
+      "sha256": "35db8dd0609db696dd1e19dfdaf28e783eff7c993ce91cc9ca3783249e4a8919"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/endings.bundle",
+      "size": 37559452,
+      "sha256": "512ffe1e196a053d91a79db3528d084d89152740ce6c2ba96e1006c69d71f839"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/mannequin_animator_controller.bundle",
+      "size": 45041,
+      "sha256": "be559aaac9a56c7d8f717e06f3f099833ab1a87674cc00096b5d95ab3fb968cf"
+    },
+    {
+      "path": "BepInEx/plugins/WTT-ContentBackportClient/miami.bundle",
+      "size": 4823430,
+      "sha256": "5a348eca03e82582ffef85961049f4bbec1fb965e6f564314fdae9613f1228ec"
+    },
+    {
+      "path": "BepInEx/plugins/acidphantasm-enablelabyrinth/LICENSE",
+      "size": 1088,
+      "sha256": "65df86a8e925601799c8ca94fdfe49625226833a4be34c79af5804dfbe21f4f7"
+    },
+    {
+      "path": "BepInEx/plugins/acidphantasm-enablelabyrinth/acidphantasm-enablelabyrinth.dll",
+      "size": 11776,
+      "sha256": "31e3dd073e8f664047e06012501096e8d12da600297d9848bf0cc1605872ffa1"
+    },
+    {
+      "path": "BepInEx/plugins/acidphantasm-simpleworkoutqte/LICENSE",
+      "size": 1088,
+      "sha256": "65df86a8e925601799c8ca94fdfe49625226833a4be34c79af5804dfbe21f4f7"
+    },
+    {
+      "path": "BepInEx/plugins/acidphantasm-simpleworkoutqte/acidphantasm-simpleworkoutqte.dll",
+      "size": 8192,
+      "sha256": "0b7ad6ca28e74abc324354186096d68679d7f73c6eb0cf9ab65165efa6bcdd72"
+    },
+    {
+      "path": "BepInEx/plugins/acidphantasm-temporaryfixes/LICENSE",
+      "size": 1091,
+      "sha256": "a3dd1b3433f29ac24a6204be62251e5700febad0ac9ab7501ed563e6fe3c115b"
+    },
+    {
+      "path": "BepInEx/plugins/acidphantasm-temporaryfixes/acidphantasm-temporaryfixes.dll",
+      "size": 9216,
+      "sha256": "550db696539aea0ce2e064a8f63b7d56f71ecd5caac7c655ffd5f0a37406b90d"
+    },
+    {
+      "path": "BepInEx/plugins/archangelwtf-contentbackportprestiges/ContentBackportPrestigesClient.dll",
+      "size": 9216,
+      "sha256": "447ed57664e42069e4a078f50b953d57c7a61eda0ee48bf01fb32d62faeed804"
+    },
+    {
+      "path": "BepInEx/plugins/archangelwtf-contentbackportprestiges/contentbackportprestige",
+      "size": 6370958,
+      "sha256": "097fb8943baf7e08c2f7b7831a1edee693de9322161d91b52e7ec2e5624c1a47"
+    },
+    {
+      "path": "BepInEx/plugins/ozen-Foldables/Foldables.dll",
+      "size": 40960,
+      "sha256": "46b2ddfa920ef5899089db490ad43ac841cea022422fccec1568b262258d6d84"
+    },
+    {
+      "path": "BepInEx/plugins/redlaser42-HideBetaRework.dll",
+      "size": 5632,
+      "sha256": "1d50d91432b411b944d33c336ada6eae630e4c3fc6dd1ed497a308bf2701c916"
+    },
+    {
+      "path": "BepInEx/plugins/s8_SPT_PatchCRC32/SPT_PatchCRC32.Plugin.dll",
+      "size": 9216,
+      "sha256": "296ffbe76e69a690aef0b507ade7e0645f2003398d790e1748c6d3de70fce207"
+    },
+    {
+      "path": "BepInEx/plugins/s8_SPT_PatchCRC32/libcrc32_pclmulqdq.dll",
+      "size": 50401,
+      "sha256": "beb4e4d47192e5ca2f95ab2d14a7f32e56b8a1579e3666df563c0465d61544ac"
+    },
+    {
+      "path": "BepInEx/plugins/skwizzy.LootingBots.dll",
+      "size": 118784,
+      "sha256": "a7f49563071e654822ce1e36f2780eec4bea2e87f2b70507b2caab65a6816155"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/city_ladders",
+      "size": 265936,
+      "sha256": "36190c10480185ab6f8d0cd2dea2e29a44fec87181d67d0a1e6d3f82367e6d82"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/custom_ladders",
+      "size": 349648,
+      "sha256": "4f4b1e8ee93597da07cbc07aca1198d0a5ab259a418c43d20b40afc5b3ce177d"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/factory_rework_ladders",
+      "size": 246336,
+      "sha256": "354c8f3fc56d007240d6611642350c49d1cd0569083e92d03e5d2c88a0792188"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/interchange_ladders",
+      "size": 248992,
+      "sha256": "8c89a39651b3b9e63e0618b1fec4d3f9b70440180c42fcf471ac54ae03459ed0"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/lighthouse_ladders",
+      "size": 296464,
+      "sha256": "0b668db85f83404c26917d3df2aa899854bab742269646bb14a83f9fd2db3702"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/reserve_base_ladders",
+      "size": 295568,
+      "sha256": "600d7b701e4ea4c79df6278fa8e72f5b97c2f42eaab04cc4a7fc86fa8cb156cd"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/sandbox_ladders",
+      "size": 253776,
+      "sha256": "af027196be84a1c324073bef425820bc0518d4405904945779705fdf057c7cf6"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/shoreline_ladders",
+      "size": 259872,
+      "sha256": "b9ecb4f36ce48e767912984820a53cf4dc70e4d2359ed77cda1bb36155f460a0"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/tarkin.ladders.bep.dll",
+      "size": 37376,
+      "sha256": "fc686546c0df7338f58c3f1de650b635f57cbfe55cf5d10b3ca6998f5d9e18fd"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/tarkin.ladders.shared.dll",
+      "size": 11776,
+      "sha256": "87bc881ddcdd4c0324a76ed63925caf5dc63443588fd0d5a0c791c0271cf5eac"
+    },
+    {
+      "path": "BepInEx/plugins/tarkin-ladders/woods_ladders",
+      "size": 280512,
+      "sha256": "0ef52bd33f004f5d05aa05ed729f30241fc8516d43e1abdcef865995bb57ba9a"
+    }
+  ],
+  "baseFiles": [
+    {
+      "path": "BepInEx/core/0Harmony.dll",
+      "size": 204800,
+      "sha256": "1a21cc03424fc82c3dd1346905d16494536b9595ae4162228d99fb7c285c1031"
+    },
+    {
+      "path": "BepInEx/core/0Harmony20.dll",
+      "size": 111616,
+      "sha256": "d256c5373692a184018f171144712460ced1a6f01562fde26e742b077b36cbd6"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Harmony.dll",
+      "size": 5632,
+      "sha256": "d0739c4a13f369094cb164c205ee4cca5392bdd7241b9f242ee13f0d4c0b1856"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.dll",
+      "size": 42496,
+      "sha256": "116f8b879b1b87566f5ce30106fc5d5718da69d3870315d184a4460379a765c7"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.dll",
+      "size": 127488,
+      "sha256": "c65b42034bc8ffb9f0b336e416dc3884e3f99fc5a5a89eb1f2ff7868412322cd"
+    },
+    {
+      "path": "BepInEx/core/HarmonyXInterop.dll",
+      "size": 23552,
+      "sha256": "4d6175fa6dfee743423380f62fb5cc7f1811b469748538bd1b974ded34f3f907"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Mdb.dll",
+      "size": 43008,
+      "sha256": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Pdb.dll",
+      "size": 86528,
+      "sha256": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Rocks.dll",
+      "size": 27648,
+      "sha256": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.dll",
+      "size": 339456,
+      "sha256": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+      "size": 105984,
+      "sha256": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.dll",
+      "size": 187904,
+      "sha256": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9"
+    },
+    {
+      "path": "BepInEx/patchers/MoreBotsPrepatch.dll",
+      "size": 11264,
+      "sha256": "77ce3c405c87c582de6b976de8d5a4efa46257fec5c5623e7d49fb669fd23068"
+    },
+    {
+      "path": "BepInEx/patchers/UnityToolkit/System.Runtime.CompilerServices.Unsafe.dll",
+      "size": 19256,
+      "sha256": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297"
+    },
+    {
+      "path": "BepInEx/patchers/UnityToolkit/UnityToolkit-Prepatcher.dll",
+      "size": 5120,
+      "sha256": "aae1be1b5292aa1b468f154dcd1c28fcc557a7557eb2f27fd83cb1b1d0a13eef"
+    },
+    {
+      "path": "BepInEx/patchers/WTT-ContentBackportPatcher/WTT-ContentBackportPatcher.dll",
+      "size": 8704,
+      "sha256": "645d3693d57964f3e7df4788ab00c30138761a237799312cf42a9d9437d58123"
+    },
+    {
+      "path": "BepInEx/patchers/spt-prepatch.dll",
+      "size": 10240,
+      "sha256": "b39e30ae28d584e2e3e6e2f2ec9dcd825a785f4b9a6263f144d869371cc2e7a8"
+    },
+    {
+      "path": "BepInEx/plugins/Fika/Fika.Core.dll",
+      "size": 1808384,
+      "sha256": "6b56f43ac9fe6296537be8fbfe2f78da36da73842540602687ba9baba51f938b"
+    },
+    {
+      "path": "BepInEx/plugins/spt/ConfigurationManager/ConfigurationManager.dll",
+      "size": 61952,
+      "sha256": "3520382cc54827b7c48d5a3a7d02f6083842b1baa83d49ce614e8a5d8c8f925d"
+    },
+    {
+      "path": "BepInEx/plugins/spt/spt-common.dll",
+      "size": 26624,
+      "sha256": "c37586af07801bbd3445bc5691bc1299d391005959cac8ec2a6f171758cc7b42"
+    },
+    {
+      "path": "BepInEx/plugins/spt/spt-core.dll",
+      "size": 14848,
+      "sha256": "2b223747ec8e6b84947d96aac4ff3875cbdf6e130f0d1932399cfff8d382c4f3"
+    },
+    {
+      "path": "BepInEx/plugins/spt/spt-custom.dll",
+      "size": 83456,
+      "sha256": "f08e8b6d4d23bd473f94bbe2519325e6c00de43988a54d7391b0e46873eaf7d4"
+    },
+    {
+      "path": "BepInEx/plugins/spt/spt-debugging.dll",
+      "size": 32768,
+      "sha256": "f3c3147ad6089571c722b9564d2383f80661e0e7dbe0ae206182d82070d2408b"
+    },
+    {
+      "path": "BepInEx/plugins/spt/spt-reflection.dll",
+      "size": 21504,
+      "sha256": "50b6b6b2ffc3110734ff890c6dd08daf7814f6e37d1edb5119f15cb87382ab5b"
+    },
+    {
+      "path": "BepInEx/plugins/spt/spt-singleplayer.dll",
+      "size": 47616,
+      "sha256": "4d5aaedb358665f315030cfb32eb33de2225314b3bd826f956abea1ab64d939c"
+    },
+    {
+      "path": "EscapeFromTarkov.exe",
+      "size": 2264000,
+      "sha256": "58fb89ae3d36f3edfedd99e60362eb17271c5c10c68a4085ea37280e7911ef0a"
+    },
+    {
+      "path": "EscapeFromTarkov_Data/Managed/Assembly-CSharp.dll",
+      "size": 15899648,
+      "sha256": "faef6f0b9f142f9d047495ec3dccfd5d6974ac048368dc7045955cf54b117982"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.15-rc.1",
+  "checkedAtUtc": "2026-11-10T13:25:59.861811+00:00",
+  "passed": true,
+  "candidateZipSha256": "c8b65962036c3cca4b3936e7927afe8fe7e627cc7f047cea6615d471a6422873",
+  "candidateArchiveChanged": false,
+  "scope": "Complete SelfHost backend cold start on operator-supplied native Linux SPT 4.0.13 base; pinned local inputs; current clock; no test instrumentation DLLs or player profiles",
+  "reconstruction": {
+    "candidateFilesVerified": 2510,
+    "installBytes": 9264114275,
+    "baseGameplayLeavesApplied": 18,
+    "privateProfilesImported": 0,
+    "sharedWritableInodes": 0,
+    "thirdPartyDownloadsRepeated": false,
+    "sourceBuildsRepeated": false
+  },
+  "isolation": {
+    "network": "none",
+    "publishedPorts": 0,
+    "cpuLimit": 2,
+    "memoryLimitGiB": 4,
+    "rootFilesystemReadOnly": true,
+    "capabilitiesDropped": "ALL",
+    "noNewPrivileges": true,
+    "mounts": "Private independent test runtime writable; .NET runtime read-only; tmpfs /tmp",
+    "profileSettings": "Public empty Fika profile-settings object retained; zero player records supplied",
+    "testOnlyOverrides": [
+      "Loopback HTTP configuration and port",
+      "Independent test API identity; no admin identifiers",
+      "Fika webhooks and NAT punching disabled"
+    ],
+    "testContainerRemoved": true
+  },
+  "startup": {
+    "successfulColdStarts": 1,
+    "readySeconds": 32.04,
+    "modsAnnouncedLoaded": 48,
+    "expectedModuleChecks": {
+      "AiPopulationTuning0.2.1": true,
+      "OpenScavTransits0.2.2": true,
+      "LiveContent1.3.1": true,
+      "SeasonalDateBoundary1.0.0": true,
+      "SeasonalHookActive": true,
+      "PopulationHookActive": true,
+      "FenceRefAvailability": true
+    },
+    "actionableStartupErrors": 0,
+    "instrumentationModulesAdded": 0,
+    "profilesAfterBoot": 0
+  },
+  "backend": {
+    "httpRoutesVerified": [
+      "/singleplayer/settings/version",
+      "/fika/headless/get",
+      "/client/locations"
+    ],
+    "seasonal": {
+      "eventName": "Christmas",
+      "christmasEnabled": true,
+      "halloweenEnabled": false,
+      "zombiesEnabled": false,
+      "weather": "WINTER"
+    },
+    "allMapInfectionZero": true,
+    "allForecastInfectionZero": true,
+    "maps": {
+      "bigmap": {
+        "httpBotMax": 38,
+        "statusBotMax": 38,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "factory4_day": {
+        "httpBotMax": 16,
+        "statusBotMax": 16,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 2
+      },
+      "factory4_night": {
+        "httpBotMax": 16,
+        "statusBotMax": 16,
+        "configuredPmcWaves": 8,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 2
+      },
+      "interchange": {
+        "httpBotMax": 40,
+        "statusBotMax": 40,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "laboratory": {
+        "httpBotMax": 25,
+        "statusBotMax": 25,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 0
+      },
+      "lighthouse": {
+        "httpBotMax": 40,
+        "statusBotMax": 40,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "rezervbase": {
+        "httpBotMax": 40,
+        "statusBotMax": 40,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "shoreline": {
+        "httpBotMax": 44,
+        "statusBotMax": 44,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "tarkovstreets": {
+        "httpBotMax": 40,
+        "statusBotMax": 40,
+        "configuredPmcWaves": 12,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "woods": {
+        "httpBotMax": 43,
+        "statusBotMax": 43,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 6
+      },
+      "sandbox": {
+        "httpBotMax": 21,
+        "statusBotMax": 21,
+        "configuredPmcWaves": 12,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 3
+      },
+      "sandbox_high": {
+        "httpBotMax": 22,
+        "statusBotMax": 22,
+        "configuredPmcWaves": 14,
+        "pmcWavesInBaseHttpResponse": 0,
+        "infectedBaseHttpWaves": 0,
+        "infection": 0,
+        "scavWarEnabled": false,
+        "scavReinforcementWaves": 3
+      }
+    }
+  },
+  "preservation": {
+    "liveContainerIdentitiesAndStartTimesUnchanged": true,
+    "liveStaticFilesChecked": 355,
+    "liveStaticFilesUnchanged": true,
+    "postflightHealthy": true,
+    "headlessState": "READY",
+    "onlinePlayers": 0,
+    "sourceErrors": 0,
+    "liveServicesRestarted": false
+  },
+  "harnessCorrection": {
+    "initialFailedStart": true,
+    "cause": "Isolation harness supplied an array for Fika headless.profiles; the expected public settings object was restored.",
+    "candidateFixRequired": false,
+    "firstTestContainerRemoved": true
+  },
+  "limits": [
+    "Native Linux backend test; fresh Windows installer, shortcuts and author-download/source-build routes remain pending.",
+    "No headless game client or player connected. No raid, movement, shooting, rendering, synchronization or save-persistence acceptance was performed.",
+    "Configured PMC waves and successful locations responses are not live PMC population evidence; 4\u20138 remains a playtest target.",
+    "Base locations responses do not include generated raid PMC waves; PMC cap-policy behavior remains supported by the separate packaged-DLL tests, not this endpoint.",
+    "The frozen candidate archive and its as-built validation record are unchanged. This later evidence is recorded alongside it."
+  ],
+  "published": false,
+  "deployed": false,
+  "windowsAndSharedRaidAcceptancePending": true
+}

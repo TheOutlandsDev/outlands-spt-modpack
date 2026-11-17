@@ -1,0 +1,2 @@
+# Preserve exact source/archive and manifest bytes on every checkout.
+* -text !eol

@@ -1,0 +1,15 @@
+/.env
+/deployment/
+/logs/
+/state/
+__pycache__/
+*.pyc
+*.log
+*.pem
+*.key
+*.db
+*.db-shm
+*.db-wal
+/.github-receipt.json
+/.publication-manifest.json
+/mods/**/build/

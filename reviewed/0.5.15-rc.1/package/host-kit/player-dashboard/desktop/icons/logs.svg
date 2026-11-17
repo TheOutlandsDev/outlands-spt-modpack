@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">SPT and Fika logs</title>
+  <rect x="8" y="8" width="112" height="112" rx="25" fill="#171e1c" stroke="#41554c" stroke-width="2"/>
+  <path d="M31 20h27" stroke="#d9b67a" stroke-width="3" stroke-linecap="round"/>
+  <rect x="24" y="32" width="80" height="68" rx="8" fill="#111914" stroke="#d9b67a" stroke-width="4"/>
+  <path d="M26 51h76" stroke="#41554c" stroke-width="3"/>
+  <circle cx="35" cy="42" r="3" fill="#d9b67a"/>
+  <circle cx="45" cy="42" r="3" fill="#83cdb1"/>
+  <path d="m36 63 9 9-9 9" fill="none" stroke="#83cdb1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 79h20" stroke="#d9b67a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M36 90h55" stroke="#8d9f90" stroke-width="4" stroke-linecap="round"/>
+</svg>

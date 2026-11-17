@@ -1,0 +1,2340 @@
+[
+  {
+    "path": "BepInEx/config/com.fika.core.cfg",
+    "canonicalSha256": "8d0226ce1b67dde6df08d64b324b1369f59d24c13ac283544dcf15aaf4959aa8",
+    "bytes": 1790,
+    "exactHostedGameplayBytes": false,
+    "hostIdentitySanitized": true
+  },
+  {
+    "path": "BepInEx/config/com.fika.headless.cfg",
+    "canonicalSha256": "da47d977b0f0565c8fb4303f5d6494ea8119c3328e5448385c03829a38e4ac32",
+    "bytes": 129,
+    "exactHostedGameplayBytes": false,
+    "hostIdentitySanitized": true
+  },
+  {
+    "path": "BepInEx/config/com.lacyway.fda.cfg",
+    "canonicalSha256": "7835a4411a0ab999fcd78b13aacad5be6b2bd46925c3f1cccd49f6d306e78b78",
+    "bytes": 92,
+    "exactHostedGameplayBytes": false,
+    "hostIdentitySanitized": true
+  },
+  {
+    "path": "BepInEx/plugins/MortarStrikes/config.json",
+    "canonicalSha256": "963ee57b8bbca9040980611622f7ab3ba082da98742655b6f5e3871239c55107",
+    "bytes": 2313,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/BotTypes.json",
+    "canonicalSha256": "6cdf16090bbf91de4b621e30d1ebe70933899211448ee5d2209e3ee4c1669941",
+    "bytes": 7542,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/CoreOverrides.json",
+    "canonicalSha256": "250b187a41df901ecf4a87e34aa4a2813fdb68fb5391447ca67df794058eee04",
+    "bytes": 595,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Basmach.json",
+    "canonicalSha256": "7eb17b56080b2239b83c9ad57d32878b0776ccb5a09fc7e03b209305787825db",
+    "bytes": 145105,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Bear.json",
+    "canonicalSha256": "c7d162f2c1cea963ba7328eb50d6a263a409fe8ea795d9abe1e4db4fe996e256",
+    "bytes": 141669,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/BigPipe.json",
+    "canonicalSha256": "0cc9317b6ae167c92d50e8396ad1ec0b608e73022c622a2bb8394f6bbdc9247c",
+    "bytes": 142366,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/BirdEye.json",
+    "canonicalSha256": "e0f5d351252a69bf1d22bed13060b0471d02d86669ac5d05d4537c2337a3be05",
+    "bytes": 145226,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Bloodhound.json",
+    "canonicalSha256": "0dc1dac168227716d00cb333ed09a01b148f7479c9bc2251dcdd05fe29b07412",
+    "bytes": 141735,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Crazy Scav Event.json",
+    "canonicalSha256": "1cf984ea06171345ddcf14c77a9bf99ba1c58a78e05a3f1c3a8200de913dc5d4",
+    "bytes": 144833,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Cultist Priest.json",
+    "canonicalSha256": "676b195b75fd084f6d0ae5daf1a903d8ca23f2600949198ed25525c20f533920",
+    "bytes": 141687,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Cultist.json",
+    "canonicalSha256": "75f14f684519c01787fa84d3f0684b6c4040a36f8a435dbbde127e88af1a1fa4",
+    "bytes": 141641,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Assault.json",
+    "canonicalSha256": "2814e67da112150c7441d994e6c4efa676024ff74cdb74b54ebcfaa7c089d550",
+    "bytes": 145249,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Scout.json",
+    "canonicalSha256": "095ca7089283f796a546321ac3a17fef21b3ee7a32299ad3e1831707280cdd60",
+    "bytes": 145241,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Security.json",
+    "canonicalSha256": "bd14cc124032e5685ba8eec8f98146ecf93024584140ef804194b78ca3104a79",
+    "bytes": 145243,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar Guard Snipe.json",
+    "canonicalSha256": "fcda853f8e4476705bb77faf43784c238949c46eb1864894737099cddee97be0",
+    "bytes": 144905,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gluhar.json",
+    "canonicalSha256": "39c8fc08058f8af1146879ee00cafd547c5e0b946341fbe0f06e16f936620481",
+    "bytes": 145200,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Gus.json",
+    "canonicalSha256": "9b5d55c95365e8c8733fd14ed350dda712ef32ea915547ebe018d95c092f4119",
+    "bytes": 145101,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kaban Guard.json",
+    "canonicalSha256": "5170bf2d2c420be578b19f76bd26047e307c853880f8dc26de3c0d579ba33158",
+    "bytes": 145103,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kaban Sniper.json",
+    "canonicalSha256": "b5c029ac83e91dd0abb0f512d83e46476eeb5b626f3a24e1e779fd76394f792a",
+    "bytes": 145186,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kaban.json",
+    "canonicalSha256": "da2a8e601abb2b0276e5a8a80b20e5a6f8b3d7824f03111fb336cf6c4837c815",
+    "bytes": 145101,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Killa.json",
+    "canonicalSha256": "d3b7d22353dfe2a6a6a6def095e6b12683643272d7409eaf47b67b0189e2ebc2",
+    "bytes": 145198,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Knight.json",
+    "canonicalSha256": "80c4874e4e64c5b3f3d191cea353dbae9c6a5753dde9be1be4d4ead2d7c6b77e",
+    "bytes": 144628,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kollantay Assault.json",
+    "canonicalSha256": "3e4c8c30a805d74d49c7ba7f904893871530214eefaa3d8c6f4445c5ac31bff2",
+    "bytes": 145256,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kollantay Security.json",
+    "canonicalSha256": "4b32a850c20aa122adeac38624790ba34c556c13ca97b0316d1eaace7369a075",
+    "bytes": 145254,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Kollontay.json",
+    "canonicalSha256": "5d2147deb8ad12a02a5fcd7f6ae64779de288ccc38fabffec22ebd681ea5e91a",
+    "bytes": 145093,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Partisan.json",
+    "canonicalSha256": "a0ed78e43631dd0129cb656c5751e34dee0f44c1f3542dc22d84a403225917aa",
+    "bytes": 145324,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Raider.json",
+    "canonicalSha256": "b05873262bb40b972618c1cd85f6b766c115cab1e7b3c608f4b07cd155ba706e",
+    "bytes": 141780,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Rashala Guard.json",
+    "canonicalSha256": "be90ec81fb6b0c83908c277daa03998799a4a4bac9890d927ccaab124171c4aa",
+    "bytes": 145194,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Rashala.json",
+    "canonicalSha256": "460587c43ddcbc7608959e0335b33cd87a4e73fdde5aa46b18a61892b119d283",
+    "bytes": 145196,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Remnant Rifleman.json",
+    "canonicalSha256": "d6a1d72019273a3c8c2fcf81ef92b97a6c5f0a68eff8b6d0303f658ce136e83b",
+    "bytes": 149543,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Rogue.json",
+    "canonicalSha256": "ef797bc34b06775db49882cca35089422e70f1d612588231d3b35c4ba6702bd8",
+    "bytes": 142123,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Autorifleman.json",
+    "canonicalSha256": "6c35d5eae47fe660145ffe1a63b082954dc729d439ab98b3211b2c52ee94b5df",
+    "bytes": 175309,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Grenadier.json",
+    "canonicalSha256": "a672aebfd06f2f8b01ea1db62ca63fad87dcf6fae4b8f565b276e08360d9bc49",
+    "bytes": 175303,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Machinegunner.json",
+    "canonicalSha256": "0fddba95da4608c09767781fe737a41a5f9bcd8fe9ab9b315c2b8f2d1a82451f",
+    "bytes": 175311,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Marksman.json",
+    "canonicalSha256": "eb998934a5a6562ddaa397905d8e14fc23651b48a2067bd5480a79c20d0edefc",
+    "bytes": 175301,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Rifleman.json",
+    "canonicalSha256": "e3514d3880764c8c4cf500b309200d4f8746c04561a0def160059757838a7a83",
+    "bytes": 175301,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/RUAF Senior Rifleman.json",
+    "canonicalSha256": "6d9ce70a3677b7f274341f923eda33aa27dad547d1bbd85c99511227e6826a4a",
+    "bytes": 175314,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Sanitar Guard.json",
+    "canonicalSha256": "c6aca88d9ddf21f17015efbb8200f9477fd449c1bb62240ebf4aa7b1952876c0",
+    "bytes": 145212,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Sanitar.json",
+    "canonicalSha256": "d4020a1992f32b7da748685af997192ad542afce6a1c5cb929fd0a7168694450",
+    "bytes": 147590,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Santa Claus.json",
+    "canonicalSha256": "60ecaa908458d818cebdb0482e5dfa934002c17ddb7ca1993737cb9949ec405f",
+    "bytes": 144845,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Scav Group.json",
+    "canonicalSha256": "7c657cd00392e4a51631d3399a30ca60fcbf2df549744cf5aa201bce5a2f192a",
+    "bytes": 144886,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Scav.json",
+    "canonicalSha256": "130b168ab7fc0adcf433223447ff0d58748c83677e64416b3030cec7190f381c",
+    "bytes": 144870,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shadow of Tagilla Guard.json",
+    "canonicalSha256": "3c9cbc2a5ea89d1557adabd771bb326c4496000c6eee41ca246671cc3e1f5ca3",
+    "bytes": 145184,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shadow of Tagilla.json",
+    "canonicalSha256": "cce6070fa6f07b0208fcd727b0ef3312c83ff541578ab089d5a26d56a14f9f66",
+    "bytes": 145156,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shturman Guard.json",
+    "canonicalSha256": "44006a92e788b053a99295fd7d2899eaef7bf5359eec5c82738de3800e905efc",
+    "bytes": 145233,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Shturman.json",
+    "canonicalSha256": "2f4b47bd4153a41653ca16f3e365092725ad260274758ffbdb88b093ab1b9ff3",
+    "bytes": 145259,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Tagged and Cursed Scav.json",
+    "canonicalSha256": "add5fcfaf3961e20151a3d07753c816c52cc3cb3fc0082077100d18e407dafad",
+    "bytes": 144849,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Tagilla Guard.json",
+    "canonicalSha256": "c684ea9c3ead5f986985bf5ca745a1647980ed56ee658a8f48a752a66beb6fab",
+    "bytes": 144896,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Tagilla.json",
+    "canonicalSha256": "e51b4628b16163b0b5031d7c4e0e4ad55afd9ba1441ae759da08be4cbbc5770f",
+    "bytes": 145198,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Follower.json",
+    "canonicalSha256": "9217883f01b2925f97087a4a47a8bd41e1f19c4b3bb756469782c9185a9dbf75",
+    "bytes": 144935,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Marksman.json",
+    "canonicalSha256": "9344e7efe43494a33685e74c547a53c28ca3dd9e76ce3cf7b8d110ff336d8a73",
+    "bytes": 144939,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Officer.json",
+    "canonicalSha256": "1aef89734a6fff42abeedd5fbf8dc937792e4c41c8fd924e8551bb17483cff72",
+    "bytes": 144933,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/UNTAR Squad Leader.json",
+    "canonicalSha256": "1e68242fdfe3132dea568ea642bfbfa39dfcc47f9ed2097a1e82f05325443ed2",
+    "bytes": 144943,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Usec.json",
+    "canonicalSha256": "19251aef3de6574d0be65548516e7001fbf786c5888d3d7fd4487d637378b6a5",
+    "bytes": 141659,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Default Bot Config Values/Vengeful Killa.json",
+    "canonicalSha256": "9fb732d3f2f639415b126684dd9bd0779c4d27cf463071afce64f28d456a2f87",
+    "bytes": 145159,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/ConfigSettings.json",
+    "canonicalSha256": "11f8b28acd4452475c208dd767afb4d7773df70407a8aa0dfbb0d566e57963dd",
+    "bytes": 441,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Basmach.json",
+    "canonicalSha256": "f682b92aa264d8d02d40060491fc92181ae1020e9c110d982da2b8ce4200ee8e",
+    "bytes": 12906,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Bear.json",
+    "canonicalSha256": "2c3c2ebc028dd1ecc2442eef4a65506775639571ab9344cd1578c5510f126be3",
+    "bytes": 12899,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/BigPipe.json",
+    "canonicalSha256": "ed168e3a066733171edddadd12641e4dfc075b8ce4a8bc02db5a5fb08ed947b9",
+    "bytes": 12893,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/BirdEye.json",
+    "canonicalSha256": "8a6b0cbe09ffb5a2d2ea5d6ebcfcc646c80ede431e0b108c945d6bd2aaf280a2",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Assault.json",
+    "canonicalSha256": "f6efe56c9881a9fc6b9c319be1e6acf0313c85c49adf6efe52921c9561c27bda",
+    "bytes": 12916,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Breacher.json",
+    "canonicalSha256": "c047bf1b80fc90b329b65909051d3a2bb7c259912718b4d9afb697024b1cf011",
+    "bytes": 12918,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Lead.json",
+    "canonicalSha256": "9bc7cc00d41e63899d001cf03efb1ad0acf1b2099eae1bcb4ef8d7a838ae3bd2",
+    "bytes": 12910,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Black Division Support.json",
+    "canonicalSha256": "975de400790cf4eea9716bf12f8b1a64f4f4a2125901cb1a9d657bf1da650e6e",
+    "bytes": 12916,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Bloodhound.json",
+    "canonicalSha256": "d276578f44d68c499f4eff2a965a74d4f47464ca0b99e33a5a6a57ae732324e1",
+    "bytes": 12908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Crazy Scav Event.json",
+    "canonicalSha256": "1b81c07deb12f57c483c1d1466b5cbe41c7ff58c7aa4703be404a568398e5d54",
+    "bytes": 12980,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Cultist Priest.json",
+    "canonicalSha256": "9b1501933433a5d84e910fdd298c0a786049236d0ea259c3ae0bda73da02a71f",
+    "bytes": 12908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Cultist.json",
+    "canonicalSha256": "8508fa9edb74620b318e986d6e372bb42cd84af968db6e71b77ba596c468d649",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Assault.json",
+    "canonicalSha256": "965b909000f1c697aede67fe5330736af4de75d65176201ac135f16d46858d07",
+    "bytes": 12922,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Scout.json",
+    "canonicalSha256": "313af378d727a226072a33fb9121c1a8f66af40eb8d9dfc58c73a6052aac094e",
+    "bytes": 12918,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Security.json",
+    "canonicalSha256": "7a9e407d762684341716a06d0c8e9f3504db7b1d5252b2a057c938b10c882d26",
+    "bytes": 12924,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar Guard Snipe.json",
+    "canonicalSha256": "163f66fad82a9c6c59944e67db4300970579b1c69f5e85858667ce28359b5eb7",
+    "bytes": 12910,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gluhar.json",
+    "canonicalSha256": "18d8f00acdcc01a277a5dbceb03e2f64f515f1a62c93ee662387ea6de9fa7e65",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Gus.json",
+    "canonicalSha256": "cbc82baafb062fee557220ee7a20a56243b232bf5352c37a3b200bd812679065",
+    "bytes": 12902,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kaban Guard.json",
+    "canonicalSha256": "65bd87d36bc9c729b4ff03b4e7d43b0eaef11145b143b14e5bdeca555d7aad8a",
+    "bytes": 12904,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kaban Sniper.json",
+    "canonicalSha256": "8cb124b5a87ed72edc4918f0fd8d083e2bdededb8fc7f2049a8f93292412eb17",
+    "bytes": 12895,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kaban.json",
+    "canonicalSha256": "1ec992513e661e27f64f8856b70721c32ea9b8df1986268630ed6a16a9664dd4",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Killa.json",
+    "canonicalSha256": "cfa4bbdbd02e2693baf8f30691851850ef7c4092f82300a0bc4f0eb05c7b1f0c",
+    "bytes": 12888,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Knight.json",
+    "canonicalSha256": "45b65920624e22a2ad47f4d63fbce9016a5b16f588225398b9255409698b0af3",
+    "bytes": 12895,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kollantay Assault.json",
+    "canonicalSha256": "0683257035a65741aa151a89f9d8fd679bc8f51d713fe0a9b568ee5edb8c5314",
+    "bytes": 12921,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kollantay Security.json",
+    "canonicalSha256": "47d9c14d69363918fd34af01c790d8406068524317abe1c7949957e3908af807",
+    "bytes": 12923,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Kollontay.json",
+    "canonicalSha256": "abd2c80b83df66ade31865e2bc85ba8a5ff8a989a2d66a80dfde085fd93dbb95",
+    "bytes": 12905,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Partisan.json",
+    "canonicalSha256": "cd024c7980a1fcba043bfcfe4b03acca0605684850f5f28db6b53b1504dab83b",
+    "bytes": 12905,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Raider.json",
+    "canonicalSha256": "c60169abf08c7e01bc6dc9e60a3a6f378c6649c49481bed27b6533b57ea71594",
+    "bytes": 12891,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Rashala Guard.json",
+    "canonicalSha256": "9e99f64347a3f2a7f00c904e354f18f83c29a3a7dd6014fec37cd6a75daf7eb5",
+    "bytes": 12907,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Rashala.json",
+    "canonicalSha256": "511af899877568c29f810b045e0641034eea0e82422532fa160572e33c4cafea",
+    "bytes": 12893,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Rogue.json",
+    "canonicalSha256": "efbf50e8445d0a4bfa8f79cfb8cd096687440a1fe35b3d0a34f9c4d0a241363d",
+    "bytes": 12894,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Sanitar Guard.json",
+    "canonicalSha256": "97f6b347169997c94cea279f8f357088ec9de79afcdfc65b31c76f460e3ae393",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Sanitar.json",
+    "canonicalSha256": "bd066fdf1f0cbf7f0e71ddfe1533b6db5c1e50260f106800d1acded312ab0338",
+    "bytes": 12903,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Santa Claus.json",
+    "canonicalSha256": "b800412793a8571c2c5b26ca0cff317238064bb15042eea24d6397ac94a7ed85",
+    "bytes": 12899,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Scav Group.json",
+    "canonicalSha256": "c90b0cf6022f054ac1d751fc89e245975781324dc0df0d472526b473067304d8",
+    "bytes": 12963,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Scav.json",
+    "canonicalSha256": "6f92cd79e7ac0332b0da80d53aa0e4c753a87a152e135c408a009dd9df85abc8",
+    "bytes": 12932,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shadow of Tagilla Guard.json",
+    "canonicalSha256": "4b06c2cfd940511e4218fb9fa1c8bc81e09d52c8471e8ea773b5e3fd2c2137a1",
+    "bytes": 12915,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shadow of Tagilla.json",
+    "canonicalSha256": "2089729499593b2778649580ccff46f8d6e921a43d19a605053daac281c6a65e",
+    "bytes": 12906,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shturman Guard.json",
+    "canonicalSha256": "ca68abed8dc2a8c6d96ca360f8ebfa3d2eb64a4d86b39d988ba6e8a936a570ba",
+    "bytes": 12910,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Shturman.json",
+    "canonicalSha256": "87427d13c3a360e76aece3afebadc828a9d7a349829bda37e64eec7ed712ae8e",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Tagged and Cursed Scav.json",
+    "canonicalSha256": "11600bec0d80ec86575c472d1e9d620a8c01962f4e005acf14ab2bf28fc557c7",
+    "bytes": 12981,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Tagilla Guard.json",
+    "canonicalSha256": "72d4e33a2601c4146750d87b69e3283924db77a4aa94d188cde670ad515b2914",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Tagilla.json",
+    "canonicalSha256": "cca780955407f3370d984b12be42416d89a19e1e236f7153ee40a28dce4efb4a",
+    "bytes": 12894,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Usec.json",
+    "canonicalSha256": "bd3638d911a5b40d19321a0314712b131bcc20e84a20dc55da4611cfbb10c799",
+    "bytes": 12900,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/BotSettings/Vengeful Killa.json",
+    "canonicalSha256": "e715bc8c89c830b510262c441d65bfa1b3302b9d4a4a8ed520eb735d970d6552",
+    "bytes": 12902,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/GlobalSettings.json",
+    "canonicalSha256": "a42b0711e4bedba5cf8a8d3933f5303148b6e5abac2bcea9fa8a5c1242eae69a",
+    "bytes": 27778,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Info.json",
+    "canonicalSha256": "8fb4a7a87dc9a216af5a6c4caae209de0b8b3aac941acbe71005068918172741",
+    "bytes": 337,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/CHIMERA.json",
+    "canonicalSha256": "c70be80717ea0dc2fc9d4f1f08e47ae10acbdea5df76393a35d6fbbf22d89bf5",
+    "bytes": 122,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/DOORKICKER.json",
+    "canonicalSha256": "4d6fd9f7bf72a6962fa22e79dac39e8a84850637da2823e11d7b3a58cf2f52aa",
+    "bytes": 125,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/JACK_PYKE.json",
+    "canonicalSha256": "b557beb2177f014bc879f2ae8cbf7fad8296a90fdd7b23cf43aadb4207d8868e",
+    "bytes": 124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/MILTEC.json",
+    "canonicalSha256": "3627fd28d5c3aef66363a1e6f76abff22874cbf895e0f0384bca8c2afb526c9e",
+    "bytes": 121,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/Pilgrim.json",
+    "canonicalSha256": "08f313b5adaa41983ceed052396ed996cbe424ef13e2a31ac9e328dd95d8e5a8",
+    "bytes": 123,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/Raid.json",
+    "canonicalSha256": "d6c909f6334faa6698c4b17f55f24d539e1e439b98b9c60ec2dccadb1ec59c09",
+    "bytes": 121,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/TAN_ULACH.json",
+    "canonicalSha256": "ed0ec2fc8cda78a660941df3e1f2131d7bc748f5358345e471dd65e5a18f3ce6",
+    "bytes": 124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/ItemStealthValues/UNTAR_BLUE.json",
+    "canonicalSha256": "1a5bb7f03785a6c8360b75d944d939ce1295faa44a1481792f762bf6e99d97d0",
+    "bytes": 126,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Chad.json",
+    "canonicalSha256": "0928f55deb75120dc22231b6b1cb53a48f10d5a01aa43ec587e91a19486e2d51",
+    "bytes": 2905,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Coward.json",
+    "canonicalSha256": "74ec36eb7623de4f5fac662689746af173da9985c666180c4d40476fed5a5ea8",
+    "bytes": 3863,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/GigaChad.json",
+    "canonicalSha256": "7d3c4dc9920d83f9daa07c40e04851f15aa4b8d0e4b337ab924f589926e97088",
+    "bytes": 2889,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Normal.json",
+    "canonicalSha256": "30822afdef40ddb4e717f39bb7240760c46bd43682e129745e88f4089fce1ab7",
+    "bytes": 3787,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Rat.json",
+    "canonicalSha256": "a9fb50755c88e8f09da89da81f436be16f5c4c1cdf4054946bc0992221e109e6",
+    "bytes": 3817,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/SnappingTurtle.json",
+    "canonicalSha256": "e4ef529736cb0f685d0e8b88668d3f358fa676307e6cfc1e9a1bc95b65cd779c",
+    "bytes": 2938,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Timmy.json",
+    "canonicalSha256": "bacf34661db85f5aa9374f09e0dc97f1b5c863050408708e751be990bb68323e",
+    "bytes": 3762,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Personalities/Wreckless.json",
+    "canonicalSha256": "7cfca8e05d54f3b55afb6b15f6b1a900b01f24bfdc52bf420a01d4d18546182b",
+    "bytes": 3959,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Death Wish [Twitch Players]/Possible Item Types For Stealth Modifiers.json",
+    "canonicalSha256": "5ad80257bdc674915113d8128fb07083eeaf6ab94caa829ac0c28eeb00116601",
+    "bytes": 89,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Basmach.json",
+    "canonicalSha256": "eb74ae0a42ca40dfafd88119737550de9c8ebe46319dcb33307056d9984420b9",
+    "bytes": 12913,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Bear.json",
+    "canonicalSha256": "85a238e2ee75d8554a289c8ab42ca8add7a4f029f578c03cfc350d298c818585",
+    "bytes": 12897,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/BigPipe.json",
+    "canonicalSha256": "b84ff2258de0e966d614e0abc81c34db81909eedeaf5bfaffe39324c00973fd5",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/BirdEye.json",
+    "canonicalSha256": "9f860ef83681eaf03938c012e58207370c5df3c4649ac41863a588c629300f43",
+    "bytes": 12906,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Bloodhound.json",
+    "canonicalSha256": "03f0e2e364f9e69ccbbafc10cf9c30642d6a89939e504ad7b46f80853a4908af",
+    "bytes": 12910,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Crazy Scav Event.json",
+    "canonicalSha256": "90edaf0cbd3563fc7783e6162340cad770013de445b2b0be7251d85b6a3168b5",
+    "bytes": 12918,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Cultist Priest.json",
+    "canonicalSha256": "0b95e9ce9a888751d3b538862268223060a04f107ebdc86b116c0a2990aae5cc",
+    "bytes": 12911,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Cultist.json",
+    "canonicalSha256": "4d835bd44cb8990f9ba0ea8f74c54df3f9f898718abfeb9da1bfaa01c683cd58",
+    "bytes": 12904,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Assault.json",
+    "canonicalSha256": "5a45cb999bf168c047a591a3a89efbd09e48e6a93fb71f9283f7b125208e5fed",
+    "bytes": 12929,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Scout.json",
+    "canonicalSha256": "4651cc8da4a66363027369bcf18065c72b80c3e4a56b1b0a2d0515ce320c4e49",
+    "bytes": 12925,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Security.json",
+    "canonicalSha256": "2a7d86d80383096ce5972f39c798028db761eb40556c9aeffbbc7cf9c09f6739",
+    "bytes": 12931,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar Guard Snipe.json",
+    "canonicalSha256": "234b707c9e8a07a7930d4f67e50035a17cf7f4912056f903ce743ce7db459ce2",
+    "bytes": 12917,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gluhar.json",
+    "canonicalSha256": "cc9fb3e83bc1b09c004a2a14dbcc3c519fb84f5a06b934cdefaa2d8bbce9c0c6",
+    "bytes": 12904,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Gus.json",
+    "canonicalSha256": "e1d93711ad59807186842f2c38f9efa6aedb23d256645a7bd7338aa677e8e687",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kaban Guard.json",
+    "canonicalSha256": "02e68ea141b3f12bd95128b7f2b7eb6a6741166eb87d564503d724a89122fbff",
+    "bytes": 12911,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kaban Sniper.json",
+    "canonicalSha256": "6bb9dd6ea5d55034e70f8fe0643a20578daf0156cd8eed637da6696dc4090583",
+    "bytes": 12902,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kaban.json",
+    "canonicalSha256": "6032a5f1cd44f41c92ac2198ca8c305f6933560259a0eddea721745808014f07",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Killa.json",
+    "canonicalSha256": "f2cc62c3aaaac2e5ad662abd5310196f7f65e836b0d8edd26bc92e971b06d5bc",
+    "bytes": 12894,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Knight.json",
+    "canonicalSha256": "c401b779b01cd458fac7ce79da12e2a6fcd043f3910184138296d7bd38dc392e",
+    "bytes": 12900,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kollantay Assault.json",
+    "canonicalSha256": "70190a1449f96362bbc08c71a879bd68746e9e6d7ce9815a9eda03a245b32499",
+    "bytes": 12928,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kollantay Security.json",
+    "canonicalSha256": "c6347ab802fe59eea92d222b821d5c209a2fc1fb74b60467cccce0713e5e2e36",
+    "bytes": 12930,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Kollontay.json",
+    "canonicalSha256": "e05197d985f48dafc7ee3d1fc5204fb77c5e7b8882453f6f3c5396abe1778eab",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Partisan.json",
+    "canonicalSha256": "2c31fe16ed4c1729c8b6d0b4bbbd965e10ee08bfdfa7253d845be0d3794e48ab",
+    "bytes": 12908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Raider.json",
+    "canonicalSha256": "9a647fca5cc842815229ded9ea84a921f5081f893c13bc32c07999e9286a14db",
+    "bytes": 12895,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Rashala Guard.json",
+    "canonicalSha256": "577fc95ad7452b64db2278cceede14f1a7e68ce4d5e19c16be83e4e3fb9f2d62",
+    "bytes": 12914,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Rashala.json",
+    "canonicalSha256": "ecd055105a6c043b084dc88201f79b315f9a18f50aec3956481abf72eca39808",
+    "bytes": 12896,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Rogue.json",
+    "canonicalSha256": "2a84f44502dd57b8524c988887cdb13391eb0044e8d1201bec73fa2ff1cdc519",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Sanitar Guard.json",
+    "canonicalSha256": "9e1a19d23ae96ca5f71725df366e49d66a82cea788bac80549d81a6dacba1e23",
+    "bytes": 12916,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Sanitar.json",
+    "canonicalSha256": "c5eb91aaf801c3bd88a1f7db0c37d2a56b7f1158537ac65c63b4e6512e436276",
+    "bytes": 12906,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Santa Claus.json",
+    "canonicalSha256": "21feac30829d6feeeeaaa21472ac4ea8629f9330bf647d49a6237d171301595a",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Scav Group.json",
+    "canonicalSha256": "09231bb83abaea5be2061b1c411f23a4738fc2e412034ee63adf8fbbaf593a50",
+    "bytes": 12912,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Scav.json",
+    "canonicalSha256": "746d4a23e0db64cc6a1571a91af508c17a8764cbb930ff8401c27e89718411bd",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shadow of Tagilla Guard.json",
+    "canonicalSha256": "c0731a6de51e74bc20ef6f18362b7e6b5af5bbe3302e04844907a959421cbef9",
+    "bytes": 12921,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shadow of Tagilla.json",
+    "canonicalSha256": "e4012d445c0b992f6f962311a683805c545cfb251f8e9411e322b9d77a5c6d12",
+    "bytes": 12912,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shturman Guard.json",
+    "canonicalSha256": "4a186c816ecaf78697bda391467b41533dce8dd7693fc6141df19b69c3e9fc68",
+    "bytes": 12917,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Shturman.json",
+    "canonicalSha256": "9a48a7eab46333fbe7484ff2208512c7f05ba8707189c12bfcf8c24c129d6476",
+    "bytes": 12907,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Tagged and Cursed Scav.json",
+    "canonicalSha256": "32be0ce94f96a5a96f7bf15aaa4a12fa5e7dbdd7c3bc2ce2c45d1725ac22791c",
+    "bytes": 12920,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Tagilla Guard.json",
+    "canonicalSha256": "9f7826e9346ce0ef562e7eb1f188fa2c9aff308d97139257fe499b68fb77b575",
+    "bytes": 12908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Tagilla.json",
+    "canonicalSha256": "24a607e7218dbcf54b354e7972a29f6f379719091579a798cff4cefc3e9a7a6a",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Usec.json",
+    "canonicalSha256": "a22015a99d4f55d2451a4fbcef1e2e1c54afb5fc20eb713d0bc5db64b301d41d",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/BotSettings/Vengeful Killa.json",
+    "canonicalSha256": "59803c99c1592baffbca18b6f1bde4efb58fafd2d32f2c02364e7a82b05513f9",
+    "bytes": 12907,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/GlobalSettings.json",
+    "canonicalSha256": "0a60729501b9a072b41557bea47434bbb1e23a78dddc236c5760efdf1738e46e",
+    "bytes": 27997,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Info.json",
+    "canonicalSha256": "e5747954928a39e5da1d3256f0b7e878a6af23ddf8cd303e23a5bc5a078b6ca7",
+    "bytes": 346,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/CHIMERA.json",
+    "canonicalSha256": "c70be80717ea0dc2fc9d4f1f08e47ae10acbdea5df76393a35d6fbbf22d89bf5",
+    "bytes": 122,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/DOORKICKER.json",
+    "canonicalSha256": "4d6fd9f7bf72a6962fa22e79dac39e8a84850637da2823e11d7b3a58cf2f52aa",
+    "bytes": 125,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/JACK_PYKE.json",
+    "canonicalSha256": "b557beb2177f014bc879f2ae8cbf7fad8296a90fdd7b23cf43aadb4207d8868e",
+    "bytes": 124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/MILTEC.json",
+    "canonicalSha256": "3627fd28d5c3aef66363a1e6f76abff22874cbf895e0f0384bca8c2afb526c9e",
+    "bytes": 121,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/Pilgrim.json",
+    "canonicalSha256": "08f313b5adaa41983ceed052396ed996cbe424ef13e2a31ac9e328dd95d8e5a8",
+    "bytes": 123,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/Raid.json",
+    "canonicalSha256": "d6c909f6334faa6698c4b17f55f24d539e1e439b98b9c60ec2dccadb1ec59c09",
+    "bytes": 121,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/TAN_ULACH.json",
+    "canonicalSha256": "ed0ec2fc8cda78a660941df3e1f2131d7bc748f5358345e471dd65e5a18f3ce6",
+    "bytes": 124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/ItemStealthValues/UNTAR_BLUE.json",
+    "canonicalSha256": "1a5bb7f03785a6c8360b75d944d939ce1295faa44a1481792f762bf6e99d97d0",
+    "bytes": 126,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Chad.json",
+    "canonicalSha256": "40d6fa7993614278a50f0eb33bd56a83416dfe1f7fceae149ae07c4365da6325",
+    "bytes": 2901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Coward.json",
+    "canonicalSha256": "d5177a3d61888e1cce856ad96b53e0db07a30dc129e5967ae9ae207aaf3bf8e6",
+    "bytes": 3876,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/GigaChad.json",
+    "canonicalSha256": "0e7b5b1afd6c5a66958bba61fb1230b64ed69c4c60ad4671661c4bd081dafc66",
+    "bytes": 2887,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Normal.json",
+    "canonicalSha256": "ff7964c01357d74ffedd4b8c20d5bbca0dd9a0368e12032ed6ab85b3eba209e2",
+    "bytes": 3800,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Rat.json",
+    "canonicalSha256": "75e2aef9960c3ce5df14b7035585b2ade2018e653b69541f352bcf0f5c92e343",
+    "bytes": 3833,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/SnappingTurtle.json",
+    "canonicalSha256": "1becbd76bcac1a3c1e2b08ed029714ec562da6e9d981465338f5114b5c5e33f3",
+    "bytes": 2936,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Timmy.json",
+    "canonicalSha256": "64b7e7b68386fed24f301bc66c99ce17384b13cc7ac8f2ca044889b7b24870be",
+    "bytes": 3775,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Personalities/Wreckless.json",
+    "canonicalSha256": "b6f2980ef3db1845a8d85f3cb9ed9a5f5e460fc6530b1788e49991090eaad4b5",
+    "bytes": 3930,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified] Copy(0)/Possible Item Types For Stealth Modifiers.json",
+    "canonicalSha256": "5ad80257bdc674915113d8128fb07083eeaf6ab94caa829ac0c28eeb00116601",
+    "bytes": 89,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Basmach.json",
+    "canonicalSha256": "eb74ae0a42ca40dfafd88119737550de9c8ebe46319dcb33307056d9984420b9",
+    "bytes": 12913,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Bear.json",
+    "canonicalSha256": "85a238e2ee75d8554a289c8ab42ca8add7a4f029f578c03cfc350d298c818585",
+    "bytes": 12897,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/BigPipe.json",
+    "canonicalSha256": "b84ff2258de0e966d614e0abc81c34db81909eedeaf5bfaffe39324c00973fd5",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/BirdEye.json",
+    "canonicalSha256": "9f860ef83681eaf03938c012e58207370c5df3c4649ac41863a588c629300f43",
+    "bytes": 12906,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Bloodhound.json",
+    "canonicalSha256": "03f0e2e364f9e69ccbbafc10cf9c30642d6a89939e504ad7b46f80853a4908af",
+    "bytes": 12910,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Crazy Scav Event.json",
+    "canonicalSha256": "90edaf0cbd3563fc7783e6162340cad770013de445b2b0be7251d85b6a3168b5",
+    "bytes": 12918,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Cultist Priest.json",
+    "canonicalSha256": "0b95e9ce9a888751d3b538862268223060a04f107ebdc86b116c0a2990aae5cc",
+    "bytes": 12911,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Cultist.json",
+    "canonicalSha256": "4d835bd44cb8990f9ba0ea8f74c54df3f9f898718abfeb9da1bfaa01c683cd58",
+    "bytes": 12904,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Assault.json",
+    "canonicalSha256": "5a45cb999bf168c047a591a3a89efbd09e48e6a93fb71f9283f7b125208e5fed",
+    "bytes": 12929,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Scout.json",
+    "canonicalSha256": "4651cc8da4a66363027369bcf18065c72b80c3e4a56b1b0a2d0515ce320c4e49",
+    "bytes": 12925,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Security.json",
+    "canonicalSha256": "2a7d86d80383096ce5972f39c798028db761eb40556c9aeffbbc7cf9c09f6739",
+    "bytes": 12931,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar Guard Snipe.json",
+    "canonicalSha256": "234b707c9e8a07a7930d4f67e50035a17cf7f4912056f903ce743ce7db459ce2",
+    "bytes": 12917,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gluhar.json",
+    "canonicalSha256": "cc9fb3e83bc1b09c004a2a14dbcc3c519fb84f5a06b934cdefaa2d8bbce9c0c6",
+    "bytes": 12904,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Gus.json",
+    "canonicalSha256": "e1d93711ad59807186842f2c38f9efa6aedb23d256645a7bd7338aa677e8e687",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kaban Guard.json",
+    "canonicalSha256": "02e68ea141b3f12bd95128b7f2b7eb6a6741166eb87d564503d724a89122fbff",
+    "bytes": 12911,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kaban Sniper.json",
+    "canonicalSha256": "6bb9dd6ea5d55034e70f8fe0643a20578daf0156cd8eed637da6696dc4090583",
+    "bytes": 12902,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kaban.json",
+    "canonicalSha256": "6032a5f1cd44f41c92ac2198ca8c305f6933560259a0eddea721745808014f07",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Killa.json",
+    "canonicalSha256": "f2cc62c3aaaac2e5ad662abd5310196f7f65e836b0d8edd26bc92e971b06d5bc",
+    "bytes": 12894,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Knight.json",
+    "canonicalSha256": "c401b779b01cd458fac7ce79da12e2a6fcd043f3910184138296d7bd38dc392e",
+    "bytes": 12900,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kollantay Assault.json",
+    "canonicalSha256": "70190a1449f96362bbc08c71a879bd68746e9e6d7ce9815a9eda03a245b32499",
+    "bytes": 12928,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kollantay Security.json",
+    "canonicalSha256": "c6347ab802fe59eea92d222b821d5c209a2fc1fb74b60467cccce0713e5e2e36",
+    "bytes": 12930,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Kollontay.json",
+    "canonicalSha256": "e05197d985f48dafc7ee3d1fc5204fb77c5e7b8882453f6f3c5396abe1778eab",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Partisan.json",
+    "canonicalSha256": "2c31fe16ed4c1729c8b6d0b4bbbd965e10ee08bfdfa7253d845be0d3794e48ab",
+    "bytes": 12908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Raider.json",
+    "canonicalSha256": "9a647fca5cc842815229ded9ea84a921f5081f893c13bc32c07999e9286a14db",
+    "bytes": 12895,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Rashala Guard.json",
+    "canonicalSha256": "577fc95ad7452b64db2278cceede14f1a7e68ce4d5e19c16be83e4e3fb9f2d62",
+    "bytes": 12914,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Rashala.json",
+    "canonicalSha256": "ecd055105a6c043b084dc88201f79b315f9a18f50aec3956481abf72eca39808",
+    "bytes": 12896,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Remnant Rifleman.json",
+    "canonicalSha256": "f516c7f133c53a9b240bd03f21cbdefdfc895ba44f4b0a6d9a3355a12c0242d3",
+    "bytes": 12918,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Rogue.json",
+    "canonicalSha256": "2a84f44502dd57b8524c988887cdb13391eb0044e8d1201bec73fa2ff1cdc519",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Autorifleman.json",
+    "canonicalSha256": "f0fcc23472516e51a3a5d4a65657bd9b9dcac02c200b843e1a6f6d24a23d9ead",
+    "bytes": 12917,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Grenadier.json",
+    "canonicalSha256": "68c764a24d6e897d1157ebf0b4360ece3aa78e1a240101edecc14531a121e043",
+    "bytes": 12911,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Machinegunner.json",
+    "canonicalSha256": "2c1c178fe76308b61da45980efa9891bde2597704c1d1feab3092bc2351b18c0",
+    "bytes": 12919,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Marksman.json",
+    "canonicalSha256": "0c2cd900f49e06b50d817861c9f0c17f45e5a0ea7a028e2b7cc3aa8152b11305",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Rifleman.json",
+    "canonicalSha256": "9000be50ca61adf3ffae88b6aa75692dc8a59dc8638794329e0411db590e1bf4",
+    "bytes": 12909,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/RUAF Senior Rifleman.json",
+    "canonicalSha256": "fcc518d71d16acf758206361a4f92450e0d72f37f42d3f5e5e912740a5fa375c",
+    "bytes": 12922,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Sanitar Guard.json",
+    "canonicalSha256": "9e1a19d23ae96ca5f71725df366e49d66a82cea788bac80549d81a6dacba1e23",
+    "bytes": 12916,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Sanitar.json",
+    "canonicalSha256": "c5eb91aaf801c3bd88a1f7db0c37d2a56b7f1158537ac65c63b4e6512e436276",
+    "bytes": 12906,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Santa Claus.json",
+    "canonicalSha256": "21feac30829d6feeeeaaa21472ac4ea8629f9330bf647d49a6237d171301595a",
+    "bytes": 12901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Scav Group.json",
+    "canonicalSha256": "09231bb83abaea5be2061b1c411f23a4738fc2e412034ee63adf8fbbaf593a50",
+    "bytes": 12912,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Scav.json",
+    "canonicalSha256": "746d4a23e0db64cc6a1571a91af508c17a8764cbb930ff8401c27e89718411bd",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shadow of Tagilla Guard.json",
+    "canonicalSha256": "c0731a6de51e74bc20ef6f18362b7e6b5af5bbe3302e04844907a959421cbef9",
+    "bytes": 12921,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shadow of Tagilla.json",
+    "canonicalSha256": "e4012d445c0b992f6f962311a683805c545cfb251f8e9411e322b9d77a5c6d12",
+    "bytes": 12912,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shturman Guard.json",
+    "canonicalSha256": "4a186c816ecaf78697bda391467b41533dce8dd7693fc6141df19b69c3e9fc68",
+    "bytes": 12917,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Shturman.json",
+    "canonicalSha256": "9a48a7eab46333fbe7484ff2208512c7f05ba8707189c12bfcf8c24c129d6476",
+    "bytes": 12907,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Tagged and Cursed Scav.json",
+    "canonicalSha256": "32be0ce94f96a5a96f7bf15aaa4a12fa5e7dbdd7c3bc2ce2c45d1725ac22791c",
+    "bytes": 12920,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Tagilla Guard.json",
+    "canonicalSha256": "9f7826e9346ce0ef562e7eb1f188fa2c9aff308d97139257fe499b68fb77b575",
+    "bytes": 12908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Tagilla.json",
+    "canonicalSha256": "24a607e7218dbcf54b354e7972a29f6f379719091579a798cff4cefc3e9a7a6a",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Follower.json",
+    "canonicalSha256": "fb01c96b2f3026813be1431c59f8a1ebb623aed25443f9fe4f826b98a84c423f",
+    "bytes": 12911,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Marksman.json",
+    "canonicalSha256": "8948744b6dcf6581c3024ac7caf81de99be1f9daad37b6030b59fd62c8a479e5",
+    "bytes": 12919,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Officer.json",
+    "canonicalSha256": "d36b8eed1ac68f04b674330af14433029f9d1497381ad6e23856e425a1e10f71",
+    "bytes": 12912,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/UNTAR Squad Leader.json",
+    "canonicalSha256": "460fc70288a3df3ea4a167c4a5724580dbafb12845c3c26cc725b9b62d417503",
+    "bytes": 12915,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Usec.json",
+    "canonicalSha256": "a22015a99d4f55d2451a4fbcef1e2e1c54afb5fc20eb713d0bc5db64b301d41d",
+    "bytes": 12898,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/BotSettings/Vengeful Killa.json",
+    "canonicalSha256": "59803c99c1592baffbca18b6f1bde4efb58fafd2d32f2c02364e7a82b05513f9",
+    "bytes": 12907,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/GlobalSettings.json",
+    "canonicalSha256": "0a60729501b9a072b41557bea47434bbb1e23a78dddc236c5760efdf1738e46e",
+    "bytes": 27997,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Info.json",
+    "canonicalSha256": "13e0c535e15c6be7e2f4bec71ee1e580f21c055260bb77e346d04d655631b1c3",
+    "bytes": 338,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/CHIMERA.json",
+    "canonicalSha256": "c70be80717ea0dc2fc9d4f1f08e47ae10acbdea5df76393a35d6fbbf22d89bf5",
+    "bytes": 122,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/DOORKICKER.json",
+    "canonicalSha256": "4d6fd9f7bf72a6962fa22e79dac39e8a84850637da2823e11d7b3a58cf2f52aa",
+    "bytes": 125,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/JACK_PYKE.json",
+    "canonicalSha256": "b557beb2177f014bc879f2ae8cbf7fad8296a90fdd7b23cf43aadb4207d8868e",
+    "bytes": 124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/MILTEC.json",
+    "canonicalSha256": "3627fd28d5c3aef66363a1e6f76abff22874cbf895e0f0384bca8c2afb526c9e",
+    "bytes": 121,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/Pilgrim.json",
+    "canonicalSha256": "08f313b5adaa41983ceed052396ed996cbe424ef13e2a31ac9e328dd95d8e5a8",
+    "bytes": 123,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/Raid.json",
+    "canonicalSha256": "d6c909f6334faa6698c4b17f55f24d539e1e439b98b9c60ec2dccadb1ec59c09",
+    "bytes": 121,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/TAN_ULACH.json",
+    "canonicalSha256": "ed0ec2fc8cda78a660941df3e1f2131d7bc748f5358345e471dd65e5a18f3ce6",
+    "bytes": 124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/ItemStealthValues/UNTAR_BLUE.json",
+    "canonicalSha256": "1a5bb7f03785a6c8360b75d944d939ce1295faa44a1481792f762bf6e99d97d0",
+    "bytes": 126,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Chad.json",
+    "canonicalSha256": "40d6fa7993614278a50f0eb33bd56a83416dfe1f7fceae149ae07c4365da6325",
+    "bytes": 2901,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Coward.json",
+    "canonicalSha256": "d5177a3d61888e1cce856ad96b53e0db07a30dc129e5967ae9ae207aaf3bf8e6",
+    "bytes": 3876,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/GigaChad.json",
+    "canonicalSha256": "0e7b5b1afd6c5a66958bba61fb1230b64ed69c4c60ad4671661c4bd081dafc66",
+    "bytes": 2887,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Normal.json",
+    "canonicalSha256": "ff7964c01357d74ffedd4b8c20d5bbca0dd9a0368e12032ed6ab85b3eba209e2",
+    "bytes": 3800,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Rat.json",
+    "canonicalSha256": "75e2aef9960c3ce5df14b7035585b2ade2018e653b69541f352bcf0f5c92e343",
+    "bytes": 3833,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/SnappingTurtle.json",
+    "canonicalSha256": "1becbd76bcac1a3c1e2b08ed029714ec562da6e9d981465338f5114b5c5e33f3",
+    "bytes": 2936,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Timmy.json",
+    "canonicalSha256": "64b7e7b68386fed24f301bc66c99ce17384b13cc7ac8f2ca044889b7b24870be",
+    "bytes": 3775,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Personalities/Wreckless.json",
+    "canonicalSha256": "b6f2980ef3db1845a8d85f3cb9ed9a5f5e460fc6530b1788e49991090eaad4b5",
+    "bytes": 3930,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "BepInEx/plugins/SAIN/Presets/Less Difficult [Modified]/Possible Item Types For Stealth Modifiers.json",
+    "canonicalSha256": "5ad80257bdc674915113d8128fb07083eeaf6ab94caa829ac0c28eeb00116601",
+    "bytes": 89,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/[SVM] Server Value Modifier/Loader/loader.json",
+    "canonicalSha256": "0aa078a63779d66ea96047b52dae9bb9ec82650d6bd97aada463db920e02319e",
+    "bytes": 38,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/[SVM] Server Value Modifier/Presets/Noname.json",
+    "canonicalSha256": "dafce509c28dbe539c935b41194eeaa4d8c900615027ef233156b75ddcf0b29d",
+    "bytes": 26219,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/acidphantasm-addsecretexfilnotestocaches/config.json",
+    "canonicalSha256": "cd762fbacfc6149b423c76e3c152c3af7d1ac41ac14c96390be68c6bd6980fca",
+    "bytes": 22,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/acidphantasm-bosseshavegpcoins/config.json",
+    "canonicalSha256": "2bd85d7a3f1cf5be06f1fdcfff629c353acb89f1f1e517e1a050ccb8ae971dc0",
+    "bytes": 55,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/acidphantasm-enablelabyrinth/config.json",
+    "canonicalSha256": "bcc8e52bcd57f331564cdd3bbcbd6735cf787fe15e7b9327b09ff2d3fcbc6de2",
+    "bytes": 454,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/acidphantasm-simpleworkoutqte/config.json",
+    "canonicalSha256": "db4db4a2232849d63614f55d2e4bde2975924e7f413c3c7dc483fbde69f44be0",
+    "bytes": 1358,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/ArmorGreatAgain/config.json",
+    "canonicalSha256": "c6775a99fd2588f1cfde33fb1e01e5b8b172da99f109848b74625bb17f625ddb",
+    "bytes": 575,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/BackdoorBanditServer/config/config.json",
+    "canonicalSha256": "f6ab43af27bb2c32779e507df3bcf6d76a8d8af98be270de315859b90c0a22ad",
+    "bytes": 2314,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/BotCallsigns/config.json",
+    "canonicalSha256": "c4e582d3b69665a985478b871198b3bf4989f197ee0fda0a218ac3ee16bcab3b",
+    "bytes": 103,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/BotCallsigns/nameData/userDefinedNames.json",
+    "canonicalSha256": "b419f6828f5be527605d2c205b60e68a13e92dd4f4cf592420e2b511a9062c9f",
+    "bytes": 43,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/fika-server/assets/configs/fika.jsonc",
+    "canonicalSha256": "bbbc55c11fbaf83ae8307412da00ecd4aa97c64c2778ea8d9052ccfcbae1aaee",
+    "bytes": 1490,
+    "exactHostedGameplayBytes": false,
+    "hostIdentitySanitized": true
+  },
+  {
+    "path": "SPT/user/mods/fleasimulator/loader.json",
+    "canonicalSha256": "89e694850d099a1510de2386dd1bce92dd1babb92c45c904bc63be66ea8e06cb",
+    "bytes": 25,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/fleasimulator/Presets/default.jsonc",
+    "canonicalSha256": "f2cb64e715ff24138afcc8771504e38f62657ac2c7ace349968fc6d14a00fe55",
+    "bytes": 15875,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/HoodsEnergyDrinks/config/config.jsonc",
+    "canonicalSha256": "995a03f4763ebe23cf0ec35a3eee9c4f21709df8afdfb938e4e4d8f1969ae52a",
+    "bytes": 20202,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/MoreBotsServer/config.jsonc",
+    "canonicalSha256": "66af6f2d717b34c580cab9aee44df7fb312341e87b39dc0cff5bb90a8fa03e1e",
+    "bytes": 62,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/NarcoNet-Server/config.yaml",
+    "canonicalSha256": "76721aa5e275d2283a70944a862bdde106f7eeef23c56f83ae28a5ec40c0bfdf",
+    "bytes": 2886,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/OldTarkovMovementServer/Config/settings.jsonc",
+    "canonicalSha256": "73f06c9d36fd6fc9e9d2fcc038e8ce51b977e2c96accb075fb6ba619863e7ec1",
+    "bytes": 908,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/ozen-Foldables/config/config.json",
+    "canonicalSha256": "733569e46675982bee668a250d779f8cf2e12000530af07797e38d67185dd5e4",
+    "bytes": 2401,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/ozen-Foldables/config/locales/en.json",
+    "canonicalSha256": "2b08608febc64b2317bcffda390639fd179392fefb4d3c9f95c7df141af37555",
+    "bytes": 1285,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/ozen-Foldables/config/locales/ru.json",
+    "canonicalSha256": "413e9f17d62ae9721d4a81c55c335c881f1c8839bb8ffce546b1e5f3eaa4e9e2",
+    "bytes": 1938,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/PenaltiesRemoved/config.jsonc",
+    "canonicalSha256": "5006b528b4254c006d2e0ef853378e202842921284c13db1dbfe8cecf29f98e9",
+    "bytes": 1630,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/platinum-theblacklist/Config/advancedConfig.jsonc",
+    "canonicalSha256": "f44fc3bebb811dda1aacf1d87c1bf175ea2e6016d044926ca08f5b00cefe5e31",
+    "bytes": 2678,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/platinum-theblacklist/Config/config.jsonc",
+    "canonicalSha256": "3e2ffc06f077e0781f18e341533ee85be6caa3382c23e66536695a3c2ab524cc",
+    "bytes": 11124,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/Refringe-BetterBackpacks/config.json",
+    "canonicalSha256": "9cbfb0ce9d91be0e31377a2a8f8f734e928d72abe6a1c4a0d82ac6e80e300295",
+    "bytes": 11132,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/character/equipmentConflictsConfig.json",
+    "canonicalSha256": "5ae52b090d0169c51626352a497e5987293e5e610519656d2737470fbb9d2c1e",
+    "bytes": 5919,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/character/healthConfig.json",
+    "canonicalSha256": "48c9ea758bc16bc7896540267323ead4a357809476d3a75fccc9cff04245b1ec",
+    "bytes": 2452,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/character/holsterSlotConfig.json",
+    "canonicalSha256": "34d6b83beaad0147e28b3f439a9fbb7157638e2c6fa41672389df2616ffe6cf0",
+    "bytes": 2341,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/character/skillsConfig.json",
+    "canonicalSha256": "2455c555abed283476a3ab249abd5471235ff590407dfbe6af45ff8b595fe623",
+    "bytes": 5565,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/character/specialSlotsConfig.json",
+    "canonicalSha256": "18d9e905eaf294676ef7f69a0c147b194e802f854211d9fc8b58e7f446fb7190",
+    "bytes": 1603,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/character/weightLimitsConfig.json",
+    "canonicalSha256": "ed2eb41ec6d3190a91da6ddca9fb6787f18faf4b1c8e670b8456a661d91bef57",
+    "bytes": 236,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/clientConfig.json",
+    "canonicalSha256": "d36d4e2bb3edea0803af9a493153773778900bb4d56443fc5a4db1938eba36fe",
+    "bytes": 4523,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/economy/fleaMarketConfig.json",
+    "canonicalSha256": "d5c0d14cbb962a4eb18bd6f4ff656818c9874b7a3f5074e6c306961a678334d6",
+    "bytes": 3015,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/economy/handbookPricesConfig.json",
+    "canonicalSha256": "a082e186ba8eec2f8af52e42cd0c13ae8cc613d1bd2f53f9c8ca5fa6b4901c3f",
+    "bytes": 2092,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/economy/insuranceConfig.json",
+    "canonicalSha256": "0a15dc874058674e415f6f0e5faef938fd7d13c0387679b138747e681297b044",
+    "bytes": 5457,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/hideout/craftingConfig.json",
+    "canonicalSha256": "f32d2f1194ca8745302598d87401690c5e4a4d46d76b6bcf2a9bf9c6a5a37515",
+    "bytes": 227582,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/hideout/hideoutAreasConfig.json",
+    "canonicalSha256": "b02ce151365a998615a9fdb6f44b3fdf56eb8823b15a54db7e4b269417b3e317",
+    "bytes": 63719,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/hideout/hideoutBonusesConfig.json",
+    "canonicalSha256": "9fc3090acae47aac56eed5fcc49c905475bf1060bb1329752b8cec8c01bb3b2c",
+    "bytes": 19059,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/hideout/hideoutMiscConfig.json",
+    "canonicalSha256": "9ca7236d430b359af6aac08d29debf69c46f79552e594b48d30896cd3a6a2f0f",
+    "bytes": 2246,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemContext/itemContextConfig.json",
+    "canonicalSha256": "2530d414f7d0fbdf9caac2eba57b1cbb8d615f5eefaeb1bc581c73e42dc1046c",
+    "bytes": 17067,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/containerSizes.json",
+    "canonicalSha256": "1baba4c1438e4e5814b729d556828f9eef6c2d9f1688792b2abeb298d0627456",
+    "bytes": 52216,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/faceCovers.json",
+    "canonicalSha256": "5858ff6ccaa5ef68d47c7ee299b324e121612b0d2913adfc5faf5a87b5c3a915",
+    "bytes": 6680,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/gearPenalties.json",
+    "canonicalSha256": "abf43dc548d738efff361ead781da0b8352005cd64ac081f429d0d544b4e768b",
+    "bytes": 853,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/keys.json",
+    "canonicalSha256": "bc0b72040924ea060a956e0ffcd40c0590586eb8a9d257ce65df051bdb18cf48",
+    "bytes": 420,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/medical.json",
+    "canonicalSha256": "e5e83be4a8463850608ca3e05a7976143c546928b83c3855561f4b3db5e1044a",
+    "bytes": 877,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/stackSizes.json",
+    "canonicalSha256": "221e4146f271388030ed6d5b9693ef515186434b584890a1f10bf36d1fcd2e31",
+    "bytes": 1115,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemStats/weights.json",
+    "canonicalSha256": "e82ceeb0e10bcbc69b8bb8ea1cacdc87d665fe4146e1d460d5700248f17b5c1c",
+    "bytes": 214,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/ammo.json",
+    "canonicalSha256": "21f8d458ea675e7d30c9407d32d13cc9de9c517bfa2fe13ffb60f8032e8ae304",
+    "bytes": 29761,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/armorPlates.json",
+    "canonicalSha256": "5ec8cd93ed63191e4114ee32ce2c9b4599d84015b94f7e7ec59c61ac5c9ff1aa",
+    "bytes": 6101,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/categoryRules.json",
+    "canonicalSha256": "4c126d0d88a007a9b6ca7d933727170f7e3a63f62a25519feee75c5d87324daa",
+    "bytes": 17081,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/headphones.json",
+    "canonicalSha256": "aecd122e76526151aa59d0926a803ed03300e2d4a5d6b00d26e554808bbba5b1",
+    "bytes": 1499,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/injectors.json",
+    "canonicalSha256": "4dda1d41a22a04585e07899df945cee98f2d5b4e6f5e88aa64170754cbc37f91",
+    "bytes": 599,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/itemTiersConfig.json",
+    "canonicalSha256": "b8dfd81e7dcd19f6d88465d08e49dbe12c8df7d24f5c5f6c3777d163b2fd7a13",
+    "bytes": 3458,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/keys.json",
+    "canonicalSha256": "d855fa7f7cc079a1206c0c8cc0d15c51e4920bbd9751d62321a2c5a1b1728e50",
+    "bytes": 1715,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/priceRules.json",
+    "canonicalSha256": "100072b8f68a34a63aa14b4736392ea67b505193d674c13d8e0782cb545ee38b",
+    "bytes": 543,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/itemTiers/weapons.json",
+    "canonicalSha256": "46835d7d1566d10df1d25200ade5c49a974a051637eb4d3a5152275d9526d717",
+    "bytes": 221,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/locales/localesMainConfig.json",
+    "canonicalSha256": "72cc856dc92c8604afbfbfbddd4c98d7209f7d38335f4c01fca1fec16d5c598e",
+    "bytes": 19692,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/loot/lootConfig.json",
+    "canonicalSha256": "11806f6883180a974b753ee0c6df274b02d940245792a7f0988681c4611763e1",
+    "bytes": 12635,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/miscSettings/logConfig.json",
+    "canonicalSha256": "cbd879d7486b8a62aacedf25f3df966c10b27895d0c214f3587e4fd3c882afd2",
+    "bytes": 336,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/miscSettings/miscSettingsConfig.json",
+    "canonicalSha256": "9e70b6a92e7dbb5c99647cc559eea2372a5e4352ef158e3586e960cca614b70a",
+    "bytes": 423,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/miscSettings/repairConfig.json",
+    "canonicalSha256": "7b93bc4b85981e0279b38870c15d61c6b6195c6444a83e4c290dd2f6ec2488bb",
+    "bytes": 4897,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/profiles/profilesConfig.json",
+    "canonicalSha256": "34194247416cf98cc43c2953647d805df6dedd7e438ae44ceed7fcc04fa2099a",
+    "bytes": 3273,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/profiles/templates/exampleProfile.json",
+    "canonicalSha256": "aac51b2baf1b6a21add611f4bd617828a4b4f2c3abdbd6e20221d6c301e7e89f",
+    "bytes": 9547,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/quests/questsConfig.json",
+    "canonicalSha256": "e61afa44116517bf8126387f01eb400cd67b54bdb1fbe03f34635dab7bf9f7f0",
+    "bytes": 33,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/raids/raidsConfig.json",
+    "canonicalSha256": "3b5a3dd894830bc59493e3620aca41c45aab716f677c0917f2755d6b6c06f5e5",
+    "bytes": 1356,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/raids/weatherConfig.json",
+    "canonicalSha256": "2d7c6809053a6c6fa0f56414aebfc2c751e5485e91eda616bf300b4baf3d99f3",
+    "bytes": 3552,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/buybackConfig.json",
+    "canonicalSha256": "450cc50eaaffd9b1cdebf821662b0827d6017ad6d379e5d99744460e319efdaa",
+    "bytes": 2689,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/customTraderConfig.json",
+    "canonicalSha256": "df2ddb29fc60a5a35ccc97563eb038c56258d0f74b3f30b8f31ef1a3675dfec9",
+    "bytes": 2973,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/defaultTradesConfig.json",
+    "canonicalSha256": "3a56d9a82e5222e3658e97c4a3461e7de336cc5c84c5fd2a3b6341967f1af293",
+    "bytes": 5713,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/fenceConfig.json",
+    "canonicalSha256": "0ebda410ed6bdc6db3e660e048fa93906e6a8f2dac7dfccf6bd2c1c6517aedc7",
+    "bytes": 29803,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/manualTradesConfig.json",
+    "canonicalSha256": "a7fb113031d778714aa7081e55a2a0382d408d6b905c1e8cd1087e49baf12e7d",
+    "bytes": 8068,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/routedTradesConfig.json",
+    "canonicalSha256": "968657d69a37c324eb975d9f5189abffed9f2766f2b945a796c71399330f2b56",
+    "bytes": 36159,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/supplyConfig.json",
+    "canonicalSha256": "c3a81b4a6c7abb7b94c5eb431f2e8110e6865e3c5cd320c837134422117a6ac5",
+    "bytes": 6135,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/traders/traderMiscSettingsConfig.json",
+    "canonicalSha256": "e99efef0857690e4e5235d331bc34ee3a8a3e0a7d045735b9938ddaa6f38b989",
+    "bytes": 13150,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/ui/avatarsConfig.json",
+    "canonicalSha256": "15b3f7e67670e9ea6bdbbb03f9fd35d911d1bb037409eb112cbd8911ddae1cdf",
+    "bytes": 709,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/ui/clientConfig.json",
+    "canonicalSha256": "d36d4e2bb3edea0803af9a493153773778900bb4d56443fc5a4db1938eba36fe",
+    "bytes": 4523,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/RZEssentials/config/ui/localesConfig.json",
+    "canonicalSha256": "dc11237801d6f4c5887fe500faebb266ebf2c69ee803f64e1641091eeb2afbcd",
+    "bytes": 22118,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/Scavs4All/config.json",
+    "canonicalSha256": "b908a9a60fb1961d5be074a3e883df6a7a903c43e48865a4cbe3c127b1e866fb",
+    "bytes": 141,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/Skwizzy-LootingBots-ServerMod/Config/config.json",
+    "canonicalSha256": "2addcb8ab13f2993c5b0a1f5f363d769cadd462864c2d3f18f5910875ab9d1b7",
+    "bytes": 64,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/Solarint-SAIN-ServerMod/Data/NicknamePersonalities.json",
+    "canonicalSha256": "630ff77ee989643352f8f33c27a808416a115ecbfb3ade7f41ae0dca94f43ca6",
+    "bytes": 295,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  },
+  {
+    "path": "SPT/user/mods/zzz-CodexAiPopulationTuning/config/config.json",
+    "canonicalSha256": "2b10272872d983750522a442fbdb048e0b956d1516b74d9ece2a7ba6b829814f",
+    "bytes": 8383,
+    "exactHostedGameplayBytes": true,
+    "hostIdentitySanitized": false
+  }
+]

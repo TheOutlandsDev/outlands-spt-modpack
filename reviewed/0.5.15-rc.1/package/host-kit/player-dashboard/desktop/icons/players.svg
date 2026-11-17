@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">SPT player dashboard</title>
+  <rect x="8" y="8" width="112" height="112" rx="25" fill="#171e1c" stroke="#41554c" stroke-width="2"/>
+  <path d="M31 20h27" stroke="#d9b67a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="50" cy="47" r="12" fill="#d9b67a"/>
+  <circle cx="81" cy="51" r="9" fill="#83cdb1"/>
+  <path d="M26 94v-7a24 24 0 0 1 48 0v7" fill="#d9b67a"/>
+  <path d="M76 69a19 19 0 0 1 24 18v5H81v-5c0-7-2-13-5-18Z" fill="#83cdb1"/>
+  <circle cx="94" cy="95" r="17" fill="#171e1c" stroke="#83cdb1" stroke-width="4"/>
+  <circle cx="94" cy="95" r="7" fill="#83cdb1"/>
+</svg>

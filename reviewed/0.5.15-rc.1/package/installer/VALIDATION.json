@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "version": "0.5.15-rc.1",
+  "checkedOn": "2026-11-10",
+  "status": "Local release candidate checks completed; player and Windows acceptance pending",
+  "liveChangedDuringCandidatePreparation": false,
+  "published": false,
+  "deployed": false,
+  "inventory": {
+    "clientFiles": 356,
+    "humanManagedFiles": 351,
+    "humanBasePins": 27,
+    "selfHostFiles": 2510,
+    "bundledProviders": 352,
+    "gameplayPatchLeaves": 18,
+    "thirdPartySourcePinsChanged": false,
+    "humanFilesChanged": false,
+    "humanFingerprintChanged": false
+  },
+  "tests": {
+    "authoredModulesBuilt": 4,
+    "populationChecks": 231,
+    "traderAvailability": "Every one of 20 configured rule entries exposes Fence and Ref plus map pair; random, missing Ref and zero-map-trader cases passed",
+    "calendarChecks": 5285,
+    "nativeSeasonalDateChecks": 10155,
+    "byteIdenticalRebuilds": {
+      "buildFolders": 2,
+      "matchingArtifacts": 4
+    },
+    "actualPackagedDllPolicyChecks": "Passed: both PMC writers preserve native cap policy; current Customs and Ground Zero behavior matches reviewed runtime; Ref 20/20",
+    "powerShellPlanConsistency": "Passed: full inventory, role separation, source pins, all 352 owner members and hashes",
+    "powerShellSourceFilesParsed": 33,
+    "pythonSourceFilesParsed": 48,
+    "syntheticInstallerScenarios": 13,
+    "syntheticInstallerResults": "installer/INSTALLER-FIXTURE-RESULTS.json",
+    "packageConsistency": "See RC-CHECKS.json alongside the candidate archive; checksums cover every source file",
+    "readOnlySpawnPresetTransform": "Public 0.5.14 to candidate and candidate idempotence passed"
+  },
+  "limits": {
+    "freshWindowsInstallTested": false,
+    "windowsShortcutComTested": false,
+    "thirdPartyDownloadsRepeated": false,
+    "thirdPartySourceBuildsRepeated": false,
+    "isolatedFullBackendStartedForCandidate": false,
+    "sharedRaidTested": false,
+    "pmcCombatAndPerformanceAccepted": false,
+    "playerChristmasRenderingTested": false,
+    "extractionSaveNextRaidAccepted": false,
+    "automatic2027ShutdownImplemented": false
+  },
+  "warnings": [
+    "SPT 4.0.13 ConfigServer deprecation warnings are expected; newer SPT versions unsupported",
+    "4\u20138 concurrent PMCs is a target, not an enforced floor or cap",
+    "Customs/Ground Zero presets remain experimental until real raid acceptance",
+    "Historical checks in this tree retain their earlier scope and are explicitly marked historical",
+    "Date ranges recur annually; the final-day fix is not a year cutoff"
+  ],
+  "knownPrivateValueScan": {
+    "checkedValues": 14,
+    "matches": 0,
+    "includesNestedOwnerPayload": true
+  },
+  "privacy": "No profiles, operational logs, host keys, SDK or game runtime libraries are included. Bounded known-value/forbidden-file checks are recorded separately; not a universal secret-detection claim."
+}

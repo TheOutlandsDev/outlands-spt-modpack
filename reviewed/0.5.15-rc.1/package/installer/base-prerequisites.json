@@ -1,0 +1,142 @@
+[
+  {
+    "path": "BepInEx/core/0Harmony.dll",
+    "size": 204800,
+    "sha256": "1a21cc03424fc82c3dd1346905d16494536b9595ae4162228d99fb7c285c1031"
+  },
+  {
+    "path": "BepInEx/core/0Harmony20.dll",
+    "size": 111616,
+    "sha256": "d256c5373692a184018f171144712460ced1a6f01562fde26e742b077b36cbd6"
+  },
+  {
+    "path": "BepInEx/core/BepInEx.Harmony.dll",
+    "size": 5632,
+    "sha256": "d0739c4a13f369094cb164c205ee4cca5392bdd7241b9f242ee13f0d4c0b1856"
+  },
+  {
+    "path": "BepInEx/core/BepInEx.Preloader.dll",
+    "size": 42496,
+    "sha256": "116f8b879b1b87566f5ce30106fc5d5718da69d3870315d184a4460379a765c7"
+  },
+  {
+    "path": "BepInEx/core/BepInEx.dll",
+    "size": 127488,
+    "sha256": "c65b42034bc8ffb9f0b336e416dc3884e3f99fc5a5a89eb1f2ff7868412322cd"
+  },
+  {
+    "path": "BepInEx/core/HarmonyXInterop.dll",
+    "size": 23552,
+    "sha256": "4d6175fa6dfee743423380f62fb5cc7f1811b469748538bd1b974ded34f3f907"
+  },
+  {
+    "path": "BepInEx/core/Mono.Cecil.Mdb.dll",
+    "size": 43008,
+    "sha256": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e"
+  },
+  {
+    "path": "BepInEx/core/Mono.Cecil.Pdb.dll",
+    "size": 86528,
+    "sha256": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984"
+  },
+  {
+    "path": "BepInEx/core/Mono.Cecil.Rocks.dll",
+    "size": 27648,
+    "sha256": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927"
+  },
+  {
+    "path": "BepInEx/core/Mono.Cecil.dll",
+    "size": 339456,
+    "sha256": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6"
+  },
+  {
+    "path": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+    "size": 105984,
+    "sha256": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c"
+  },
+  {
+    "path": "BepInEx/core/MonoMod.Utils.dll",
+    "size": 187904,
+    "sha256": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9"
+  },
+  {
+    "path": "BepInEx/patchers/MoreBotsPrepatch.dll",
+    "size": 11264,
+    "sha256": "77ce3c405c87c582de6b976de8d5a4efa46257fec5c5623e7d49fb669fd23068"
+  },
+  {
+    "path": "BepInEx/patchers/UnityToolkit/System.Runtime.CompilerServices.Unsafe.dll",
+    "size": 19256,
+    "sha256": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297"
+  },
+  {
+    "path": "BepInEx/patchers/UnityToolkit/UnityToolkit-Prepatcher.dll",
+    "size": 5120,
+    "sha256": "aae1be1b5292aa1b468f154dcd1c28fcc557a7557eb2f27fd83cb1b1d0a13eef"
+  },
+  {
+    "path": "BepInEx/patchers/WTT-ContentBackportPatcher/WTT-ContentBackportPatcher.dll",
+    "size": 8704,
+    "sha256": "645d3693d57964f3e7df4788ab00c30138761a237799312cf42a9d9437d58123"
+  },
+  {
+    "path": "BepInEx/patchers/spt-prepatch.dll",
+    "size": 10240,
+    "sha256": "b39e30ae28d584e2e3e6e2f2ec9dcd825a785f4b9a6263f144d869371cc2e7a8"
+  },
+  {
+    "path": "BepInEx/plugins/Fika/Fika.Core.dll",
+    "size": 1808384,
+    "sha256": "6b56f43ac9fe6296537be8fbfe2f78da36da73842540602687ba9baba51f938b"
+  },
+  {
+    "path": "BepInEx/plugins/spt/ConfigurationManager/ConfigurationManager.dll",
+    "size": 61952,
+    "sha256": "3520382cc54827b7c48d5a3a7d02f6083842b1baa83d49ce614e8a5d8c8f925d"
+  },
+  {
+    "path": "BepInEx/plugins/spt/spt-common.dll",
+    "size": 26624,
+    "sha256": "c37586af07801bbd3445bc5691bc1299d391005959cac8ec2a6f171758cc7b42"
+  },
+  {
+    "path": "BepInEx/plugins/spt/spt-core.dll",
+    "size": 14848,
+    "sha256": "2b223747ec8e6b84947d96aac4ff3875cbdf6e130f0d1932399cfff8d382c4f3"
+  },
+  {
+    "path": "BepInEx/plugins/spt/spt-custom.dll",
+    "size": 83456,
+    "sha256": "f08e8b6d4d23bd473f94bbe2519325e6c00de43988a54d7391b0e46873eaf7d4"
+  },
+  {
+    "path": "BepInEx/plugins/spt/spt-debugging.dll",
+    "size": 32768,
+    "sha256": "f3c3147ad6089571c722b9564d2383f80661e0e7dbe0ae206182d82070d2408b"
+  },
+  {
+    "path": "BepInEx/plugins/spt/spt-reflection.dll",
+    "size": 21504,
+    "sha256": "50b6b6b2ffc3110734ff890c6dd08daf7814f6e37d1edb5119f15cb87382ab5b"
+  },
+  {
+    "path": "BepInEx/plugins/spt/spt-singleplayer.dll",
+    "size": 47616,
+    "sha256": "4d5aaedb358665f315030cfb32eb33de2225314b3bd826f956abea1ab64d939c"
+  },
+  {
+    "path": "EscapeFromTarkov.exe",
+    "size": 2264000,
+    "sha256": "58fb89ae3d36f3edfedd99e60362eb17271c5c10c68a4085ea37280e7911ef0a"
+  },
+  {
+    "path": "EscapeFromTarkov_Data/Managed/Assembly-CSharp.dll",
+    "size": 15899648,
+    "sha256": "faef6f0b9f142f9d047495ec3dccfd5d6974ac048368dc7045955cf54b117982"
+  },
+  {
+    "path": "SPT/SPT.Server.exe",
+    "size": 288768,
+    "sha256": "2776aa787f91cd4c11d07e27f6d451ce0adb2b21c1519dbf0558616e5ef4e0ba"
+  }
+]

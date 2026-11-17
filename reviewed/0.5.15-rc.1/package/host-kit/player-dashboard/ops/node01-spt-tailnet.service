@@ -1,0 +1,11 @@
+[Unit]
+Description=Restrict node-01 tailnet input to SPT, Fika, and player dashboard
+Before=tailscaled.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/nft -f /etc/node01-spt-tailnet.nft
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

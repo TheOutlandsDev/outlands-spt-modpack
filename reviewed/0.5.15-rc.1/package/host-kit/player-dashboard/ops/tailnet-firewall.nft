@@ -1,0 +1,12 @@
+# Dedicated host-input policy. Do not flush the host's other firewall tables.
+destroy table inet node01_spt_tailnet
+table inet node01_spt_tailnet {
+  chain input {
+    type filter hook input priority -5; policy accept;
+    iifname "tailscale0" ct state established,related accept
+    iifname "tailscale0" tcp dport 6969 accept comment "SPT HTTPS and Fika WebSockets"
+    iifname "tailscale0" udp dport 25565 accept comment "Fika headless raid transport"
+    iifname "tailscale0" tcp dport 8446 accept comment "Private player dashboard HTTPS"
+    iifname "tailscale0" counter drop comment "Block other new tailnet input to this host"
+  }
+}

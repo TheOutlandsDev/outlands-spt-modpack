@@ -1,0 +1,65 @@
+name: spt-fika
+services:
+  backend:
+    image: node01/spt-backend:4.0.13
+    build:
+      context: ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/containers
+      dockerfile: Backend.Dockerfile
+    container_name: node01-spt-backend
+    restart: unless-stopped
+    init: true
+    network_mode: host
+    user: "1000:1000"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      SPT_RUNTIME: ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/runtime
+    volumes:
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/runtime:${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/runtime
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/dotnet:/opt/dotnet:ro
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/backend.lock:/run/spt/backend.lock
+    healthcheck:
+      test: [CMD, /usr/local/bin/spt-healthcheck, backend]
+      interval: 20s
+      timeout: 10s
+      start_period: 120s
+      retries: 3
+    stop_signal: SIGINT
+    stop_grace_period: 90s
+    logging:
+      driver: json-file
+      options: {max-size: 20m, max-file: "3"}
+  headless:
+    image: node01/fika-headless:1.4.13
+    build:
+      context: ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/containers
+      dockerfile: Headless.Dockerfile
+    container_name: node01-fika-headless
+    restart: unless-stopped
+    init: true
+    network_mode: host
+    user: "1000:1000"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      SPT_RUNTIME: ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/runtime
+      WINEPREFIX: ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/prefix
+    volumes:
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/runtime:${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/runtime
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/prefix:${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/prefix
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/headless.lock:/run/spt/headless.lock
+      - ${OUTLANDS_ROOT:?Set OUTLANDS_ROOT to this host-kit folder}/linux/prefix.lock:/run/spt/prefix.lock
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, /usr/local/bin/spt-healthcheck, headless]
+      interval: 20s
+      timeout: 10s
+      start_period: 240s
+      retries: 3
+    stop_grace_period: 45s
+    shm_size: 1gb
+    logging:
+      driver: json-file
+      options: {max-size: 20m, max-file: "3"}

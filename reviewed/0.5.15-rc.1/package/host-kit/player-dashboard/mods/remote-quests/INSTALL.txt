@@ -1,0 +1,37 @@
+Outlands Remote Quests 1.0.3
+SPT 4.0.13 / EFT 0.16.9.40087 / Fika 2.2.5
+
+Purpose
+Unlocked, unbanned traders can offer new quests even while their location is
+inactive. Only acceptance is remote. Quest item handovers (including money and
+weapon assemblies), completion/rewards, and rerolls require the quest's trader
+to be active locally. Shops and services retain their location restrictions.
+Normal quest prerequisites and locked/banned trader restrictions still apply.
+
+Install or replace the previous version on EACH Windows player PC
+1. Close Escape from Tarkov completely.
+2. Extract this ZIP into your matching SPT game folder.
+3. Allow replacement of BepInEx/plugins/OutlandsRemoteQuests/Outlands.RemoteQuests.dll
+   and INSTALL.txt. Do not keep a second copy of the old DLL in another plugin folder.
+4. Restart the game. The BepInEx log should show Outlands Remote Quests 1.0.3.
+
+Test from Ground Zero
+Open an unlocked inactive trader and accept an eligible new quest. Tasks should
+open; Trade and Services stay hidden. Item handovers stay hidden, Complete says
+Visit trader to turn in, and rerolls stay hidden until the quest's trader is
+active locally. Visit/select an active local trader to turn in normally.
+
+The ZIP contains only the authored plugin and this text. No game/vendor DLLs,
+profiles, credentials, or other mods are included. Both human clients and the
+headless host require this exact build for the shared infected AI safety hooks.
+Server-side guards support the same acceptance-only rule.
+
+Rollback
+Close the game and remove BepInEx/plugins/OutlandsRemoteQuests/Outlands.RemoteQuests.dll.
+No profile rollback is needed: this plugin never writes trader flags or quest data.
+
+Zombie safety: the existing plugin also guards infected AI kill loyalty and normal-bot revenge. All five infected roles are excluded; ordinary Scavs, bosses, player Scavs and existing reputation remain unchanged. Both human clients and the headless host use this build. No base game files are patched on disk.
+
+Insurance safety: when no insurer is available, pre-raid navigation skips the
+insurance screen and uses the native next step. Available insurers keep the
+normal screen. No insurance is purchased automatically.

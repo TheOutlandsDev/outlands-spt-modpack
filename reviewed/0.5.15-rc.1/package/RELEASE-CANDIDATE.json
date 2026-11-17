@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.15-rc.1",
+  "preparedOn": "2026-11-10",
+  "publicationStatus": "local candidate only",
+  "published": false,
+  "deployed": false,
+  "sourceAndZipIntendedIdentical": true,
+  "proposedRepository": "TheOutlandsDev/outlands-spt-modpack",
+  "baseline": {
+    "version": "0.5.14",
+    "sha256": "33265ea059877df44237a4a467d4a2fd59ce6cbe438dd209db59faa6cd60c946",
+    "verifiedPublicMainCommit": "d1cec5fe1a32d6078ad269b2a34fe4839a283a35",
+    "scope": "Candidate begins with verified published ZIP, rather than mismatched public loose installer source or unrelated dirty worktree"
+  },
+  "changedInstallEntries": [
+    {
+      "path": "SPT/user/mods/zzz-CodexAiPopulationTuning/Codex.AiPopulationTuning.dll",
+      "beforeSha256": "ff89e53bb6fc34610c49f57ae4a852f478d9edd2b25309e2f4c5332cc08dc8a2",
+      "candidateSha256": "30db92b819328d5bcdf9112d3804390c68bac76bb74d0270d10a58ea2943874a"
+    },
+    {
+      "path": "SPT/user/mods/zzz-CodexAiPopulationTuning/config/config.json",
+      "beforeSha256": "b60c75ba060cb8def3fe625659cb7fb54b323f1c053d449ac8ec5e929221a4c0",
+      "candidateSha256": "2b10272872d983750522a442fbdb048e0b956d1516b74d9ece2a7ba6b829814f"
+    },
+    {
+      "path": "SPT/user/mods/zzz-CodexOpenScavTransits/Codex.OpenScavTransits.dll",
+      "beforeSha256": "b9d2315c4919d859f1d020714bd6ba99ed92c4bcf84e9007ab5a27599d438529",
+      "candidateSha256": "7c253b5d0461cbc7bc8a4fb43f133b712206fbb1538837ed13dee1ef4449ec25"
+    },
+    {
+      "path": "SPT/user/mods/zzz-CodexOpenScavTransits/config/config.json",
+      "beforeSha256": "877099456568e9f2912e28a1683919bf233357465a540e8980bc967c6f381481",
+      "candidateSha256": "beb37d2fe1a898f57687396f3c5a4b8876c63d66df6ded6f8be4644cd54b1d54"
+    },
+    {
+      "path": "SPT/user/mods/zzz-OutlandsLiveContent/Outlands.LiveContent.dll",
+      "beforeSha256": "0bf1eaa2cd03c3fc356f088da1d1318a50bf94e6ce79fcdc5872965f93aa3c02",
+      "candidateSha256": "1370a6d9ae469bf18465f30720dab0caae16c3d791400348fd191f99bf277b76"
+    }
+  ],
+  "addedInstallEntries": [
+    {
+      "path": "SPT/user/mods/zzz-OutlandsSeasonalDateBoundary/Outlands.SeasonalDateBoundary.dll",
+      "sha256": "747d0669e86ce43032568fac463fe1e00abb17a982f1320e2a29b33fe9ed02e5",
+      "size": 10240,
+      "mode": "server",
+      "component": "zzz-OutlandsSeasonalDateBoundary",
+      "sanitized": false,
+      "disabled": false,
+      "provider": {
+        "kind": "bundled-owned",
+        "file": "owner-payload/SPT/user/mods/zzz-OutlandsSeasonalDateBoundary/Outlands.SeasonalDateBoundary.dll"
+      },
+      "version": "0.0.0.0",
+      "componentVersion": "1.0.0"
+    }
+  ],
+  "removedInstallEntries": [],
+  "thirdPartyPinsChanged": false,
+  "humanClientInventoryChanged": false,
+  "humanRolePolicyChanged": false,
+  "experimentalMapPresets": [
+    "bigmap",
+    "sandbox"
+  ],
+  "pmcConcurrentTarget": [
+    4,
+    8
+  ],
+  "pmcConcurrentCountEnforced": false,
+  "contestedSitesIncluded": false,
+  "liveChangesDuringPreparation": false,
+  "acceptancePlan": "docs/TEST-PLAN.md",
+  "stablePromotionPending": [
+    "Fresh Windows Client and dedicated SelfHost install, Verify and shortcut/first-connect",
+    "Customs and standard Ground Zero shared raids: simultaneous PMC presence, movement, firing, frame time",
+    "Player-side winter/Christmas presentation, trader UI, extraction/save and next-raid persistence"
+  ],
+  "publicationPlan": "After acceptance, publish this exact source tree and matching ZIP together; do not publish the older loose installer or private cache. This preparation does not publish a release."
+}

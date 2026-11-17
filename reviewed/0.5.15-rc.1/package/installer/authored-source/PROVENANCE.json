@@ -1,0 +1,24 @@
+[
+  {
+    "module": "Codex.MinimalHardcoreProfile",
+    "deployedSha256": "33cebf82d78973dd96a5c7224a9c807042426a516bb0b4fdc383fd7b192b788b",
+    "matchingSavedBuildArtifact": true,
+    "sourceFiles": [
+      "HardcoreProfileTransformer.cs",
+      "HardcoreProfileLoader.cs",
+      "ModMetadata.cs"
+    ],
+    "projectChanges": "Portable references/output paths only; authored C# source unchanged."
+  },
+  {
+    "module": "Codex.PrestigeRequirements",
+    "deployedSha256": "da0db5530c82dea0286a255705e3943b143536e00eef8b4ed9f5f6ab917852aa",
+    "matchingSavedBuildArtifact": true,
+    "sourceFiles": [
+      "PrestigeRequirementLoader.cs",
+      "PrestigeRequirementTransformer.cs",
+      "ModMetadata.cs"
+    ],
+    "projectChanges": "Portable references/output paths only; authored C# source unchanged."
+  }
+]

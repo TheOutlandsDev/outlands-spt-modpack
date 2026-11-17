@@ -1,0 +1,1934 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.15-rc.1",
+  "stagedOn": "2026-11-16",
+  "publicationScope": "Immutable reviewed candidate snapshot; stable download remains 0.5.14",
+  "packageFileCount": 376,
+  "frozenSourceMatches": true,
+  "sourceAndZipIdentical": true,
+  "packageFiles": [
+    {
+      "path": "CLIENT-UPDATES.md",
+      "sha256": "6cc479a3bc6b1ae21fe27e431ffd43ee5a37288f03a477e2639e0503f6d9d8fe",
+      "bytes": 2986
+    },
+    {
+      "path": "COMBAT-CHECKS.json",
+      "sha256": "2db86a050310d6effb49ef75e08fd58c4783eb5d92af65ec6135a9d12275edf3",
+      "bytes": 3679
+    },
+    {
+      "path": "DIAGNOSTICS-AND-RECOVERY.md",
+      "sha256": "cb60780e29f467609f409cf0313855452fb751ecc244b8304ac591add34dcb9c",
+      "bytes": 9704
+    },
+    {
+      "path": "DOWNTIME-CHECKS.json",
+      "sha256": "736dd8379b9361d06ec764a41f7b749ac93f56a8d346b44cd237208119714921",
+      "bytes": 3453
+    },
+    {
+      "path": "HOST-FIX-CHECKS.json",
+      "sha256": "94aa0c98370a5e322803ddb1ac1abab3f83165a5d3831ef5e5e87ef9c64c999e",
+      "bytes": 2707
+    },
+    {
+      "path": "HOST-TOOLS-CHECKS.json",
+      "sha256": "d44f4a6ee118aba2f23148f4c23aa268d77473852d4f09defa08edf0578dde10",
+      "bytes": 2764
+    },
+    {
+      "path": "HOSTED-COMPATIBILITY.json",
+      "sha256": "7f6b65d9222f99d5db97efa72278d2dcd8a15e85deb94fd426aa905e4cd7b781",
+      "bytes": 1401
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "bytes": 1421
+    },
+    {
+      "path": "NATIVE-LOG-RETENTION.md",
+      "sha256": "1b42bdfe88f967b0a92a5ea9b6328d2d54bd8da7b88d275b2c7aa081d64097d4",
+      "bytes": 2272
+    },
+    {
+      "path": "OPERATIONS.md",
+      "sha256": "96114b5e53c66604c390507b76ec1849f2032633d59a79b8f1887903ca19782b",
+      "bytes": 11029
+    },
+    {
+      "path": "PACKAGE-SHA256SUMS",
+      "sha256": "a0368b0e9bc9da25601bc2925cb2d40308b21b488e07c754b5e1745846806187",
+      "bytes": 43631
+    },
+    {
+      "path": "POPULATION-CHECKS.json",
+      "sha256": "4e201e6a1b31249d0dda240f6651f92cca2500f01348f56aa05c203fe6477a69",
+      "bytes": 2600
+    },
+    {
+      "path": "POST-0.4-RAID-REVIEW.json",
+      "sha256": "db077a1aeeaccfd0210e1e89e00f0ec44061c354bcc55d99d26807df11962290",
+      "bytes": 3481
+    },
+    {
+      "path": "README.md",
+      "sha256": "95f0aa1fd9b0dbfa35da7ce6dc51f0030b669fcf0a47c3779d1dddffa44151d6",
+      "bytes": 2996
+    },
+    {
+      "path": "RECOVERY-CHECKS-2026-10-26.json",
+      "sha256": "c90d4971ba86f34b6d5a64d6c4da8cc6abc10977c82a56e5852b58118b05e157",
+      "bytes": 2990
+    },
+    {
+      "path": "REHEARSAL-RESULTS.json",
+      "sha256": "4202d6ed0a9f6dc494346c0cfec6a4414188add80a4e37ff8ffd1b85a3097576",
+      "bytes": 6507
+    },
+    {
+      "path": "RELEASE-CANDIDATE.json",
+      "sha256": "ec921cc6b5f9ea86dc54b4bc4193d1da647d47e43041ec59bd48bff37b315a97",
+      "bytes": 3600
+    },
+    {
+      "path": "RELEASE-HISTORY-0.5.14.md",
+      "sha256": "424bd2baa95e80df139567ce2c0e3cbbda87d15789722a8c7cb1365067a20bc9",
+      "bytes": 21449
+    },
+    {
+      "path": "RITUAL-CHECKS.json",
+      "sha256": "91ba5c1a47e6eef92b3940b669bbd7b61c984de5853dea4d8b98bcf09cc1c4c5",
+      "bytes": 2163
+    },
+    {
+      "path": "SEASONAL-CHECKS.json",
+      "sha256": "d943c7dceb24a62d388716b201e059c67bef911936af255739563af508355214",
+      "bytes": 3204
+    },
+    {
+      "path": "Start-Outlands-Client.cmd",
+      "sha256": "a9e8637d4f71548f6c6aae4ec871dd71f6a57dd4e076002ffc942ded7eefd89c",
+      "bytes": 63
+    },
+    {
+      "path": "Start-Outlands-SelfHost.cmd",
+      "sha256": "2b030169dc51f6e2da48b460755bcbdc290ca7854abee18379724b2493393c8a",
+      "bytes": 65
+    },
+    {
+      "path": "Start-Outlands.cmd",
+      "sha256": "0820d8ab84646eaddbfb872d7791ee8a0333a1ccd6be394b4c6223627c5003fd",
+      "bytes": 56
+    },
+    {
+      "path": "VALIDATION.json",
+      "sha256": "d804e6b6e3d9acef6a84d0cb696490603cd0c8fa074391060c1adbb9eb0610d2",
+      "bytes": 2886
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/Build-AiPopulationTuning.ps1",
+      "sha256": "e844742f9d3490bfd60f4e1bb5bc4d55e58918d1eaad1c65d4d26ec09cf5e0c2",
+      "bytes": 257
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/config/config.json",
+      "sha256": "2b10272872d983750522a442fbdb048e0b956d1516b74d9ece2a7ba6b829814f",
+      "bytes": 8383
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningConfig.cs",
+      "sha256": "3851754deee4d63a9c37c4f8415461134fe4a601da09bef1e9ad768b4a147acc",
+      "bytes": 6952
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningMod.cs",
+      "sha256": "77d3e5791466cb46349fb072734e086eef1cdb0a3ee5f017b77e7950a530a4ac",
+      "bytes": 1362
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningService.cs",
+      "sha256": "85f4acfd10d132d08d6df6588513299747ab26475e8bb8c0450ad50b44e392ef",
+      "bytes": 13715
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/Codex.AiPopulationTuning.csproj",
+      "sha256": "a06a09408c590d1c6076c8b99edc0f489ffbaeb0d2039a5e45aa760404c3d697",
+      "bytes": 1120
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/ModMetadata.cs",
+      "sha256": "da487a42fe064bbe9b1fc38e38b353d3adcd552a78770fc78a087dc671e89806",
+      "bytes": 1050
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/tests/PopulationTests.csproj",
+      "sha256": "15074925b2b4c329eff0a2f2d2d227859fed9500eda4f5bcf1a0fc1d558e75a5",
+      "bytes": 1127
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/tests/README.md",
+      "sha256": "e2e97b79df2a58bd8767e14cbe8835fa039344be2f9d5e8602f0c430a1f9fe70",
+      "bytes": 774
+    },
+    {
+      "path": "custom-tools/AiPopulationTuning/tests/TestPopulation.cs",
+      "sha256": "3a71b621220f746bb953f59f2cc0d55ae5b931c1809926c63e747fc086d4d97a",
+      "bytes": 3721
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/Build-CodexDiagnostics.ps1",
+      "sha256": "604f63b8b2ea81aba179a5d53bc8e2b71ad521b85ae2d5989ff2c83f30856fb7",
+      "bytes": 255
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/README.md",
+      "sha256": "3e1e10c8a72979a0aca7402d9896e71f74ee68772afa18d64997fb9ea6726b71",
+      "bytes": 2783
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/Summarize-CodexDiagnostics.ps1",
+      "sha256": "4c9cf8e50163b980e25dcda014bc80092571a15a3f13624ff04e360ce21c147c",
+      "bytes": 12575
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/BoundedWriter.cs",
+      "sha256": "7cb26f035bcb02580b67bfa6bca6fa92cfe907d7e744259f1e4be0d1892a6a01",
+      "bytes": 3132
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/Codex.Diagnostics.Client.csproj",
+      "sha256": "5982bef9a7c497b5601e30e7fbf24e03c8fd97187956b797146f651c0016906a",
+      "bytes": 2242
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/Metrics.cs",
+      "sha256": "29a4c577b1988e92877161c46c887ae9c5d2387872b2db3e4c9c013d84cff085",
+      "bytes": 2349
+    },
+    {
+      "path": "custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/Plugin.cs",
+      "sha256": "dbee793df8a19718ce10671be440623fb23d0f3a89e08991e57c9503fea0a95b",
+      "bytes": 6484
+    },
+    {
+      "path": "custom-tools/EscapeFromConnorBranding/Build-EscapeFromConnorBranding.ps1",
+      "sha256": "6178156f9e8b81465e0e1f1b1318b96519cf7b22890b863942b82d12e9dc0d5f",
+      "bytes": 263
+    },
+    {
+      "path": "custom-tools/EscapeFromConnorBranding/README.md",
+      "sha256": "6fca0f8663d521419f93b4600fcf4a5ad912ac0fa861c598cc13bf4c1b20863b",
+      "bytes": 504
+    },
+    {
+      "path": "custom-tools/EscapeFromConnorBranding/src/Codex.EscapeFromConnorBranding/Codex.EscapeFromConnorBranding.csproj",
+      "sha256": "d8656d078baaaae324a81205d1751a43b3f0b054d0a9d6aed06c44b967dd83b8",
+      "bytes": 1132
+    },
+    {
+      "path": "custom-tools/EscapeFromConnorBranding/src/Codex.EscapeFromConnorBranding/EscapeFromConnorBranding.cs",
+      "sha256": "2e2820c50e9707a8f5deddec3a213ec7d34c52c6d76f308666f5b3ab751abc37",
+      "bytes": 1874
+    },
+    {
+      "path": "custom-tools/EscapeFromConnorBranding/src/Codex.EscapeFromConnorBranding/ModMetadata.cs",
+      "sha256": "f32c93a5d3969c8e7b43d1fcc912c5fe585e83203db379b40e99de0228ab49d7",
+      "bytes": 1056
+    },
+    {
+      "path": "custom-tools/FikaHeadless/Install-FikaHeadless-ServerPC.ps1",
+      "sha256": "5d64a8853d2673a40b95242d0ccb1ae14a63eb74e775a9baf25e3de96c4c4a38",
+      "bytes": 7173
+    },
+    {
+      "path": "custom-tools/FikaHeadless/Prune-FikaHeadlessClient-ServerPC.ps1",
+      "sha256": "59c19b7a9fad2786a890e3caad07a2cee264efeaa38b680fda7fc20db26b4d5c",
+      "bytes": 2396
+    },
+    {
+      "path": "custom-tools/FikaHeadless/Repair-FikaHeadlessConfig-ServerPC.ps1",
+      "sha256": "7fb2243543cec6e012e762450ea9af49921281f7548c687d052acb641c364f0f",
+      "bytes": 4327
+    },
+    {
+      "path": "custom-tools/FikaHeadless/SERVER-PC-FIKA-HEADLESS-SETUP.md",
+      "sha256": "01f507af3e63c6a28baeb7da7e8d46cc987fa7536f07b1abd076dc662877bf38",
+      "bytes": 5345
+    },
+    {
+      "path": "custom-tools/FpvDroneParentCachePreload/Build-FpvDroneParentCachePreload.ps1",
+      "sha256": "0d227daf728e753297e18748a7b773b35c971fe592204e7e71a63f24a2937f34",
+      "bytes": 265
+    },
+    {
+      "path": "custom-tools/FpvDroneParentCachePreload/README.md",
+      "sha256": "cc5f3401ff362e01d51f9165ca4bcb2233da4d44fdc8fc167cb20490b6240218",
+      "bytes": 787
+    },
+    {
+      "path": "custom-tools/FpvDroneParentCachePreload/src/Codex.FpvDroneParentCachePreload/Codex.FpvDroneParentCachePreload.csproj",
+      "sha256": "431320860bec82ee1d86897d65973e4fd296b465d4e6c8a68043b93f378b69f6",
+      "bytes": 1136
+    },
+    {
+      "path": "custom-tools/FpvDroneParentCachePreload/src/Codex.FpvDroneParentCachePreload/FpvDroneParentCachePreload.cs",
+      "sha256": "c0f032811e27e644341b66a4e21603f67cae8d1f4c1b45bdd6b78750754fcc45",
+      "bytes": 2417
+    },
+    {
+      "path": "custom-tools/FpvDroneParentCachePreload/src/Codex.FpvDroneParentCachePreload/ModMetadata.cs",
+      "sha256": "837e087d02a791f07484e6f63a31e45afdfc52e76d411263109c29ea2c3e4ce1",
+      "bytes": 1078
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/Build-OpenScavTransits.ps1",
+      "sha256": "c0f45f2bfba2df955f42ba5c786a30a3753504bc06ecafed5b064b821fed3a86",
+      "bytes": 255
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/config/config.json",
+      "sha256": "beb37d2fe1a898f57687396f3c5a4b8876c63d66df6ded6f8be4644cd54b1d54",
+      "bytes": 3085
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/Codex.OpenScavTransits.csproj",
+      "sha256": "bb87b1218ad68689516f9d13bf5e3a723a5e13ab2c935f9aab17081b9ed3e79d",
+      "bytes": 1116
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/ModMetadata.cs",
+      "sha256": "7f20fa2793f73bd1ad7d634c90d1702e4d82dfc137f75fe0a51177630b3b6a53",
+      "bytes": 1062
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsConfig.cs",
+      "sha256": "193fb4283a293c72a0dc6f69fa9a6f8dde24227f39cfdb295bbdd71833aa759a",
+      "bytes": 3860
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsMod.cs",
+      "sha256": "9aa16dd2fe97ffde71b77fc8c7a98e1316d94bdbf34d85ce1c87fc6a65082446",
+      "bytes": 1980
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsService.cs",
+      "sha256": "abe733574d44a4ce44f888b4a4a6938d88fa02468a76c12625294ae1e0ab3603",
+      "bytes": 8188
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/TraderAvailabilityPatches.cs",
+      "sha256": "81ab2673a4f9d804428af086568506547f2137a356ad47aedae065ea8bcd9529",
+      "bytes": 2730
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/TraderAvailabilityService.cs",
+      "sha256": "62a92d1d02553ac4fc7801d56a48ebbb345de614a52fc90be4bf92bf1ff788df",
+      "bytes": 16503
+    },
+    {
+      "path": "custom-tools/OpenScavTransits/tests/TestTraderAvailability.cs",
+      "sha256": "f3ed6d2abd52b3078896313fcd2970a43be99859e7db4dd5a429c8debce4a0e6",
+      "bytes": 3534
+    },
+    {
+      "path": "custom-tools/QuakeBrain/Build-QuakeBrainTelemetry.ps1",
+      "sha256": "08761b1b2180f2927f4681e331ebf1d13db53b0ec2f6a009369c452bc4b08400",
+      "bytes": 249
+    },
+    {
+      "path": "custom-tools/QuakeBrain/README.md",
+      "sha256": "b7000647bc8cb016f09a36cfd3b664d550bfa0f6119a238a0c4265e7b503b7a9",
+      "bytes": 1254
+    },
+    {
+      "path": "custom-tools/QuakeBrain/Summarize-QuakeBrainTelemetry.ps1",
+      "sha256": "4f193699e177e660c1a18e2242c6ad79547cc2c296ab31c0435193dbb80fc0ff",
+      "bytes": 3844
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/HarmonyPatches.cs",
+      "sha256": "1304ba16cdc986c7669fdf03056b060d1e405e9f96b0f9eafb42a66f5ff551a7",
+      "bytes": 807
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/LineOfSightSampler.cs",
+      "sha256": "12566f9a10e1176cd98f7d37ee0e806e1a2fc1a78caffa42ed20871abf8a9b53",
+      "bytes": 1724
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/Plugin.cs",
+      "sha256": "85dbfc34bdb95c8e0f31e05f84637a5f72b47a6ffb2d84d03ffd2eaeb1ff76f2",
+      "bytes": 16953
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/QuakeBrain.Telemetry.csproj",
+      "sha256": "4ff57af5be3aa02fa0568a2787dc1f8f7449f68d856e1d47e26caf8753c8ab96",
+      "bytes": 1815
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/TelemetryModels.cs",
+      "sha256": "1413c8b3298e4b2c441a4b1fa758ec1087f715a1aa5210d120c20d34f6d1f18b",
+      "bytes": 9282
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/TelemetryWriter.cs",
+      "sha256": "fbc5dd31578e01da1b85142718b469a1ac851259aaced70dfa0a5ff7fe972cbc",
+      "bytes": 8989
+    },
+    {
+      "path": "custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/UtilityBrain.cs",
+      "sha256": "553fc4c550b9acd0b4fdeb047b65c0ebcc6cde04d9a40e882867a2018087004d",
+      "bytes": 2588
+    },
+    {
+      "path": "custom-tools/ScavLifeClient/Build-ScavLifeClient.ps1",
+      "sha256": "49459150980878065d786f51d4f3eeb1c06230ce83e64f56a3eebef51f41b758",
+      "bytes": 253
+    },
+    {
+      "path": "custom-tools/ScavLifeClient/README.md",
+      "sha256": "a0565b8a6c04d622187f6e2d4be825ae146216a6bc18455c772a80db599ecfed",
+      "bytes": 729
+    },
+    {
+      "path": "custom-tools/ScavLifeClient/src/Codex.ScavLife.Client/Codex.ScavLife.Client.csproj",
+      "sha256": "37dee7dc5d1c6d66c9fa0605c1732e9fa84c4e6b6b241748346d7d1c8c4910e6",
+      "bytes": 1646
+    },
+    {
+      "path": "custom-tools/ScavLifeClient/src/Codex.ScavLife.Client/Plugin.cs",
+      "sha256": "213a97ad0254bc74e5722846c52b4e29147c37616e00832bb841f9b8412ef11c",
+      "bytes": 10752
+    },
+    {
+      "path": "custom-tools/ScavLifeConsole/README.md",
+      "sha256": "587edd0dfe98ae734bdd78ba9667aba52cd8700f4c65b89f002ccfcddaa50d60",
+      "bytes": 1728
+    },
+    {
+      "path": "custom-tools/ScavLifeConsole/Start-ScavLifeConsole.ps1",
+      "sha256": "49f92a0f3b9103f3ccf869f6fc42b9b57587c4e77de550ae2c2ed048c8100588",
+      "bytes": 49178
+    },
+    {
+      "path": "custom-tools/ScavLifeConsole/www/app.js",
+      "sha256": "a843196d7ad0ce8d83daac245ba397f15558b01c48ac3782034e00cc73708f06",
+      "bytes": 28510
+    },
+    {
+      "path": "custom-tools/ScavLifeConsole/www/index.html",
+      "sha256": "8258c5efcf7f74c3698ef923bfc8589470807a29a30a00485b58b39fd31b0a36",
+      "bytes": 16594
+    },
+    {
+      "path": "custom-tools/ScavLifeConsole/www/styles.css",
+      "sha256": "e23887eaadc04e66e87e8e79dd1b81b68f80339867e0adc831826d6f5bb8a4ee",
+      "bytes": 7537
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/Build-ScavLifeFramework.ps1",
+      "sha256": "f3e7e9380ac86db15db551f9204c3612ba69b7e5a79d2421999fb46055483e60",
+      "bytes": 256
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/README.md",
+      "sha256": "8c0d2ff20f27591096e46ba9e34bf09723f0eb136877a61db829a7aadcd9c11a",
+      "bytes": 2046
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/Set-ScavLifeCustomization.ps1",
+      "sha256": "96a705be9df59a103cd73c24b7b1b49194d63a11cf12aad6f683cebe0bec4fb4",
+      "bytes": 3275
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/Test-ScavLifeFramework.ps1",
+      "sha256": "90161ab829fe12ef72c5df79c7544c5be8e7726e72b0807f0d2475d5d52541ca",
+      "bytes": 4746
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/config/config.json",
+      "sha256": "686a0bbc326128edd9e8c43065c664eec6819d2b81e5be86d55f5ddab191c171",
+      "bytes": 720
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/Codex.ScavLifeFramework.csproj",
+      "sha256": "69019da1d6a32d84ff65043e6f042b295eb515d60e2be24814d302cbaddb5920",
+      "bytes": 1118
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ModMetadata.cs",
+      "sha256": "346284b4f996d01bf45a66367fd70c894571714e55a303c029a84f8d8cae8cc2",
+      "bytes": 1040
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeFrameworkMod.cs",
+      "sha256": "9bd6968a2df1154e4ea74704fdf5066e6bdc06c921cb01e138c5f77af768b8fe",
+      "bytes": 857
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeModels.cs",
+      "sha256": "9a46792cfa089aa28b50842c17277b619d521ec8a560d82752f1e4997426f267",
+      "bytes": 13809
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeProfileSyncPatch.cs",
+      "sha256": "726b9050b4690db8ef28c2dfce4b7513b569912061292bec00a0b911e7dffb25",
+      "bytes": 943
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeRaidPatches.cs",
+      "sha256": "6570ff3db32b0584074c759037a624a75dae75c432314cd32e16a38ffbc2a692",
+      "bytes": 1879
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeService.cs",
+      "sha256": "ae21785d452336cf4b3a226538e526c9bee0dd948a018070cc5b2b92546fb5cb",
+      "bytes": 77946
+    },
+    {
+      "path": "custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeStaticRouter.cs",
+      "sha256": "eb1fd71f20d70b8f878e1aa1bd77c14e0533e44f3f669ffd559a600b121530fe",
+      "bytes": 4170
+    },
+    {
+      "path": "custom-tools/SeasonalDateBoundary/LICENSE",
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "bytes": 1421
+    },
+    {
+      "path": "custom-tools/SeasonalDateBoundary/README.md",
+      "sha256": "1988d5d99511833df5b8e956b71007ceb9dc0901672a43c2c8a68d4032bd33c8",
+      "bytes": 590
+    },
+    {
+      "path": "custom-tools/SeasonalDateBoundary/SeasonalDateBoundary.cs",
+      "sha256": "434d90691edef0a6dcf372f9bc5b4d98e09e73e366c5bcf94e5473079b22b9c1",
+      "bytes": 2713
+    },
+    {
+      "path": "custom-tools/SeasonalDateBoundary/TestBoundary.cs",
+      "sha256": "f1d2d54f0df0190f410abe1e29aee89985f4399d812c1f75a585a99c8e598953",
+      "bytes": 2330
+    },
+    {
+      "path": "custom-tools/SeasonalDateBoundary/build.py",
+      "sha256": "ef57d3c7d608840494fecfc221f104b844b94b2153c98e867ff3fe890d796a88",
+      "bytes": 328
+    },
+    {
+      "path": "custom-tools/VagabondScavAccess/Build-VagabondScavAccess.ps1",
+      "sha256": "372a56661ee38c15fc4dacfbf3c158920d2a43e798fd81c17f468c5697b8c331",
+      "bytes": 257
+    },
+    {
+      "path": "custom-tools/VagabondScavAccess/src/Codex.VagabondScavAccess/Codex.VagabondScavAccess.csproj",
+      "sha256": "a7f605ba7e2cf9e5958187e06df5cd56089b08139ffc3508f64b0cd5dd02a397",
+      "bytes": 2183
+    },
+    {
+      "path": "custom-tools/VagabondScavAccess/src/Codex.VagabondScavAccess/Plugin.cs",
+      "sha256": "d01fb82dc11d78ccbcc46053ce2ddcd0e79d74a74f8726142ae7ecd13136c023",
+      "bytes": 5355
+    },
+    {
+      "path": "docs/AI-AND-INSURANCE.md",
+      "sha256": "bf6318bc40a1ec2432e16465008fd4647b0c8c2944141060441df142bff853f3",
+      "bytes": 1519
+    },
+    {
+      "path": "docs/AI-USE.md",
+      "sha256": "fef4bf95ce3a679e4e5dcf20954de7c0e04d05e2aa8bd09ef5d260390aa0448d",
+      "bytes": 1461
+    },
+    {
+      "path": "docs/CHANGES.md",
+      "sha256": "bade335800bc3044b293ad41be65d9a75576519214fc515ef6954d9798d1bccc",
+      "bytes": 5930
+    },
+    {
+      "path": "docs/CLIENT-UPDATES.md",
+      "sha256": "6cc479a3bc6b1ae21fe27e431ffd43ee5a37288f03a477e2639e0503f6d9d8fe",
+      "bytes": 2986
+    },
+    {
+      "path": "docs/DIAGNOSTICS-AND-RECOVERY.md",
+      "sha256": "b7a56c95ab997a26590126c0e7bba4d96c8012d49e863719ee52c993c7c31f33",
+      "bytes": 9705
+    },
+    {
+      "path": "docs/DOWNTIME-CHECKS.json",
+      "sha256": "736dd8379b9361d06ec764a41f7b749ac93f56a8d346b44cd237208119714921",
+      "bytes": 3453
+    },
+    {
+      "path": "docs/FILE-SYNC.md",
+      "sha256": "233ef027878b0721c409da1cf27b1c67887235e4796a1d99961de117d5786de5",
+      "bytes": 3066
+    },
+    {
+      "path": "docs/HOST-FIX-CHECKS.json",
+      "sha256": "94aa0c98370a5e322803ddb1ac1abab3f83165a5d3831ef5e5e87ef9c64c999e",
+      "bytes": 2707
+    },
+    {
+      "path": "docs/HOST-TOOLS-CHECKS.json",
+      "sha256": "d44f4a6ee118aba2f23148f4c23aa268d77473852d4f09defa08edf0578dde10",
+      "bytes": 2764
+    },
+    {
+      "path": "docs/HUB-INTEGRATION.md",
+      "sha256": "3bb8014f41dd131e52a571ca70f9e69c02165a69f3257849f14958831bfeecfa",
+      "bytes": 3049
+    },
+    {
+      "path": "docs/JOIN-OUTLANDS.md",
+      "sha256": "e543ca24acb8ba3e322bc749f2e29240c460f938fd24b3f7406c1c363dbc45e6",
+      "bytes": 3402
+    },
+    {
+      "path": "docs/MOD-RESEARCH-2026-10-24.md",
+      "sha256": "6cf71854e245e1c5f54560bc440a41fec81a9143d97d13f77547b39903b177c1",
+      "bytes": 2594
+    },
+    {
+      "path": "docs/MODS.md",
+      "sha256": "1a0e4184510f14330d25b8c19acea401a1eff59758592502b272fca013f3d812",
+      "bytes": 13331
+    },
+    {
+      "path": "docs/NATIVE-LOG-RETENTION.md",
+      "sha256": "1b42bdfe88f967b0a92a5ea9b6328d2d54bd8da7b88d275b2c7aa081d64097d4",
+      "bytes": 2272
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "sha256": "f119429c8a0a8e7b2740677b1f41a8722f8cfab52b71072805bc133d2bd0b431",
+      "bytes": 11030
+    },
+    {
+      "path": "docs/OWNED-MODS.md",
+      "sha256": "86e1fa19a1c3de68cbe84e02fee7604ceaa7f77a0a3253dd964fa4789373aed5",
+      "bytes": 2879
+    },
+    {
+      "path": "docs/POST-0.4-RAID-REVIEW.json",
+      "sha256": "db077a1aeeaccfd0210e1e89e00f0ec44061c354bcc55d99d26807df11962290",
+      "bytes": 3481
+    },
+    {
+      "path": "docs/PUBLIC-DISTRIBUTION.md",
+      "sha256": "fdedc842d6052e54bd1b61ccddee69592647144853d2111b30dbecf5152a3242",
+      "bytes": 2065
+    },
+    {
+      "path": "docs/RECOVERY-CHECKS-2026-10-26.json",
+      "sha256": "c90d4971ba86f34b6d5a64d6c4da8cc6abc10977c82a56e5852b58118b05e157",
+      "bytes": 2990
+    },
+    {
+      "path": "docs/REHEARSAL-RESULTS.json",
+      "sha256": "4202d6ed0a9f6dc494346c0cfec6a4414188add80a4e37ff8ffd1b85a3097576",
+      "bytes": 6507
+    },
+    {
+      "path": "docs/RELEASE-NOTES.md",
+      "sha256": "d06096fd8ce130e991ddd2462e3c8fc5a3625bfd49fd4dd378a958a057b8c9c2",
+      "bytes": 1588
+    },
+    {
+      "path": "docs/RITUAL-CHECKS.json",
+      "sha256": "91ba5c1a47e6eef92b3940b669bbd7b61c984de5853dea4d8b98bcf09cc1c4c5",
+      "bytes": 2163
+    },
+    {
+      "path": "docs/SELF-HOSTING.md",
+      "sha256": "e1fea48e09d924f38fc6a37f7582cb3065051bdd0ab94cce4aa4ae0eaa49c76d",
+      "bytes": 3983
+    },
+    {
+      "path": "docs/SPAWN-PRESET.md",
+      "sha256": "9f47cbdbd999dbb24e94e299b66bace60dec3a12ebed8e70288fc2e095a2b392",
+      "bytes": 2305
+    },
+    {
+      "path": "docs/TEST-PLAN.md",
+      "sha256": "e63a360c6f41381d01d13e5412ae733e94389e20756d781af342fb9554c60e11",
+      "bytes": 1448
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "sha256": "e28de7e3fd44506738aad49e439b695f3e599763248c40c3dc48ac485ad27e7d",
+      "bytes": 3160
+    },
+    {
+      "path": "docs/VIDEO-GUIDE.md",
+      "sha256": "3d96697812f2edffc70ed1a40c566149d7e9108b0f36777b8d524f12dd557a2b",
+      "bytes": 1317
+    },
+    {
+      "path": "host-kit/.gitignore",
+      "sha256": "fb788a7884b50c4f081487fc236dbd9a87d894f36ddce7c056d329e41b76818a",
+      "bytes": 111
+    },
+    {
+      "path": "host-kit/GAMEPLAY.md",
+      "sha256": "464821a02ede9878d82845a886ca1126b7d9fb5fda481dfc163ea6eedb2a430e",
+      "bytes": 980
+    },
+    {
+      "path": "host-kit/HOSTED-COMPATIBILITY.json",
+      "sha256": "7f6b65d9222f99d5db97efa72278d2dcd8a15e85deb94fd426aa905e4cd7b781",
+      "bytes": 1401
+    },
+    {
+      "path": "host-kit/LICENSE",
+      "sha256": "ed122b0e5fb9d3367be64d2d412b57e4bb643e2c24086e8cdad91a71f1380f9d",
+      "bytes": 1422
+    },
+    {
+      "path": "host-kit/README.md",
+      "sha256": "8b34ecfa9a44d0d26c528d7faf7d42a5d066aa94272470b48c0a06903c9ff5b1",
+      "bytes": 6695
+    },
+    {
+      "path": "host-kit/SOURCE-MANIFEST.json",
+      "sha256": "42a036f7f071bbd2fdd2be680d49efaa7d691019edf53893eb7b0e8f4a8fbfae",
+      "bytes": 25421
+    },
+    {
+      "path": "host-kit/VALIDATION.json",
+      "sha256": "d804e6b6e3d9acef6a84d0cb696490603cd0c8fa074391060c1adbb9eb0610d2",
+      "bytes": 2886
+    },
+    {
+      "path": "host-kit/VALIDATION.md",
+      "sha256": "3c5f97ee3bd6ea0b33afa6714499e479fc33b5e790365d3da6bd52ff77f8d254",
+      "bytes": 886
+    },
+    {
+      "path": "host-kit/containers/Backend.Dockerfile",
+      "sha256": "2e1a0078c255e060ff47b2a0a9a875ab9e10057376ebe74b2168c29ea91fc471",
+      "bytes": 580
+    },
+    {
+      "path": "host-kit/containers/Headless.Dockerfile",
+      "sha256": "9292d685a3a4444560d97754dd23f5386b92f7f5c62c603a518e8bc44de25386",
+      "bytes": 747
+    },
+    {
+      "path": "host-kit/containers/backend-entrypoint.sh",
+      "sha256": "539a9c6dc0505a1e77c799d26ec28e8b9f7ee9812a536fb00ec3fcfa29e02cfc",
+      "bytes": 215
+    },
+    {
+      "path": "host-kit/containers/docker.sh",
+      "sha256": "4e3271271c141737da48f2c3fe5c2380a450414f910fb3484c302b9aca3260a7",
+      "bytes": 441
+    },
+    {
+      "path": "host-kit/containers/headless-entrypoint.sh",
+      "sha256": "382fec43f73d9d4d247ebd9deb4203ddba1cb19471bbcde845d70a6b2855e870",
+      "bytes": 1251
+    },
+    {
+      "path": "host-kit/containers/healthcheck.py",
+      "sha256": "711c2c4b3ba3ff227049c62ab4d047661c5b95b3bde911107c8f09c309319cc6",
+      "bytes": 943
+    },
+    {
+      "path": "host-kit/containers/stacks/spt-fika/compose.yaml",
+      "sha256": "33ec89d778b0ed284fe8ed316206fda4ad00939e406ac66154c1ca38515d728c",
+      "bytes": 2608
+    },
+    {
+      "path": "host-kit/downloads/Play-Outlands-Public-1.3.0.zip",
+      "sha256": "e683fa1645e21a3efddfffa2831fb6d72990644eb6e7f39a6979ea22f1d98d1a",
+      "bytes": 21032
+    },
+    {
+      "path": "host-kit/downloads/Play-Outlands-Public-1.3.0.zip.sha256",
+      "sha256": "3308d4c32f711fbbe1d0995802d1e7be0ee486d3a90a58af9543dd67cf34d1af",
+      "bytes": 97
+    },
+    {
+      "path": "host-kit/downloads/Play-Outlands-Public-1.4.0.zip",
+      "sha256": "03129504e8eb52481822ca91906e5faa821fa07a508d163c5b65f08de4c804cf",
+      "bytes": 21871
+    },
+    {
+      "path": "host-kit/downloads/Play-Outlands-Public-1.4.0.zip.sha256",
+      "sha256": "66f6e7656240813682f2bbfb864da2c23585cfcbe5cd5b4dcc9d84244bbe5538",
+      "bytes": 97
+    },
+    {
+      "path": "host-kit/player-dashboard/.dockerignore",
+      "sha256": "c668a88de6ade9840c15f657e52cb2ce0e9a1c8f026ff01e9df39bc5079a81d7",
+      "bytes": 80
+    },
+    {
+      "path": "host-kit/player-dashboard/.gitignore",
+      "sha256": "e8d59cfc38a5511565cf7b6f7926c06871c174aa1854357b7721bea9c3b37250",
+      "bytes": 160
+    },
+    {
+      "path": "host-kit/player-dashboard/AGENTS.md",
+      "sha256": "ac9378e2f553cf89d9840ef1a14a43a820334458c4241f3147356e98b9be0cd4",
+      "bytes": 1320
+    },
+    {
+      "path": "host-kit/player-dashboard/Dockerfile",
+      "sha256": "0cfc2baddc74d4bc86ea122712165ac6d6c7d74653ace5d9140b1cc976c18b54",
+      "bytes": 362
+    },
+    {
+      "path": "host-kit/player-dashboard/README.md",
+      "sha256": "e85626907cd2db97e1153f7e5e22d9c6a9189e6844fe18ed16fa36902af6a198",
+      "bytes": 21596
+    },
+    {
+      "path": "host-kit/player-dashboard/app.py",
+      "sha256": "1df4ee745c641d68a74c84fbfe3343e3b52e53422e9e976ad9b956f981dd4cd1",
+      "bytes": 29212
+    },
+    {
+      "path": "host-kit/player-dashboard/client-pack/README.md",
+      "sha256": "2085a0e99e54e2a1a2bb1b7e36aaa539ee39e9b242985feefe1f3c2c1f762537",
+      "bytes": 3562
+    },
+    {
+      "path": "host-kit/player-dashboard/client-pack/build.py",
+      "sha256": "7dbc329ee4526a3b45dfcf884eebf11e60459db48ddc4a9b858ae833bf4a8a30",
+      "bytes": 14002
+    },
+    {
+      "path": "host-kit/player-dashboard/client-pack/inventory.json",
+      "sha256": "294ee7797ccaeb2f3fdd5093e259fa745fa190d181d3a4dda0c3f5a3f165b773",
+      "bytes": 78859
+    },
+    {
+      "path": "host-kit/player-dashboard/client-pack/test_pack.py",
+      "sha256": "5210332038ae4f8d3d8a2324f3298e1a06fa60de9c8c29c6bcb1fb44a20795b9",
+      "bytes": 8669
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/Install Play Outlands.cmd",
+      "sha256": "5a6077394abc6fb5b1c6e0ca7cc3edf61c7cb5e0fb7d5549b3df2773b37d2913",
+      "bytes": 401
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/Install-PlayOutlands.ps1",
+      "sha256": "704d4866aedc7aebbada5d30b25f039ce70f22f447b9de489ac821bfa963f31d",
+      "bytes": 6307
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/LICENSE",
+      "sha256": "ed122b0e5fb9d3367be64d2d412b57e4bb643e2c24086e8cdad91a71f1380f9d",
+      "bytes": 1422
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/Outlands Client Updater.cmd",
+      "sha256": "2874d8e1aeb1a943f81c8817f23f859e57ab7d13009b7956033123d432a96508",
+      "bytes": 429
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/README.md",
+      "sha256": "99b3d7aa4c3f3bbb95f7e293c3a7973dd954000bd409f7bfd8b145a84babb683",
+      "bytes": 7505
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/README.txt",
+      "sha256": "eeee3003f72235c5174153635d0dac5c0b656ec4955b184aa671d0217d633a45",
+      "bytes": 4739
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/Update and Play.cmd",
+      "sha256": "e6dfbbc2d1be4e1eed44e04481ae81024952c23da3b4dc4907d1fc83f7e4c7f9",
+      "bytes": 91
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/Update-Outlands.ps1",
+      "sha256": "9e8447d86dba21ca3ac90ef563a359954a6409fbda91c9c7a3e095db4ef91ab6",
+      "bytes": 41103
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/client-policy.json",
+      "sha256": "7458d1d67f80b8161d9430085bd89ddb7f185cd77b8a86ad50297ed5e950eef0",
+      "bytes": 33356
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/server-profile.example.json",
+      "sha256": "02c60b99151f91985762d675efe6f72d82b97ffda131e169bddde73ec1bc14ca",
+      "bytes": 85
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/tests-server-profile.ps1",
+      "sha256": "f48a7a6bade7efdcc880555052607296560c5afa903f43fb0f2105d7b48bd594",
+      "bytes": 2212
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/tests-shortcut.ps1",
+      "sha256": "fdb037fd21d512ed448da83577f30f4bdf7118398b6e588b0c2030d0361ba04f",
+      "bytes": 4213
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/tests-sync.ps1",
+      "sha256": "2ab2aaf96fa2e170ad133297ca0c2cdc207169c814f535f21c0fca0ec8971c3e",
+      "bytes": 10967
+    },
+    {
+      "path": "host-kit/player-dashboard/client-updater/tests.ps1",
+      "sha256": "e80ea4949b14f31d2cfd42444251ae84928a48dbce247e228e513de6473bfc18",
+      "bytes": 19095
+    },
+    {
+      "path": "host-kit/player-dashboard/client_updates.py",
+      "sha256": "4675ecd31ab19500dcb0776b56e3567c1c7e0aca633ec9d3d814377779dc9113",
+      "bytes": 5126
+    },
+    {
+      "path": "host-kit/player-dashboard/compose.yaml",
+      "sha256": "463e9157581f0b85021a4709a67b4f13d84a4290d9ea149f0678bb7092b8c9e7",
+      "bytes": 1193
+    },
+    {
+      "path": "host-kit/player-dashboard/config.example.json",
+      "sha256": "684e2718a27c95df2bb25a17660369e76c712ad2c4e7d13afba85eb236e8ff0b",
+      "bytes": 259
+    },
+    {
+      "path": "host-kit/player-dashboard/configure-local.py",
+      "sha256": "909b3d8b3760982954ec1185efff16966fa60b8f2a6597008ea583c710bb7a7c",
+      "bytes": 1451
+    },
+    {
+      "path": "host-kit/player-dashboard/content_status.py",
+      "sha256": "2965771f426be1667b5646e01e4f6af20dc98c1f30f350f88a74632627c79c6a",
+      "bytes": 10062
+    },
+    {
+      "path": "host-kit/player-dashboard/deploy-local.py",
+      "sha256": "3d837da77d0c68204403134f8fb59a55cf3436820458a35a11c27e382e92a518",
+      "bytes": 2206
+    },
+    {
+      "path": "host-kit/player-dashboard/desktop/icons/logs.svg",
+      "sha256": "2b4d6b6767b4bd85c31adf7d154223c7346a4a3fb2199500d6baa9ef19e0e359",
+      "bytes": 904
+    },
+    {
+      "path": "host-kit/player-dashboard/desktop/icons/metrics.svg",
+      "sha256": "6e6f6faac31b6adc60059a42620260142acd57e45b0e095e5f02ac8c1b0f6516",
+      "bytes": 792
+    },
+    {
+      "path": "host-kit/player-dashboard/desktop/icons/players.svg",
+      "sha256": "9c84450a91839c3e3eb237284ed122f5d249f8e647d574e6f1d9976dca82e451",
+      "bytes": 731
+    },
+    {
+      "path": "host-kit/player-dashboard/desktop/install-shortcuts.py",
+      "sha256": "2794b6d6496c69128fd75f9d3a867c9704092c11e98064deac7804e216502044",
+      "bytes": 2906
+    },
+    {
+      "path": "host-kit/player-dashboard/desktop/open-view.py",
+      "sha256": "f11715890918b5a9c12be79671530db9afd2346c5d096b9cabc8008983d14411",
+      "bytes": 2183
+    },
+    {
+      "path": "host-kit/player-dashboard/diagnostics_status.py",
+      "sha256": "3ad2fb97c29a84e0c7c7d9fc38fcd46fc9ea9dfb056f929620f7056344171546",
+      "bytes": 4418
+    },
+    {
+      "path": "host-kit/player-dashboard/hub-integration/README.md",
+      "sha256": "4af44af08f933dff3568cce5f97fcf81af489d649d1124ecd0e46720fe2137fc",
+      "bytes": 2559
+    },
+    {
+      "path": "host-kit/player-dashboard/hub-integration/render.py",
+      "sha256": "d0d8af772f9c4c3afc477e81c12642534a5812e37e868e35085b75baded65d0b",
+      "bytes": 3339
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/README.md",
+      "sha256": "2dbc8e2231b4bd94a5b2f7ffa9a1af1a0912f68ca0bbee775a886686faac055d",
+      "bytes": 9906
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/encrypted_backup.py",
+      "sha256": "951b4d1aa0053c76341d06fb6011f03c5e11a1e48b2d5eead8db537de7d06711",
+      "bytes": 7026
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/engine.py",
+      "sha256": "fe492d311c96b50e19b702e04b9c1610b0ef14037d81c3287cd67164e93d83b7",
+      "bytes": 8559
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/install.py",
+      "sha256": "dee08c3a689701387474132766c7ab497154e321b99f701dc21665231b11cf9a",
+      "bytes": 2881
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/native_log_archive.py",
+      "sha256": "0d041677d1925fb31fdaf571daba4713afde8226213fd99a08758f1440149c7a",
+      "bytes": 13586
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/recovery.py",
+      "sha256": "7f5def2028c17905be90ae40633ebb0a0cd27d0cb435e2832cf169c6b0789888",
+      "bytes": 2899
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/test_backup_recovery.py",
+      "sha256": "7870be1df95035b20713df5275d374aae6deb6688385f739c0633806e90d21dd",
+      "bytes": 4947
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/test_maintenance.py",
+      "sha256": "d76ee4ebac3424a5bfc711609bdc04069d5b8d73e5d82d949cba92b4a2ac6965",
+      "bytes": 21170
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/test_native_log_archive.py",
+      "sha256": "8a43f2e0c40a25d30e64ed658243e40f15ae40b50806e94dafc8ce74c5e79901",
+      "bytes": 14051
+    },
+    {
+      "path": "host-kit/player-dashboard/maintenance/worker.py",
+      "sha256": "fb545bd793ad0cb45bb30d8ef3b1ce8142d00ac3af4abc01a423a94fb95bbd8a",
+      "bytes": 21531
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/ClientPackPolicy.cs",
+      "sha256": "5b298dcd5ff9827041084e390b7fe29688d5b1b1b574ad852c93c98512db95c7",
+      "bytes": 11851
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/InspectPlugins.cs",
+      "sha256": "eb04a03db877ca4972f280bf7e631450c727e7fa9cba3107f1c3f854416712e0",
+      "bytes": 2220
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/README.md",
+      "sha256": "7075012fbe3b0c8b1f4a1d149e0ce5157006a9e57ea827b6f61cdb5ebd515b8e",
+      "bytes": 7256
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/ReleaseGate.cs",
+      "sha256": "003b27866ce7cb072ca27e9146c7eeba8dcc58c07bf3cf60d9659733973376a4",
+      "bytes": 6372
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/TestPolicy.cs",
+      "sha256": "b1cc935672de54d379ced67982cfc8b0141e2cccdc2d9d85e3c22e7de9565059",
+      "bytes": 19389
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/build.py",
+      "sha256": "8e3b56b11d746a7f9d94b1901c3b514dab26caa09884f7e5382cc833b2e950f2",
+      "bytes": 3196
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/generate.py",
+      "sha256": "afb16a8c678046b1a60d5be99cb1052ad560404b76ab28d084db6dafd4923590",
+      "bytes": 4899
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/client-pack-policy/scan.py",
+      "sha256": "6b0419a88d7204151edb6a897bd1a4bc51cad0cc4393912c2320d79294770e69",
+      "bytes": 2447
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/live-content/LiveContent.cs",
+      "sha256": "932959442fd8e55a8e7d581f5dce443af165b9771057201013e2bde1f7ae17fc",
+      "bytes": 19138
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/live-content/README.md",
+      "sha256": "7cd07c9cfcf1ea85d541dbba7666aca789343ae3f4154ea0f60ba07ec3a3c0fd",
+      "bytes": 7562
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/live-content/TestPolicy.cs",
+      "sha256": "73b66af70bc61eabc2b2b236100e24fa91177d1a2b193074ad7395f9572fd8de",
+      "bytes": 9383
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/live-content/build.py",
+      "sha256": "9861aceedea022eca799cc1790d8d8d9d505d68418f5549f6d7f95d4d027749b",
+      "bytes": 319
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/live-content/settings.json",
+      "sha256": "dfd0639c7f125aa240118dceb1fad57f771fa27fdddac1d1274d200c7511b20e",
+      "bytes": 322
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/local-quest-turnins/LocalQuestTurnIns.cs",
+      "sha256": "901a12406d4a146ea78d2bf700d52959307f6a57d205c52f4fb1f0e4c56d2db1",
+      "bytes": 6138
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/local-quest-turnins/README.md",
+      "sha256": "e65ecd016d67446d8c73caa90e88f22a39937ab9df31266a07a59547029267fe",
+      "bytes": 2745
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/local-quest-turnins/TestPolicy.cs",
+      "sha256": "70b1b41b740caede64755a92101b761932271b918e47ab668a51f308c81b1634",
+      "bytes": 10732
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/local-quest-turnins/build.py",
+      "sha256": "6d7fc81cfc097ed20ddda6da6d492ea4266c8e55dd1b1441356360bd8bbb09ac",
+      "bytes": 3032
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/maintenance/Maintenance.cs",
+      "sha256": "0e28f1094ed1b4854864d579c8ff93d4938df7adb7540448cf7b12be6158aff6",
+      "bytes": 12678
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/maintenance/README.md",
+      "sha256": "ec2712394fcbbc5a1ba612838deb774d7ae585e064649a93bff2ac818b33f3c4",
+      "bytes": 4439
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/maintenance/TestPolicy.cs",
+      "sha256": "8a28eeef18506b5060ec4c37fa2f36d94e4d92b0b51f2225c1f062988d63fffc",
+      "bytes": 15037
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/maintenance/build.py",
+      "sha256": "a5b1a7d0b89be6dd1b880c0843ca8c6dc11179ab82134bef09ff1948876f12fa",
+      "bytes": 3104
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/AnimationRecovery.cs",
+      "sha256": "c5efaa2e396a6a2a83e615ae4a1cddc429fdf58deec6c44fd8a1d1a05a66a4ab",
+      "bytes": 4389
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/AnimationRecoveryPolicy.cs",
+      "sha256": "bc2ae1466007fc9f0d32e12745536831de708def0681040288132128340b59ad",
+      "bytes": 446
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/BoundedWriter.cs",
+      "sha256": "7cb26f035bcb02580b67bfa6bca6fa92cfe907d7e744259f1e4be0d1892a6a01",
+      "bytes": 3132
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/InspectAnimationContracts.cs",
+      "sha256": "cfd167601dca6472b031c38d8bdecf5d8a60005f3adf84b3805f78fb66283523",
+      "bytes": 9987
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/Metrics.cs",
+      "sha256": "2902db17643d9eddfac8a14ef754160467b98e0ced07f6f166045bd30f325d7b",
+      "bytes": 9018
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/Plugin.cs",
+      "sha256": "062ea61809f0f937fe98bc5fba3a00c541881ccc1327769fc8708880cbf5939c",
+      "bytes": 14074
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/README.md",
+      "sha256": "610243b3f541daccffc227bb07c364b9841a6a150922b3cc7a144ae748cd714e",
+      "bytes": 6215
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/TestAnimationRecoveryPolicy.cs",
+      "sha256": "5c9f7a2d922e93ec4e2d9de55ac386b58b76aba718ebb2daa1c3f8a4f6854415",
+      "bytes": 922
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/TestMetrics.cs",
+      "sha256": "04eb9d61db8513738cfe2829d734e0ca6246cbb27f7b71493f2a5748e2865d54",
+      "bytes": 10706
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/raid-diagnostics/build.py",
+      "sha256": "96c776693c2d80c797e9822ca7a6e3bc0e7f387d05bce630a7b3a88fe8142c05",
+      "bytes": 3648
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/INSTALL.txt",
+      "sha256": "2eb2bb03bbf4decd20ba50f83ab0d5ff7e33a689bab42e805f0b58f0af7bb798",
+      "bytes": 2221
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/InspectContracts.cs",
+      "sha256": "1a19daacccd6babc35d540d883e0f5adcf14a9296c158c6069d8a60a1be89987",
+      "bytes": 11448
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/InsuranceSkipPatches.cs",
+      "sha256": "d46830f106169dbeccd486374885efb27209e51af1bd9f5739e5d914ec1484cc",
+      "bytes": 1859
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/QuestAccessPolicy.cs",
+      "sha256": "5a9ef3f23111fb8d3bdff3cd263b361802a0365fd6c933e5e1a092ff85dec6b8",
+      "bytes": 562
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/README.md",
+      "sha256": "71c88b58ca4f940273a91b0dd2e1b12279399dbaea5231bdfafee82aa4a374de",
+      "bytes": 6838
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/RemoteQuestsPlugin.cs",
+      "sha256": "51d9d4dfa683a5b10705afbfcc4d2b4a8d2099c5cca47e92d3f71c6294019d2f",
+      "bytes": 12239
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TestInsurance.cs",
+      "sha256": "8613b896598b781b57b5089d7dc485c3660656cff323621eb8b232be8bb0fa96",
+      "bytes": 3202
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TestNavigation.cs",
+      "sha256": "1d223f80b855a82376da0d67f0e2e83780f5984d0c79c09ef3367a6ca3c63146",
+      "bytes": 10390
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TestPolicy.cs",
+      "sha256": "cd516ab347b73b6c1450473f09ea4c8644482e3bbcf6d6ea6a367028466189de",
+      "bytes": 1183
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TestTurnIns.cs",
+      "sha256": "d1ec51d792f91ce136336818a194332a2a91c9b9d63f994fd809e2291c78e070",
+      "bytes": 9243
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TestUiStubs.cs",
+      "sha256": "4f3697fe811df9c581afdb0abdd965a2fa8dfb0471772a25e9c3f620c6168463",
+      "bytes": 10349
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TestZombieSafety.cs",
+      "sha256": "07034a20301b38fd5176495f03c0fefae02e8340932c2f020a6cfe0fc11511cf",
+      "bytes": 2719
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/TurnInPatches.cs",
+      "sha256": "fc96e00529071d941f3d34d1eabeeba1aa8f6a5e2d04182ce7ee6dc5749b72ae",
+      "bytes": 8393
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/ZombieSafetyPatches.cs",
+      "sha256": "5d4f182736cfe365a91168df64876f3be1b210e88e504e2ea5884bdc9bd0d44b",
+      "bytes": 2172
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/remote-quests/build.py",
+      "sha256": "e37e710426ce4765629cb1052efcea96607eaa64e79d89889f3771dfef18952c",
+      "bytes": 7673
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/scav-war/HeadlessBotCap.cs",
+      "sha256": "c055cec86d245fb32bac2b26da01d852f8bbd16f5ee96b7854b1bb497cacf551",
+      "bytes": 2171
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/scav-war/README.md",
+      "sha256": "a9e72ddc47bf0d06c4a29ff23e46b07be5661585775ee7e15f5f71ae6ea09fa8",
+      "bytes": 3236
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/scav-war/ScavWarPolicy.cs",
+      "sha256": "af76bce42c78c320d92ccd286a78617404650296dbbadc4845aa753a15d3ac98",
+      "bytes": 3103
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/scav-war/TestPolicy.cs",
+      "sha256": "607342acef70494a014d4bdbf6221f8979e61ca36117924407471583199b4bf9",
+      "bytes": 7705
+    },
+    {
+      "path": "host-kit/player-dashboard/mods/scav-war/build.py",
+      "sha256": "56cae0de1357ce8b587a533470d87b86ee358f5a78c1d642d1e06d9c682f9db9",
+      "bytes": 3006
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/NETWORK.md",
+      "sha256": "5e76f36b31bf2c415bbd6987e74098b4beb64c68159b3d6670dbff4c3cde8dcd",
+      "bytes": 1776
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/configure-narconet-client-policy.py",
+      "sha256": "6c3848d44beb321903b1efc863d7fab6bdfb2b9b8537eb43cc2dbc18f744db44",
+      "bytes": 5885
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/enable-private-hosting.sh",
+      "sha256": "aaf11124b5850bf16cb0f584096728138ad350de974e669975928325210ad168",
+      "bytes": 1313
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/halloween.py",
+      "sha256": "cf793016235fb4fdbbe148bf81040f7dfa9a001d08d71be445c773b3a94b95e6",
+      "bytes": 10370
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/node01-spt-tailnet.service",
+      "sha256": "db7e6f4b04d08d10f05a376b5423167c728a425d4fe67018f8bc2a8764387b7e",
+      "bytes": 248
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/publish-client-bundle.py",
+      "sha256": "e6edef24e1a12ddda52860cd7a1e0973a9dc78d7f883eb8180221ce22ffa51d6",
+      "bytes": 12781
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/spawn-preset.json",
+      "sha256": "069a8b03dc2bdbc0fb0378aec5adc7be6f82d2f782e7c4cad0898a06b1eb756d",
+      "bytes": 21357
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/spawn_preset.py",
+      "sha256": "9e10f53c8a774a09658b19a81bb56285161e7a9b23d2a06ba46a39a30caa837e",
+      "bytes": 3419
+    },
+    {
+      "path": "host-kit/player-dashboard/ops/tailnet-firewall.nft",
+      "sha256": "11292f7f6cbc9a1037776f93cd8df860a0f440043ab54b14306619663b1b5248",
+      "bytes": 639
+    },
+    {
+      "path": "host-kit/player-dashboard/source_manifest.py",
+      "sha256": "c76196f71b491d0e413ad13fa1b703f4afb5fe7f4fbf81015e8165b6993fcae2",
+      "bytes": 5049
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_app.py",
+      "sha256": "cfdb71131580f85c13adcb3354007abc9026a128341f0019daeb4708e277daac",
+      "bytes": 22031
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_client_bundle.py",
+      "sha256": "09c52f0bd59a80144714ce9f616c19bc03ff75396cd3b8311df1aaf96f8a2d80",
+      "bytes": 14423
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_client_updates.py",
+      "sha256": "c675967aecfb0c6b0ce6eff6d10f674312e7979512f1c15bb3c97d8e8b5af7cc",
+      "bytes": 4908
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_content.py",
+      "sha256": "522c1ba24c9f318cef996e5bdbddb037830909b7dcacb12e8200440eab842918",
+      "bytes": 11322
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_diagnostics.py",
+      "sha256": "c70935750efa993555ff59948d4a1a2fe16b8d5890eeb6f12c3d454583393c17",
+      "bytes": 3945
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_narconet_policy.py",
+      "sha256": "d033ebd09d839934540f1d13369040928a1cd909bf020ecaa3ee1954d0762d29",
+      "bytes": 4263
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_player_portal.py",
+      "sha256": "e69c99ded2dc6ef470dfc42cb7351cb603410bad8deb4acaca3bb471400a2c7e",
+      "bytes": 2828
+    },
+    {
+      "path": "host-kit/player-dashboard/tests/test_spawn_preset.py",
+      "sha256": "dc3aa9eadb9d5f9716c6a713419d474341ac11bea78207ce43153cea3fbfc727",
+      "bytes": 6325
+    },
+    {
+      "path": "host-kit/player-dashboard/web/app.js",
+      "sha256": "f240cb371468f54adfaafa84ab54f67023bd72af3c3064840775438d8d0d4c0e",
+      "bytes": 30873
+    },
+    {
+      "path": "host-kit/player-dashboard/web/index.html",
+      "sha256": "7faa7c87a8a43cd5cbdb76da338db4c70f82f210733334911517ebe8b92eb69e",
+      "bytes": 15786
+    },
+    {
+      "path": "host-kit/player-dashboard/web/play.css",
+      "sha256": "b04f3aa306c353034f1127fb56d3f563c644311b0aa792cce3caebb1536a5b65",
+      "bytes": 3561
+    },
+    {
+      "path": "host-kit/player-dashboard/web/play.html",
+      "sha256": "989613357fc417915285c576b8509dc013d7960c99dba2213f635708eddf377c",
+      "bytes": 4877
+    },
+    {
+      "path": "host-kit/player-dashboard/web/play.js",
+      "sha256": "639d187bc193a240d60d8d8839d07d7b5ed486f7a6cce2e579245ca0a8ff2f5d",
+      "bytes": 3452
+    },
+    {
+      "path": "host-kit/player-dashboard/web/release.json",
+      "sha256": "a8cb3c0d3733f8dd2f4e14b7e9fb0e83100534e6c6e890b5300bb932351f7ff4",
+      "bytes": 270
+    },
+    {
+      "path": "host-kit/player-dashboard/web/styles.css",
+      "sha256": "d115a3edfb6cba057b6376439613329c73edc3d286dbc9d8ee571dcc928fcd58",
+      "bytes": 28592
+    },
+    {
+      "path": "installer/ARMORY-SOURCE-BUILD-PROOF.json",
+      "sha256": "51f47fa339c30b567d7c9b135fc6cfdb7c3a0c91c050e95952749a8c9ab4072a",
+      "bytes": 18036
+    },
+    {
+      "path": "installer/AUTHORED-BUILD-PROVENANCE.json",
+      "sha256": "d4a467cf263cccf244bdeaa91bbb077379bf0b46315211afcd1e89d9cbbfc914",
+      "bytes": 6892
+    },
+    {
+      "path": "installer/Apply-Outlands-Gameplay.ps1",
+      "sha256": "c2db98e9d3d4dcc2384f98f1ef10f072b685f5cb6c818204a61a92994388c6bc",
+      "bytes": 4056
+    },
+    {
+      "path": "installer/BACKPORT-COMPILER-TEMPORARIES-PROOF.json",
+      "sha256": "d3802a68154a75ca731c61898dfa48113084ddf7694da150b1179150fd391845",
+      "bytes": 1474
+    },
+    {
+      "path": "installer/BACKPORT-SOURCE-BUILD-PROOF.json",
+      "sha256": "cd8fd117eeb7a357957e37985fceae6e01550e23cdfdf69cb12202b295bd7fb4",
+      "bytes": 2302
+    },
+    {
+      "path": "installer/BASELINE-TRANSITION.json",
+      "sha256": "7491dea1f931c51504517bad14caf4c5e0c3ac3c4771e624ed1afa885563975f",
+      "bytes": 2676
+    },
+    {
+      "path": "installer/BUILD-STATUS.json",
+      "sha256": "408ed3a4f842baea59e826d11014fcda48eda0abb1f24de22578987db41a22ec",
+      "bytes": 1698
+    },
+    {
+      "path": "installer/Build-Outlands-Sources.ps1",
+      "sha256": "7f9306062b18014a971ba20c09c613c7a812e33c49323e3a687edeb64c15dacc",
+      "bytes": 11590
+    },
+    {
+      "path": "installer/CHANGES.md",
+      "sha256": "57eba8701de5c6e99bee7268d301eac32c00c255b588dcb3630619d49f57b30a",
+      "bytes": 18108
+    },
+    {
+      "path": "installer/COMBAT-CHECKS.json",
+      "sha256": "2db86a050310d6effb49ef75e08fd58c4783eb5d92af65ec6135a9d12275edf3",
+      "bytes": 3679
+    },
+    {
+      "path": "installer/CONFIGURATION-PROVENANCE.json",
+      "sha256": "6f33d2d74eca2e159e8cd0ae845f038e19f1e2e6430b0bae5aca4253c0c0685e",
+      "bytes": 94755
+    },
+    {
+      "path": "installer/HOST-FIX-CHECKS.json",
+      "sha256": "94aa0c98370a5e322803ddb1ac1abab3f83165a5d3831ef5e5e87ef9c64c999e",
+      "bytes": 2707
+    },
+    {
+      "path": "installer/INSTALLER-FIXTURE-RESULTS.json",
+      "sha256": "6f839435dcfc5d9bf930fcd207b4a7bff19edb7f27c04aba4e5c7ad57799652e",
+      "bytes": 1292
+    },
+    {
+      "path": "installer/Install-Outlands-Authors.ps1",
+      "sha256": "49dc0ebc31a4d36d56013c0968bd505aa5fd861b0fe9349d9d68a742df12a918",
+      "bytes": 25963
+    },
+    {
+      "path": "installer/LICENSE",
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "bytes": 1421
+    },
+    {
+      "path": "installer/MANUAL-FILES.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "installer/OMITTED-INACTIVE-FILES.json",
+      "sha256": "ed096ea5ed1f51e8e133994a4e9e1e285bd409ad4e8d94edecd06fe753de36ec",
+      "bytes": 497
+    },
+    {
+      "path": "installer/Outlands-Setup.ps1",
+      "sha256": "c2243c887ec9bfa47a375e01e811b82c992b16e48bf0d57218abbafd3779457e",
+      "bytes": 13374
+    },
+    {
+      "path": "installer/PATCHER-SOURCE-BUILD-PROOF.json",
+      "sha256": "d51d44744f6514234f9bb38f8c5d73ecde96b7a07a75131fe37bc44d5fd47ed5",
+      "bytes": 287
+    },
+    {
+      "path": "installer/PLAYING.md",
+      "sha256": "b36df30c0e187610b716d193195a1b2927cb465b064178ab1d41bf411167e6e9",
+      "bytes": 4118
+    },
+    {
+      "path": "installer/POPULATION-CHECKS.json",
+      "sha256": "4e201e6a1b31249d0dda240f6651f92cca2500f01348f56aa05c203fe6477a69",
+      "bytes": 2600
+    },
+    {
+      "path": "installer/Play Outlands/Install Play Outlands.cmd",
+      "sha256": "5a6077394abc6fb5b1c6e0ca7cc3edf61c7cb5e0fb7d5549b3df2773b37d2913",
+      "bytes": 401
+    },
+    {
+      "path": "installer/Play Outlands/Install-PlayOutlands.ps1",
+      "sha256": "1a57b910f2c11876df08d453ef29456a5c071f448abe625f5509f2c379e1fd8e",
+      "bytes": 7341
+    },
+    {
+      "path": "installer/Play Outlands/LICENSE",
+      "sha256": "ed122b0e5fb9d3367be64d2d412b57e4bb643e2c24086e8cdad91a71f1380f9d",
+      "bytes": 1422
+    },
+    {
+      "path": "installer/Play Outlands/Outlands Client Updater.cmd",
+      "sha256": "2874d8e1aeb1a943f81c8817f23f859e57ab7d13009b7956033123d432a96508",
+      "bytes": 429
+    },
+    {
+      "path": "installer/Play Outlands/README.txt",
+      "sha256": "55bffd9b124790ff69669d8d8b7d345bc8168ace241bb9d650b268f9dddd6b17",
+      "bytes": 2467
+    },
+    {
+      "path": "installer/Play Outlands/Update and Play.cmd",
+      "sha256": "e6dfbbc2d1be4e1eed44e04481ae81024952c23da3b4dc4907d1fc83f7e4c7f9",
+      "bytes": 91
+    },
+    {
+      "path": "installer/Play Outlands/Update-Outlands.ps1",
+      "sha256": "780f9635c8f07f1834f95696bccb7e993b37bf680866c8aad0c97534eda71fa6",
+      "bytes": 42421
+    },
+    {
+      "path": "installer/Play Outlands/client-policy.json",
+      "sha256": "7458d1d67f80b8161d9430085bd89ddb7f185cd77b8a86ad50297ed5e950eef0",
+      "bytes": 33356
+    },
+    {
+      "path": "installer/Play Outlands/server-profile.example.json",
+      "sha256": "02c60b99151f91985762d675efe6f72d82b97ffda131e169bddde73ec1bc14ca",
+      "bytes": 85
+    },
+    {
+      "path": "installer/README.md",
+      "sha256": "8db4b81833415b5433a7e6e8f6fc0bac0a2f9fcf1e2609bb2c29c2d02358ae22",
+      "bytes": 2888
+    },
+    {
+      "path": "installer/REVIEWED-BINARIES-RESULTS.json",
+      "sha256": "cabc37c5c597d69e32e03006f7fd0212d4a6369d6b668ce93fa8388308eab17e",
+      "bytes": 2068
+    },
+    {
+      "path": "installer/RITUAL-CHECKS.json",
+      "sha256": "91ba5c1a47e6eef92b3940b669bbd7b61c984de5853dea4d8b98bcf09cc1c4c5",
+      "bytes": 2163
+    },
+    {
+      "path": "installer/SEASONAL-CHECKS.json",
+      "sha256": "d943c7dceb24a62d388716b201e059c67bef911936af255739563af508355214",
+      "bytes": 3204
+    },
+    {
+      "path": "installer/SHA256SUMS",
+      "sha256": "1bfb925198007a28f727ca429571deb9e0f01525095d715ef2e08aba90d687f7",
+      "bytes": 9758
+    },
+    {
+      "path": "installer/SOURCE-BUILD-PROVENANCE.json",
+      "sha256": "ef16d636106a500f08b256381db555c41b73829a71aac8bc3066dcf703d97c3b",
+      "bytes": 5690
+    },
+    {
+      "path": "installer/Set-Outlands-Connection.ps1",
+      "sha256": "866ea381eeb21d1dcaede60dc05d0a88c72f39fa3d77fbac1b6681cb075bb70a",
+      "bytes": 5412
+    },
+    {
+      "path": "installer/Start-Outlands-Client.cmd",
+      "sha256": "18691d94feb31b27d8a2c64fd320d60a3a1195a84d0c88a31ac4c41f92fd6a85",
+      "bytes": 115
+    },
+    {
+      "path": "installer/Start-Outlands-SelfHost.cmd",
+      "sha256": "3a9b21f8d52f9891a83cd89986d91086639fbef365434805b98b4d1bbe23b6b8",
+      "bytes": 117
+    },
+    {
+      "path": "installer/Start-Outlands.cmd",
+      "sha256": "ffdc3e1b568e8e3296df9a189d085e89f869dd811a1002f5b8118097d379a593",
+      "bytes": 114
+    },
+    {
+      "path": "installer/Start-Outlands.ps1",
+      "sha256": "e40ca6a70123c274caabfbb4f92a8585e542a92bfa5210a75a8e5bd4429186c0",
+      "bytes": 3561
+    },
+    {
+      "path": "installer/THIRD-PARTY-NOTICES.md",
+      "sha256": "38f75e7a0fb5299d7a2f0ab9ed4aa2dac6b64c52d901bb68d89443ce3ef1c75a",
+      "bytes": 4514
+    },
+    {
+      "path": "installer/VALIDATION.json",
+      "sha256": "d804e6b6e3d9acef6a84d0cb696490603cd0c8fa074391060c1adbb9eb0610d2",
+      "bytes": 2886
+    },
+    {
+      "path": "installer/authored-source/PROVENANCE.json",
+      "sha256": "7b0708c046b06df79d34081d661e35ff05ac90bf33eed0212916715555c41291",
+      "bytes": 813
+    },
+    {
+      "path": "installer/authored-source/README.md",
+      "sha256": "1713405845372f9852b212eafc0f4a23b60d4559b7d45da85ccd540fbc9bd27e",
+      "bytes": 841
+    },
+    {
+      "path": "installer/authored-source/minimal-hardcore/Codex.MinimalHardcoreProfile.csproj",
+      "sha256": "b302da19f3eb6d17ee17659f1048268b4e6e69dbfd11fcdf8602ced4772c82fb",
+      "bytes": 1671
+    },
+    {
+      "path": "installer/authored-source/minimal-hardcore/HardcoreProfileLoader.cs",
+      "sha256": "4656bd4ce2299673d199eb1ed08cb129f2ab02ab8183d5e3c4bb8229392bc840",
+      "bytes": 1865
+    },
+    {
+      "path": "installer/authored-source/minimal-hardcore/HardcoreProfileTransformer.cs",
+      "sha256": "d78670bc33abb13b52413d438ca96b1ee01806a10abb7744530c0c219f8f0bb8",
+      "bytes": 7469
+    },
+    {
+      "path": "installer/authored-source/minimal-hardcore/LICENSE",
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "bytes": 1421
+    },
+    {
+      "path": "installer/authored-source/minimal-hardcore/ModMetadata.cs",
+      "sha256": "95eddfdd8af67b9c4dfa5589973ce817f93bdd8e79a6b541c0fcdd84ef2e7582",
+      "bytes": 977
+    },
+    {
+      "path": "installer/authored-source/prestige-requirements/Codex.PrestigeRequirements.csproj",
+      "sha256": "65032c959fccac6d077c9cf308fc9b97fc1472b215e82dd617153b3844317981",
+      "bytes": 1667
+    },
+    {
+      "path": "installer/authored-source/prestige-requirements/LICENSE",
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "bytes": 1421
+    },
+    {
+      "path": "installer/authored-source/prestige-requirements/ModMetadata.cs",
+      "sha256": "2c69d6b9bd4bf4bda63e3cc6a0010696ab184bca83482b68556da03142fe2440",
+      "bytes": 969
+    },
+    {
+      "path": "installer/authored-source/prestige-requirements/PrestigeRequirementLoader.cs",
+      "sha256": "e6412a5fd6a13aa36c7db095e77a7aabb65b66152a04aef97f701ee243ae846c",
+      "bytes": 1108
+    },
+    {
+      "path": "installer/authored-source/prestige-requirements/PrestigeRequirementTransformer.cs",
+      "sha256": "6368e42835224a48b7244e9d791c31587070b22feb25687010d3f0a9688c5141",
+      "bytes": 3301
+    },
+    {
+      "path": "installer/base-config-overrides.json",
+      "sha256": "9a217300956abd9415d5a127e4487d49556870043cb4e6e9bd4aa17c9fc46d06",
+      "bytes": 5777
+    },
+    {
+      "path": "installer/base-prerequisites.json",
+      "sha256": "a43519de584f6b84f07fc9aec53290f45bc2aa117b441b60c7df5973166b46dc",
+      "bytes": 4552
+    },
+    {
+      "path": "installer/build.json",
+      "sha256": "408ed3a4f842baea59e826d11014fcda48eda0abb1f24de22578987db41a22ec",
+      "bytes": 1698
+    },
+    {
+      "path": "installer/download-plan.json",
+      "sha256": "c69cd424e24a6df59d5443dd82acec9c9822bbbe37df9ff034b737cb8ecadf18",
+      "bytes": 2301388
+    },
+    {
+      "path": "installer/fixed-plugin-policy.json",
+      "sha256": "8954720b5e2b000e9b14a00c40b42011735d3d8e82970507ea330d2cf2426c01",
+      "bytes": 4181
+    },
+    {
+      "path": "installer/legacy-0.4.0-lock.json",
+      "sha256": "d90023885d93869ed0517908d46c4f0be09248807a4532c08be520dee359dedd",
+      "bytes": 694566
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/FleaSimulatorMetaData.cs",
+      "sha256": "011962871e6f27ed96f807ea5fc3b43b4de6b27eff61b7d3a36cec95a0d315f2",
+      "bytes": 1193
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Generators/FleaOfferGenerator.cs",
+      "sha256": "582029629946f7b1eaa67190af6ba51b5598db1b18ef011cd20f80ca96032e21",
+      "bytes": 4174
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Helpers/ChaosHelper.cs",
+      "sha256": "893d5224e1683e980ca0a938d65b63a3f0b947bb907efc35882fca2abd42b766",
+      "bytes": 1647
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Helpers/OfferHelper.cs",
+      "sha256": "40b8bc8f8bfc249ac8b8c32618377d8993cd3d11fb28684c9c0aacc37f705967",
+      "bytes": 5529
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Helpers/RagfairConfigHelper.cs",
+      "sha256": "d0f3962aae2b289385a22cabc08f1e7d4b41a5ea20b27a1ed53f5c537a7429f8",
+      "bytes": 2802
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Helpers/SellHelper.cs",
+      "sha256": "40783161590d4c16fb3fd75a3c2fe05beb24e10958f830aaeb23dda76877f30a",
+      "bytes": 18866
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/LICENSE",
+      "sha256": "59e265148b01c79ec30e3381150ad7b8557701cef2aa9082b112e3d3480e2f09",
+      "bytes": 1089
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Models/Config/CoreConfig.cs",
+      "sha256": "50b7328690e7583ac8fb0e64ec066b806a73bae1d5ade1880946d15ebad1cf6e",
+      "bytes": 4185
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Models/Config/DataConfig.cs",
+      "sha256": "ccdf006a52b859672cd60649a1faeb2463d3a02b121c738297a54b41be36d982",
+      "bytes": 4586
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Models/Config/PresetConfig.cs",
+      "sha256": "7bd3c1ef6ecb6b0a25f883b1d848e48da684d92a10bdc8a43c659b7578a49e82",
+      "bytes": 716
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Models/Config/ProgressiveItemConfig.cs",
+      "sha256": "3bb9da7ebf6bf44727af0f5c94f033e2b99d90cf2c74b6480487281d674a437b",
+      "bytes": 666
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Models/State/ItemState.cs",
+      "sha256": "8e644d1d310c3b17ea0893b13160d8b5c6f3040e23fd323b99c18c5c762a7682",
+      "bytes": 519
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Models/State/SaveState.cs",
+      "sha256": "470411b24db622f443c7ade4cb7654a1ac69820db6831e8725554d27c998326b",
+      "bytes": 854
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/OnLoad/PreLoad.cs",
+      "sha256": "bd3d72f34fb599f9f82a52dc2eb3f6d7eecb3780c148b05cb8c5ced4b4da2b73",
+      "bytes": 1397
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/OnLoad/PreRagfair.cs",
+      "sha256": "b4dd48ad5d8b94ad92a34d4f867cdbe9974b1318b0ae8dd342b20a4edaa2f021",
+      "bytes": 811
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Overrides/Controllers/RagfairControllerOverrides.cs",
+      "sha256": "74d668e297f024754dffea050a0f6d39416ec036adcd7e93e6faa3d7929c3c01",
+      "bytes": 3878
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Overrides/Generators/RagfairGeneratorOverrides.cs",
+      "sha256": "2a64ae8387459643822e2c6073fe83b68ed390ab73e75f9b55fc882604167201",
+      "bytes": 2232
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Overrides/Helpers/RagfairServerHelperOverrides.cs",
+      "sha256": "0c533dd0766ab24fc632420d9535319b9a2fd6b4592ab94b371bb390f03f6aa4",
+      "bytes": 1482
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Overrides/Servers/RagfairServerOverrides.cs",
+      "sha256": "4db87bad3e9aefca65a7ad2c222c1ebe0811964f0d675e6f04e4b1203eb5446b",
+      "bytes": 1752
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Overrides/Services/RagfairPriceOverrides.cs",
+      "sha256": "47bbd953d5dc4813595f606b0651a53508996368ee07d65edc543fdfda722f05",
+      "bytes": 1594
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Services/DebugService.cs",
+      "sha256": "2396f3eefb381d5a52572bf678e15c823111148f2a555f132370a0c4f0224521",
+      "bytes": 3666
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Services/ItemDataService.cs",
+      "sha256": "633170aeee406a21dddd1aa08beb65161e7c2b193af8b9ec8b9f0768da32f030",
+      "bytes": 9323
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Services/PresetService.cs",
+      "sha256": "fa97160f2a6bd00711bf11de9f0570d9614dfe1774c795c328f72bca4e9da77e",
+      "bytes": 4833
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Services/SimulationService.cs",
+      "sha256": "9d308d61266d6fa1d93afc5d66e48232420e27e16b5fad5dc06a8bd15cee261c",
+      "bytes": 6900
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Utils/FleaMathUtil.cs",
+      "sha256": "5cb5054453cb8c8cdbbcf278f71680ba89bd06ba77c9e417883845872f0ecaae",
+      "bytes": 927
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/Utils/FleaSaleMath.cs",
+      "sha256": "cd7341dbe0b6823373a0eb823c0eab1b94b56405e60d1616c1345804ab8b428d",
+      "bytes": 1617
+    },
+    {
+      "path": "installer/licensed-source/fleasimulator/fleasimulator.csproj",
+      "sha256": "57f10a8a5b121812d337c9ab81f117d2ca14150e3487e269790412f3de566708",
+      "bytes": 1353
+    },
+    {
+      "path": "installer/mod-downloads.json",
+      "sha256": "1aac80843e3411809f7c376c9d2ecefa86deadd15324d0493a960c2ef126d8a9",
+      "bytes": 81906
+    },
+    {
+      "path": "installer/owner-layer.zip",
+      "sha256": "f5bfd93843e29ccdadcbf20b0e9f6c560fe22335e9c52ac38de29c10c17a8fd7",
+      "bytes": 2346286
+    },
+    {
+      "path": "installer/setup-lock.json",
+      "sha256": "ecd115698d7699f24f1f6682c4292d5fd1d78933e1161cffb6cb2361a7acd9ac",
+      "bytes": 1393780
+    },
+    {
+      "path": "installer/tests/Test-PlanConsistency.ps1",
+      "sha256": "11fe4c11a5f4fdbda84a81364f48080234ee1ad2f92bece48792b0284b8285ef",
+      "bytes": 4931
+    },
+    {
+      "path": "installer/tests/TestReviewedBinaries.cs",
+      "sha256": "8f574c44429aac0b89c0eaa9e65fba9ed9e9e87d47bb879a4069b6a980773dad",
+      "bytes": 6944
+    },
+    {
+      "path": "installer/tests/test_installer_fixtures.py",
+      "sha256": "b270ed8ad81b3a00fa32c745debe2322fdaf48a53a4ea105ed61d6d65bcc6c4e",
+      "bytes": 11950
+    },
+    {
+      "path": "manifests/owned-projects.json",
+      "sha256": "35cb503196be8b44a7ba13da3cb891b9f63325e6030a4160955627cd2c6c2206",
+      "bytes": 3249
+    },
+    {
+      "path": "manifests/source-provenance.json",
+      "sha256": "8518424469017377ec1a97fb4afeec3849989c77dac09fb12c2ae2710540d070",
+      "bytes": 46443
+    },
+    {
+      "path": "scripts/BUILDING.md",
+      "sha256": "3c8232b73d6e9a9187d976dac7302aafab39d16067e85eb270b105c19c42fe89",
+      "bytes": 2229
+    },
+    {
+      "path": "scripts/Build-Outlands.ps1",
+      "sha256": "8a005f32ec7a8808cb074fb0ffbd391863923c688ae8272414629e4d2eea5ef5",
+      "bytes": 2813
+    },
+    {
+      "path": "scripts/build_authored.py",
+      "sha256": "61f586536a7ecfb1128a224a0fd5a221fd3f38076fd191b0b083954a498162d9",
+      "bytes": 7306
+    },
+    {
+      "path": "scripts/test_reviewed_binaries.py",
+      "sha256": "7653c1848f28205c59989c58e7a403370308639455e99e1a31c130b639bc2bf0",
+      "bytes": 4608
+    },
+    {
+      "path": "scripts/verify_candidate.py",
+      "sha256": "b4098be39ab4fc02041edb33d7bdbf08ec59afef259f68888ee67046024ef11d",
+      "bytes": 8530
+    }
+  ],
+  "archive": {
+    "path": "The-Outlands-SPT-0.5.15-rc.1.zip",
+    "sha256": "c8b65962036c3cca4b3936e7927afe8fe7e627cc7f047cea6615d471a6422873",
+    "bytes": 3445629
+  },
+  "evidenceFiles": [
+    {
+      "path": "ISOLATED-BOOT.md",
+      "sha256": "e1e7f49ce2d6ef569556ab1345fc1d3065c083772e8cbe49e7dc3f8907e38e6a",
+      "bytes": 2583
+    },
+    {
+      "path": "ISOLATED-BOOT-RESULTS.json",
+      "sha256": "8b80039eab31194541d751d6a37e892270b24b861633068fc8fad4653c08784d",
+      "bytes": 7125
+    },
+    {
+      "path": "WRAPPERREADME.md",
+      "sha256": "5b40e03f11ad9b4618eb5240741ea42e9842f5dd550c56f41f0ced62ad88246b",
+      "bytes": 2850
+    },
+    {
+      "path": "PRIVACY-CHECKS.json",
+      "sha256": "b9c05838a07005182b4e22458aeece5c9376f473fc662516a5f9b3a855c7186a",
+      "bytes": 711
+    }
+  ],
+  "stablePromotionPerformed": false,
+  "newerHostFixesIncludedInInstaller": false,
+  "windowsAndSharedRaidAcceptancePending": true,
+  "copiedEvidence": [
+    {
+      "path": "ISOLATED-BOOT.md",
+      "originalSha256": "775981ea865e493592a03af08246e9f35bf92e0e3188a2bb9b7b11b722a1f39f",
+      "publishedCopySha256": "e1e7f49ce2d6ef569556ab1345fc1d3065c083772e8cbe49e7dc3f8907e38e6a",
+      "onlyChange": "Acceptance-plan relative link source/docs/TEST-PLAN.md adjusted to package/docs/TEST-PLAN.md"
+    },
+    {
+      "path": "ISOLATED-BOOT-RESULTS.json",
+      "sha256": "8b80039eab31194541d751d6a37e892270b24b861633068fc8fad4653c08784d",
+      "originalBytesUnchanged": true
+    }
+  ]
+}

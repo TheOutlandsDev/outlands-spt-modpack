@@ -1,0 +1,9 @@
+{
+  "serverName": "node-01 SPT/Fika",
+  "backendUrl": "https://127.0.0.1:6969",
+  "headlessProfileId": "replace-with-your-headless-profile-id",
+  "managementUrl": "http://127.0.0.1:3000/containers",
+  "pollSeconds": 5,
+  "bind": "127.0.0.1",
+  "port": 3010
+}

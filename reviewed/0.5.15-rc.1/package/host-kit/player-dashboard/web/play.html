@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101514">
+  <meta name="description" content="Install, update and play the approved Outlands SPT and Fika setup.">
+  <title>Play Outlands · SPT &amp; Fika</title>
+  <link rel="stylesheet" href="/play/play.css">
+  <script src="/play/play.js" defer></script>
+</head>
+<body>
+  <header class="top"><a class="wordmark" href="/play/">OUTLANDS<span>SPT / FIKA</span></a><nav aria-label="Player navigation"><a href="/">Live server</a><a href="https://discord.gg/cNqhhUdFW" rel="noreferrer">Discord ↗</a></nav></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">PRIVATE CO-OP · SPT 4.0.13</p>
+      <h1>Your next raid<br>starts here<span>.</span></h1>
+      <p class="intro">One matching setup. One shortcut before every session.<br>Connect Tailscale, close your game and launcher, then use <strong>Play Outlands</strong>.</p>
+      <div class="status" role="status"><span id="server-dot" class="dot"></span><span id="server-status">Checking the server…</span><span class="status-divider">/</span><span id="player-count">Presence unavailable</span></div>
+    </section>
+    <section class="paths" aria-label="Choose your next step">
+      <article class="card featured"><p class="eyebrow">01 / FIRST TIME HERE</p><h2>Install the matching setup.</h2><p>Start with your own legitimate <strong>SPT 4.0.13 / EFT 0.16.9.40087</strong> installation. The installer fetches the pinned mods and creates your shortcut.</p><a class="button" id="installer-link" href="https://github.com/TheOutlandsDev/outlands-spt-modpack">Get the current Client installer ↗</a><p class="hint">Extract outside the game folder. Run <strong>Start-Outlands-Client.cmd</strong>, preview and apply, then verify.</p><p class="hint" id="release-detail">Checking the download release.</p></article>
+      <article class="card"><p class="eyebrow">02 / ALREADY INSTALLED</p><h2>Use Play Outlands.</h2><p>Your desktop shortcut checks the frozen base and syncs changed client files before opening SPT Launcher. Let it finish before choosing your profile.</p><a class="button secondary" href="/downloads/outlands-client-updater.zip">Restore the Play Outlands shortcut ↓</a><p class="hint">Only if your shortcut is missing: extract the ZIP and run <strong>Install Play Outlands.cmd</strong>. A new installation still needs the complete Client installer.</p><p class="hint" id="approved-pack">Checking the approved client pack.</p></article>
+    </section>
+    <section class="connection card" aria-labelledby="connection-title"><div><p class="eyebrow">APPROVED PLAYERS</p><h2 id="connection-title">Your connection.</h2><p>Request access in Discord first. Connect your approved Tailscale device, apply the private connection profile from the host, and use your own game account.</p></div><div class="address"><label for="launcher-url">SPT LAUNCHER SERVER URL</label><input id="launcher-url" readonly value="Checking server address…"><button id="copy-url" type="button" disabled>Copy address</button><p class="hint">Choose <strong>Use Headless Host</strong>. Start with Ground Zero for this progression.</p></div></section>
+    <section class="details" aria-label="Before you deploy"><article><p class="eyebrow">A LIVING OUTLANDS</p><h2>Christmas in Outlands.</h2><p id="content-detail">Winter, Santa and festive events are enabled. Halloween and zombies are off; hotspots and bonus themes still rotate daily.</p><a class="text-link" href="/#content-title">See the live calendar ↗</a></article><article><p class="eyebrow">5:00 AM EASTERN</p><h2>Restart, when it’s clear.</h2><p id="maintenance-detail">Daily maintenance waits for active raids to finish. If client files change, close the game and launcher and use Play Outlands again.</p><a class="text-link" href="/#maintenance-title">Maintenance and server status ↗</a></article><article><p class="eyebrow">YOUR OWN SERVER</p><h2>Host the same baseline.</h2><p>Use the complete package’s SelfHost option in a separate installation. Supply your own network, headless identity, ownership check and credentials.</p><a class="text-link" href="https://github.com/TheOutlandsDev/outlands-spt-modpack">Source and SelfHost download ↗</a></article></section>
+    <details class="help"><summary>If Play Outlands stops before launch</summary><p>Keep the game and launchers closed. Check that Tailscale is connected and your host profile is present. Follow the reported mismatch: a changed base dependency needs the full Client installer; an unknown extra mod needs review. Keep the checks enabled and ask in Discord with redacted details.</p></details>
+  </main><footer>OUTLANDS / PRIVATE CO-OP <span>Public downloads · Approved server access</span></footer>
+</body>
+</html>

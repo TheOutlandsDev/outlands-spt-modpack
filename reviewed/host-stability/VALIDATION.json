@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "sourceOnly": true,
+  "productionSourceAndPinsUnchanged": true,
+  "portableHelpersReproduceApprovedArtifacts": true,
+  "nativeModuleChecksPassed": 384,
+  "portablePathAndRefusalCasesPassed": 17,
+  "memoryUtilityMockCasesPassed": 8,
+  "dashboardFixtureCasesPassed": 68,
+  "modules": [
+    {
+      "name": "Outlands.FikaNotificationLogging",
+      "version": "1.0.0",
+      "sha256": "0326824a7a8c945ed7ee31f30a5d829480e4e89c090eeb04ba53210913e58682",
+      "actualDllChecks": 21
+    },
+    {
+      "name": "Outlands.HeadlessRenderStability",
+      "version": "1.0.4",
+      "sha256": "c348130b1b02c8bdc7bed849256a7f4ef1bed8f20bc0c022734998f29b2c003a",
+      "crc32c": 575056865,
+      "checks": [
+        206,
+        23,
+        41
+      ]
+    },
+    {
+      "name": "Outlands.HeadlessMemoryStability",
+      "version": "1.0.1",
+      "sha256": "816bcfb7e856e2a1fd78cee9c45508df1cc8772ca24ac18f2481cab371bc11ba",
+      "crc32c": 1328472366,
+      "checks": [
+        57,
+        36
+      ]
+    }
+  ],
+  "acceptance": {
+    "twoIsolatedUnityMethodContractsReproduced": true,
+    "priorHostStartupActivationVerifiedOn": "2026-11-13",
+    "freshWindowsInstallation": false,
+    "sharedRaidMemoryPlateauAndHitches": false,
+    "renderDestroyedResourceSceneTest": false,
+    "memoryUtilityActualSwapActivationOrReboot": false
+  },
+  "exclusions": [
+    "No proprietary references, prepatched game dumps, build outputs, raw logs, player/profile data, live policy/config or keys.",
+    "The frozen candidate installer does not install these later source-only modules."
+  ]
+}

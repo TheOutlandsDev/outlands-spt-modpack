@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!app.py
+!web/
+!web/**
+
+!content_status.py
+
+!diagnostics_status.py

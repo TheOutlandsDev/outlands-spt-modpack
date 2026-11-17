@@ -1,0 +1,11 @@
+{
+  "originalMethods": 13,
+  "rebuiltMethods": 13,
+  "sameMethods": 13,
+  "differentMethods": [],
+  "originalOnly": [],
+  "rebuiltOnly": [],
+  "typesAndAttributesEqual": false,
+  "typesFieldsAndAttributesEqualIgnoringDeclarationOrder": true,
+  "twoDifferentBuildRootsSameSha256": true
+}

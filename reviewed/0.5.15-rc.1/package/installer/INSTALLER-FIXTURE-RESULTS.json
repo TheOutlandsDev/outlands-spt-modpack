@@ -1,0 +1,25 @@
+{
+  "version": "0.5.15-rc.1",
+  "schemaVersion": 1,
+  "scope": "Synthetic fixtures with shipped PowerShell scripts; process inventory mocked only in isolated child PowerShell",
+  "passed": [
+    "Exact-hash local donor assembly",
+    "Author installer plan and bundled-payload assembly for both roles without downloads",
+    "Install preview performs no writes",
+    "Client install backs up profiles/overwrites, quarantines exact obsolete files, excludes server role and audits cleanly",
+    "Repeated Client install retains identical payload bytes",
+    "busy refuses before changing the fixture installation",
+    "base refuses before changing the fixture installation",
+    "extra refuses before changing the fixture installation",
+    "modified-obsolete refuses before changing the fixture installation",
+    "corrupt-payload refuses before changing the fixture installation",
+    "linked-target refuses before changing the fixture installation",
+    "SelfHost install/audit, all 18 gameplay leaves, verified original-config backups, unrelated fields and idempotence",
+    "Unknown gameplay settings refuse before mod installation"
+  ],
+  "checks": 13,
+  "liveFilesChanged": false,
+  "fullWindowsInstallTested": false,
+  "thirdPartyDownloadsRepeated": false,
+  "gameplayTested": false
+}

@@ -1,0 +1,10 @@
+runtime/
+linux/
+.build/
+**/deployment/
+**/.env
+**/server-profile.json
+**/bin/
+**/obj/
+**/__pycache__/
+**/logs/

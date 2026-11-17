@@ -14,6 +14,21 @@ Matching Client and SelfHost setup, Play Outlands file updates, private player a
 
 The detailed release notes below distinguish the complete download, frozen gameplay payload and updater versions. Start with the current download rather than an older archive from the history.
 
+## Reviewed source updates — November 16, 2026
+
+The [reviewed source index](reviewed/README.md) contains the exact **0.5.15-rc.1**
+candidate source and ZIP, its later isolated-backend evidence, and the newer
+[headless stability source](reviewed/host-stability/README.md). The candidate
+includes Fence and Ref everywhere, native PMC cap-policy preservation and the
+complete December 31 seasonal boundary. The separate host source includes the
+November 13 memory/automatic-GC, render-lifecycle and notification-log fixes.
+
+The stable complete Client/SelfHost download remains **0.5.14**. The candidate
+has not passed fresh Windows and shared-raid acceptance. Its frozen installer
+does not install the three later host fixes; their source, prerequisites and
+manual host-role integration requirements are documented separately. No human
+client file update or live server restart is performed by this source sync.
+
 ## Christmas and winter — 0.5.14
 
 Halloween, zombies, summoning and Halloween hostility replacement are disabled.

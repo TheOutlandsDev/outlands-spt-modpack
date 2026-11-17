@@ -1,0 +1,95 @@
+{
+  "version": "0.5.15-rc.1",
+  "scope": "Isolated invocation of actual candidate and reference DLL methods; representative enabled PMC waves, not a raid simulation",
+  "candidatePopulation": {
+    "representativeOpening": {
+      "chance": 70,
+      "time": 30,
+      "escorts": "0,1",
+      "ignoreSharedBotCap": true
+    },
+    "representativeReinforcement": {
+      "chance": 70,
+      "time": 300,
+      "escorts": "0,1",
+      "ignoreSharedBotCap": true
+    }
+  },
+  "referencePopulation": {
+    "representativeOpening": {
+      "chance": 70,
+      "time": 30,
+      "escorts": "0,1",
+      "ignoreSharedBotCap": true
+    },
+    "representativeReinforcement": {
+      "chance": 70,
+      "time": 300,
+      "escorts": "0,1",
+      "ignoreSharedBotCap": true
+    }
+  },
+  "candidateGroundZero": {
+    "representativeOpening": {
+      "chance": 100,
+      "time": 30,
+      "escorts": "1,1",
+      "ignoreSharedBotCap": true
+    },
+    "representativeReinforcement": {
+      "chance": 100,
+      "time": 195,
+      "escorts": "0,1",
+      "ignoreSharedBotCap": true
+    }
+  },
+  "referenceGroundZero": {
+    "representativeOpening": {
+      "chance": 100,
+      "time": 30,
+      "escorts": "1,1",
+      "ignoreSharedBotCap": true
+    },
+    "representativeReinforcement": {
+      "chance": 100,
+      "time": 195,
+      "escorts": "0,1",
+      "ignoreSharedBotCap": true
+    }
+  },
+  "candidateCalendar": {
+    "chance": 100,
+    "time": 300,
+    "escorts": "0,1",
+    "ignoreSharedBotCap": true
+  },
+  "referenceCalendar": {
+    "chance": 100,
+    "time": 300,
+    "escorts": "0,1",
+    "ignoreSharedBotCap": true
+  },
+  "candidateTraders": {
+    "configuredMapRules": 20,
+    "rulesWithRefAvailable": 20,
+    "customsTraderNames": [
+      "Fence",
+      "Prapor",
+      "Ref",
+      "Skier"
+    ]
+  },
+  "referenceTraders": {
+    "configuredMapRules": 20,
+    "rulesWithRefAvailable": 20,
+    "customsTraderNames": [
+      "Fence",
+      "Prapor",
+      "Ref",
+      "Skier"
+    ]
+  },
+  "passed": true,
+  "liveFilesChanged": false,
+  "gameplayTested": false
+}

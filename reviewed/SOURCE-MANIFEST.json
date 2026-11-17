@@ -1,0 +1,2921 @@
+{
+  "schemaVersion": 1,
+  "publishedSourceDate": "2026-11-16",
+  "scope": "Exact reviewed candidate snapshot and separately reviewed source-only host fixes; stable download unchanged",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 83,
+      "sha256": "8db00c42c34ea152a01bab901a1cfcdbcdb6b0f7aa8060cf5aa46b98be0698f1",
+      "gitBlobSha": "9902893d705375578fb046160df8e5de8a70967b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/ISOLATED-BOOT-RESULTS.json",
+      "bytes": 7125,
+      "sha256": "8b80039eab31194541d751d6a37e892270b24b861633068fc8fad4653c08784d",
+      "gitBlobSha": "226db20ab9f90cc66a215804b0e25f0b9c86c6a1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/ISOLATED-BOOT.md",
+      "bytes": 2583,
+      "sha256": "e1e7f49ce2d6ef569556ab1345fc1d3065c083772e8cbe49e7dc3f8907e38e6a",
+      "gitBlobSha": "6236900443167343aee27c6f2d9a105bff474626",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/PRIVACY-CHECKS.json",
+      "bytes": 711,
+      "sha256": "b9c05838a07005182b4e22458aeece5c9376f473fc662516a5f9b3a855c7186a",
+      "gitBlobSha": "b1f33f0d48bd452785bb85ca0a46c0695f174d59",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/SHA256SUMS",
+      "bytes": 47257,
+      "sha256": "fa6e4eebc531060f2c9655f0f48d146a5cdda6f4b0fb074d8e87340ee5e08086",
+      "gitBlobSha": "86e9754388bcf965a888478f68b4245228dc06bf",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/SNAPSHOT-MANIFEST.json",
+      "bytes": 71066,
+      "sha256": "a1da55f27ae18219e27c17416bf788492fa19dc97bba4c3b27d8a11d231131c9",
+      "gitBlobSha": "98fd5dbb9e1b08069667d851cbd369f6196d7b38",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/The-Outlands-SPT-0.5.15-rc.1.zip",
+      "bytes": 3445629,
+      "sha256": "c8b65962036c3cca4b3936e7927afe8fe7e627cc7f047cea6615d471a6422873",
+      "gitBlobSha": "61837fab904e2bec551fa1d4de6207920e8c1e8b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/WRAPPERREADME.md",
+      "bytes": 2850,
+      "sha256": "5b40e03f11ad9b4618eb5240741ea42e9842f5dd550c56f41f0ced62ad88246b",
+      "gitBlobSha": "70b04993a044d25680ed9509d364d6f89493e0da",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/CLIENT-UPDATES.md",
+      "bytes": 2986,
+      "sha256": "6cc479a3bc6b1ae21fe27e431ffd43ee5a37288f03a477e2639e0503f6d9d8fe",
+      "gitBlobSha": "02cc0e83cc568d2d777a6248c9ef638bf7474336",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/COMBAT-CHECKS.json",
+      "bytes": 3679,
+      "sha256": "2db86a050310d6effb49ef75e08fd58c4783eb5d92af65ec6135a9d12275edf3",
+      "gitBlobSha": "79e8cde1551624d5b2ba0820e28742c39405222e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/DIAGNOSTICS-AND-RECOVERY.md",
+      "bytes": 9704,
+      "sha256": "cb60780e29f467609f409cf0313855452fb751ecc244b8304ac591add34dcb9c",
+      "gitBlobSha": "8c868cf7790a36b51a2107914d2bc5c3644e06a9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/DOWNTIME-CHECKS.json",
+      "bytes": 3453,
+      "sha256": "736dd8379b9361d06ec764a41f7b749ac93f56a8d346b44cd237208119714921",
+      "gitBlobSha": "89e21f540913e66f9616332ec96da6443f6dcc2c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/HOST-FIX-CHECKS.json",
+      "bytes": 2707,
+      "sha256": "94aa0c98370a5e322803ddb1ac1abab3f83165a5d3831ef5e5e87ef9c64c999e",
+      "gitBlobSha": "da97a279fcf0d38706fc272529c353537111f34c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/HOST-TOOLS-CHECKS.json",
+      "bytes": 2764,
+      "sha256": "d44f4a6ee118aba2f23148f4c23aa268d77473852d4f09defa08edf0578dde10",
+      "gitBlobSha": "434183a42bc16568824852f0626fa0ec4e2207d7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/HOSTED-COMPATIBILITY.json",
+      "bytes": 1401,
+      "sha256": "7f6b65d9222f99d5db97efa72278d2dcd8a15e85deb94fd426aa905e4cd7b781",
+      "gitBlobSha": "96b02cef67206b7961cf7a0cf55c20e17000f390",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/LICENSE",
+      "bytes": 1421,
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "gitBlobSha": "d78455d0eb6591bfa258e11fc00fd5cc58340a05",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/NATIVE-LOG-RETENTION.md",
+      "bytes": 2272,
+      "sha256": "1b42bdfe88f967b0a92a5ea9b6328d2d54bd8da7b88d275b2c7aa081d64097d4",
+      "gitBlobSha": "81813af0e0792371de09e6494c3045111bfaf63d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/OPERATIONS.md",
+      "bytes": 11029,
+      "sha256": "96114b5e53c66604c390507b76ec1849f2032633d59a79b8f1887903ca19782b",
+      "gitBlobSha": "8306a76486bd19817a333e824aec934ce9f62a85",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/PACKAGE-SHA256SUMS",
+      "bytes": 43631,
+      "sha256": "a0368b0e9bc9da25601bc2925cb2d40308b21b488e07c754b5e1745846806187",
+      "gitBlobSha": "dbd9a013b6b8551d27797e518d0464e23c58c5dc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/POPULATION-CHECKS.json",
+      "bytes": 2600,
+      "sha256": "4e201e6a1b31249d0dda240f6651f92cca2500f01348f56aa05c203fe6477a69",
+      "gitBlobSha": "051db20b33adbdc67e55251279c33f9210330aeb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/POST-0.4-RAID-REVIEW.json",
+      "bytes": 3481,
+      "sha256": "db077a1aeeaccfd0210e1e89e00f0ec44061c354bcc55d99d26807df11962290",
+      "gitBlobSha": "f2ccff889edcb6dfccae045a5646011ca7e36198",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/README.md",
+      "bytes": 2996,
+      "sha256": "95f0aa1fd9b0dbfa35da7ce6dc51f0030b669fcf0a47c3779d1dddffa44151d6",
+      "gitBlobSha": "e84b62ed94e0ed17b06180e1704b189802dd1e3a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/RECOVERY-CHECKS-2026-10-26.json",
+      "bytes": 2990,
+      "sha256": "c90d4971ba86f34b6d5a64d6c4da8cc6abc10977c82a56e5852b58118b05e157",
+      "gitBlobSha": "36a0afc6ad5ba789d8cae685bfa12a7c394214d5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/REHEARSAL-RESULTS.json",
+      "bytes": 6507,
+      "sha256": "4202d6ed0a9f6dc494346c0cfec6a4414188add80a4e37ff8ffd1b85a3097576",
+      "gitBlobSha": "6d19c9cc4dc2324bde2e2d53a822564743db10f6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/RELEASE-CANDIDATE.json",
+      "bytes": 3600,
+      "sha256": "ec921cc6b5f9ea86dc54b4bc4193d1da647d47e43041ec59bd48bff37b315a97",
+      "gitBlobSha": "e3663ebe47ceea55785daca575c932795bb96409",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/RELEASE-HISTORY-0.5.14.md",
+      "bytes": 21449,
+      "sha256": "424bd2baa95e80df139567ce2c0e3cbbda87d15789722a8c7cb1365067a20bc9",
+      "gitBlobSha": "08045b43ba605f29b9f6c107bdfcefa9caedadee",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/RITUAL-CHECKS.json",
+      "bytes": 2163,
+      "sha256": "91ba5c1a47e6eef92b3940b669bbd7b61c984de5853dea4d8b98bcf09cc1c4c5",
+      "gitBlobSha": "9858dfb6ea3eee8ae68e6844a28607fb0f0826dc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/SEASONAL-CHECKS.json",
+      "bytes": 3204,
+      "sha256": "d943c7dceb24a62d388716b201e059c67bef911936af255739563af508355214",
+      "gitBlobSha": "bb6844a338208d492ba9a9913331ae4b4f724ebb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/Start-Outlands-Client.cmd",
+      "bytes": 63,
+      "sha256": "a9e8637d4f71548f6c6aae4ec871dd71f6a57dd4e076002ffc942ded7eefd89c",
+      "gitBlobSha": "1185c704f99385a1ceba194609924934617c7a38",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/Start-Outlands-SelfHost.cmd",
+      "bytes": 65,
+      "sha256": "2b030169dc51f6e2da48b460755bcbdc290ca7854abee18379724b2493393c8a",
+      "gitBlobSha": "be3443ef649249125fe0bea86aac1e1795579a5c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/Start-Outlands.cmd",
+      "bytes": 56,
+      "sha256": "0820d8ab84646eaddbfb872d7791ee8a0333a1ccd6be394b4c6223627c5003fd",
+      "gitBlobSha": "909bd8839ed7690f3fd058d303addafcb7bc69ac",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/VALIDATION.json",
+      "bytes": 2886,
+      "sha256": "d804e6b6e3d9acef6a84d0cb696490603cd0c8fa074391060c1adbb9eb0610d2",
+      "gitBlobSha": "7ff0d43db163d9d89a7211b03811b6d9a66b164e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/Build-AiPopulationTuning.ps1",
+      "bytes": 257,
+      "sha256": "e844742f9d3490bfd60f4e1bb5bc4d55e58918d1eaad1c65d4d26ec09cf5e0c2",
+      "gitBlobSha": "63ca2c0abee053342682b515128090bfaf1fb62c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/config/config.json",
+      "bytes": 8383,
+      "sha256": "2b10272872d983750522a442fbdb048e0b956d1516b74d9ece2a7ba6b829814f",
+      "gitBlobSha": "a9d99c9862c387eb9ec9d9a9b856fda365432acf",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningConfig.cs",
+      "bytes": 6952,
+      "sha256": "3851754deee4d63a9c37c4f8415461134fe4a601da09bef1e9ad768b4a147acc",
+      "gitBlobSha": "bf34c79a3067055dd6835c8118bd1eb3f56c95a4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningMod.cs",
+      "bytes": 1362,
+      "sha256": "77d3e5791466cb46349fb072734e086eef1cdb0a3ee5f017b77e7950a530a4ac",
+      "gitBlobSha": "7695a9be5fd75e5b06fdc5e1f12ce99b03f28ec2",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningService.cs",
+      "bytes": 13715,
+      "sha256": "85f4acfd10d132d08d6df6588513299747ab26475e8bb8c0450ad50b44e392ef",
+      "gitBlobSha": "20084123ecdcf045318308eaa0d8333813f247ab",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/Codex.AiPopulationTuning.csproj",
+      "bytes": 1120,
+      "sha256": "a06a09408c590d1c6076c8b99edc0f489ffbaeb0d2039a5e45aa760404c3d697",
+      "gitBlobSha": "96f4c30323ab82dd3c97de1db2ebce3b2f115dec",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/ModMetadata.cs",
+      "bytes": 1050,
+      "sha256": "da487a42fe064bbe9b1fc38e38b353d3adcd552a78770fc78a087dc671e89806",
+      "gitBlobSha": "cd7fe6ea06c1642872bbba51d6280218966aa4cb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/tests/PopulationTests.csproj",
+      "bytes": 1127,
+      "sha256": "15074925b2b4c329eff0a2f2d2d227859fed9500eda4f5bcf1a0fc1d558e75a5",
+      "gitBlobSha": "6a1d18face673dbc61d686ad2c58ae7e4a2d7224",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/tests/README.md",
+      "bytes": 774,
+      "sha256": "e2e97b79df2a58bd8767e14cbe8835fa039344be2f9d5e8602f0c430a1f9fe70",
+      "gitBlobSha": "fc98891d37628c2872ec9d0d435a08c35eac991f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/AiPopulationTuning/tests/TestPopulation.cs",
+      "bytes": 3721,
+      "sha256": "3a71b621220f746bb953f59f2cc0d55ae5b931c1809926c63e747fc086d4d97a",
+      "gitBlobSha": "a6578a10c105b46e611ed5249c05d1782fd0886d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/Build-CodexDiagnostics.ps1",
+      "bytes": 255,
+      "sha256": "604f63b8b2ea81aba179a5d53bc8e2b71ad521b85ae2d5989ff2c83f30856fb7",
+      "gitBlobSha": "42bf6159840794599e6ffa4c6874356f81319fe4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/README.md",
+      "bytes": 2783,
+      "sha256": "3e1e10c8a72979a0aca7402d9896e71f74ee68772afa18d64997fb9ea6726b71",
+      "gitBlobSha": "5bdcabcb23c96ea16f10418ac6da1509cace3be8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/Summarize-CodexDiagnostics.ps1",
+      "bytes": 12575,
+      "sha256": "4c9cf8e50163b980e25dcda014bc80092571a15a3f13624ff04e360ce21c147c",
+      "gitBlobSha": "e8c0cfc52c6edbe6c90e014170c82f8864d0fe4e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/BoundedWriter.cs",
+      "bytes": 3132,
+      "sha256": "7cb26f035bcb02580b67bfa6bca6fa92cfe907d7e744259f1e4be0d1892a6a01",
+      "gitBlobSha": "44e25a4764598e66fc4d41bd1892f201fdab555f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/Codex.Diagnostics.Client.csproj",
+      "bytes": 2242,
+      "sha256": "5982bef9a7c497b5601e30e7fbf24e03c8fd97187956b797146f651c0016906a",
+      "gitBlobSha": "08dad6f4ab83093ecd1539b357107adcbe6006b6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/Metrics.cs",
+      "bytes": 2349,
+      "sha256": "29a4c577b1988e92877161c46c887ae9c5d2387872b2db3e4c9c013d84cff085",
+      "gitBlobSha": "12e6e92c5f52123bd0a248f63ded1b3e3fa4c489",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/CodexDiagnostics/src/Codex.Diagnostics.Client/Plugin.cs",
+      "bytes": 6484,
+      "sha256": "dbee793df8a19718ce10671be440623fb23d0f3a89e08991e57c9503fea0a95b",
+      "gitBlobSha": "d749b5c3bf34e9565ae674ec6a22f397a653880e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/EscapeFromConnorBranding/Build-EscapeFromConnorBranding.ps1",
+      "bytes": 263,
+      "sha256": "6178156f9e8b81465e0e1f1b1318b96519cf7b22890b863942b82d12e9dc0d5f",
+      "gitBlobSha": "71067c4e90cc9a06fd12f0b70fd38b61d4b05fd8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/EscapeFromConnorBranding/README.md",
+      "bytes": 504,
+      "sha256": "6fca0f8663d521419f93b4600fcf4a5ad912ac0fa861c598cc13bf4c1b20863b",
+      "gitBlobSha": "7d0c75d292b3881d5d93c847517db0c69f348ba9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/EscapeFromConnorBranding/src/Codex.EscapeFromConnorBranding/Codex.EscapeFromConnorBranding.csproj",
+      "bytes": 1132,
+      "sha256": "d8656d078baaaae324a81205d1751a43b3f0b054d0a9d6aed06c44b967dd83b8",
+      "gitBlobSha": "fb3c191f45181e8c95512f515c4e8939f689af25",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/EscapeFromConnorBranding/src/Codex.EscapeFromConnorBranding/EscapeFromConnorBranding.cs",
+      "bytes": 1874,
+      "sha256": "2e2820c50e9707a8f5deddec3a213ec7d34c52c6d76f308666f5b3ab751abc37",
+      "gitBlobSha": "89690cb538c689e8516b2ab9fc56fb1b836be1e6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/EscapeFromConnorBranding/src/Codex.EscapeFromConnorBranding/ModMetadata.cs",
+      "bytes": 1056,
+      "sha256": "f32c93a5d3969c8e7b43d1fcc912c5fe585e83203db379b40e99de0228ab49d7",
+      "gitBlobSha": "2fa45b27308a61196fb4b78d697fa0ee4b6fbb1a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FikaHeadless/Install-FikaHeadless-ServerPC.ps1",
+      "bytes": 7173,
+      "sha256": "5d64a8853d2673a40b95242d0ccb1ae14a63eb74e775a9baf25e3de96c4c4a38",
+      "gitBlobSha": "182299fe599f5d917e090c488068a480a6e103b1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FikaHeadless/Prune-FikaHeadlessClient-ServerPC.ps1",
+      "bytes": 2396,
+      "sha256": "59c19b7a9fad2786a890e3caad07a2cee264efeaa38b680fda7fc20db26b4d5c",
+      "gitBlobSha": "af9384c20977f4de53003b32b694c1b5157c20c6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FikaHeadless/Repair-FikaHeadlessConfig-ServerPC.ps1",
+      "bytes": 4327,
+      "sha256": "7fb2243543cec6e012e762450ea9af49921281f7548c687d052acb641c364f0f",
+      "gitBlobSha": "f6b6d370b327496db24930f829f3e9f66b9ae287",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FikaHeadless/SERVER-PC-FIKA-HEADLESS-SETUP.md",
+      "bytes": 5345,
+      "sha256": "01f507af3e63c6a28baeb7da7e8d46cc987fa7536f07b1abd076dc662877bf38",
+      "gitBlobSha": "ce630ef560e5801b380b6491e0f6b16347e52e7f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FpvDroneParentCachePreload/Build-FpvDroneParentCachePreload.ps1",
+      "bytes": 265,
+      "sha256": "0d227daf728e753297e18748a7b773b35c971fe592204e7e71a63f24a2937f34",
+      "gitBlobSha": "85d665e4135088816e7af9bc7b8fc5785d8aeff9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FpvDroneParentCachePreload/README.md",
+      "bytes": 787,
+      "sha256": "cc5f3401ff362e01d51f9165ca4bcb2233da4d44fdc8fc167cb20490b6240218",
+      "gitBlobSha": "263728d60cdc12255d769d3c5e3974f0cbbcef62",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FpvDroneParentCachePreload/src/Codex.FpvDroneParentCachePreload/Codex.FpvDroneParentCachePreload.csproj",
+      "bytes": 1136,
+      "sha256": "431320860bec82ee1d86897d65973e4fd296b465d4e6c8a68043b93f378b69f6",
+      "gitBlobSha": "a2784bc86d87267a75e1485a5f95386a2464ed38",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FpvDroneParentCachePreload/src/Codex.FpvDroneParentCachePreload/FpvDroneParentCachePreload.cs",
+      "bytes": 2417,
+      "sha256": "c0f032811e27e644341b66a4e21603f67cae8d1f4c1b45bdd6b78750754fcc45",
+      "gitBlobSha": "fc627d76aa36f6925715674b6c62c147b0f99bfe",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/FpvDroneParentCachePreload/src/Codex.FpvDroneParentCachePreload/ModMetadata.cs",
+      "bytes": 1078,
+      "sha256": "837e087d02a791f07484e6f63a31e45afdfc52e76d411263109c29ea2c3e4ce1",
+      "gitBlobSha": "a351327f9783c05b095369ed2cca9cb06c0b9bd6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/Build-OpenScavTransits.ps1",
+      "bytes": 255,
+      "sha256": "c0f45f2bfba2df955f42ba5c786a30a3753504bc06ecafed5b064b821fed3a86",
+      "gitBlobSha": "3e59b45ca3ce0facaa4da5c9bf04099d90a6a4bc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/config/config.json",
+      "bytes": 3085,
+      "sha256": "beb37d2fe1a898f57687396f3c5a4b8876c63d66df6ded6f8be4644cd54b1d54",
+      "gitBlobSha": "f43cc6db17732c2389848bd26a8e6ff293ad7389",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/Codex.OpenScavTransits.csproj",
+      "bytes": 1116,
+      "sha256": "bb87b1218ad68689516f9d13bf5e3a723a5e13ab2c935f9aab17081b9ed3e79d",
+      "gitBlobSha": "28f144f5e8911ba90baa5e3a4945bd781bb5ce56",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/ModMetadata.cs",
+      "bytes": 1062,
+      "sha256": "7f20fa2793f73bd1ad7d634c90d1702e4d82dfc137f75fe0a51177630b3b6a53",
+      "gitBlobSha": "141bd02fa84362c53c96165011d9fa799d1fa7fb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsConfig.cs",
+      "bytes": 3860,
+      "sha256": "193fb4283a293c72a0dc6f69fa9a6f8dde24227f39cfdb295bbdd71833aa759a",
+      "gitBlobSha": "c08adaada641a5edbea6beb22d04c0a223269f82",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsMod.cs",
+      "bytes": 1980,
+      "sha256": "9aa16dd2fe97ffde71b77fc8c7a98e1316d94bdbf34d85ce1c87fc6a65082446",
+      "gitBlobSha": "7bdaad7569aeddaa697b1d4f793f26d90526feee",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsService.cs",
+      "bytes": 8188,
+      "sha256": "abe733574d44a4ce44f888b4a4a6938d88fa02468a76c12625294ae1e0ab3603",
+      "gitBlobSha": "f62bdf47e011c7de255d122ab553340f0e571d0a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/TraderAvailabilityPatches.cs",
+      "bytes": 2730,
+      "sha256": "81ab2673a4f9d804428af086568506547f2137a356ad47aedae065ea8bcd9529",
+      "gitBlobSha": "59a1aaaae4a127ab3202b52611473f6e0bb030eb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/TraderAvailabilityService.cs",
+      "bytes": 16503,
+      "sha256": "62a92d1d02553ac4fc7801d56a48ebbb345de614a52fc90be4bf92bf1ff788df",
+      "gitBlobSha": "37774e16433d56a3ebdac9692620278b1ce5feba",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/OpenScavTransits/tests/TestTraderAvailability.cs",
+      "bytes": 3534,
+      "sha256": "f3ed6d2abd52b3078896313fcd2970a43be99859e7db4dd5a429c8debce4a0e6",
+      "gitBlobSha": "100d1d8e91fd37d1996b5ee7daeb88b1dad42593",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/Build-QuakeBrainTelemetry.ps1",
+      "bytes": 249,
+      "sha256": "08761b1b2180f2927f4681e331ebf1d13db53b0ec2f6a009369c452bc4b08400",
+      "gitBlobSha": "be86e33cc100239d204086606028c21cbf4a3c28",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/README.md",
+      "bytes": 1254,
+      "sha256": "b7000647bc8cb016f09a36cfd3b664d550bfa0f6119a238a0c4265e7b503b7a9",
+      "gitBlobSha": "2ab708099ca9452f11781c7a9e29a0b28ac5776c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/Summarize-QuakeBrainTelemetry.ps1",
+      "bytes": 3844,
+      "sha256": "4f193699e177e660c1a18e2242c6ad79547cc2c296ab31c0435193dbb80fc0ff",
+      "gitBlobSha": "fbd19b14eb31fa24a4b601bcd4ffcabf28840339",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/HarmonyPatches.cs",
+      "bytes": 807,
+      "sha256": "1304ba16cdc986c7669fdf03056b060d1e405e9f96b0f9eafb42a66f5ff551a7",
+      "gitBlobSha": "befdebead3be666a1218575abfa315f9402d5891",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/LineOfSightSampler.cs",
+      "bytes": 1724,
+      "sha256": "12566f9a10e1176cd98f7d37ee0e806e1a2fc1a78caffa42ed20871abf8a9b53",
+      "gitBlobSha": "5121875a85c5472f46f0f946f22b8b6ac28a9463",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/Plugin.cs",
+      "bytes": 16953,
+      "sha256": "85dbfc34bdb95c8e0f31e05f84637a5f72b47a6ffb2d84d03ffd2eaeb1ff76f2",
+      "gitBlobSha": "e39bcc45d1a26e68f423dba55fcd05a98b9e1db3",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/QuakeBrain.Telemetry.csproj",
+      "bytes": 1815,
+      "sha256": "4ff57af5be3aa02fa0568a2787dc1f8f7449f68d856e1d47e26caf8753c8ab96",
+      "gitBlobSha": "c2dabb09503a646a362c7162f7782111cf71803a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/TelemetryModels.cs",
+      "bytes": 9282,
+      "sha256": "1413c8b3298e4b2c441a4b1fa758ec1087f715a1aa5210d120c20d34f6d1f18b",
+      "gitBlobSha": "cc4c333ed60e69d3be4f422dff0b85ceebb085bf",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/TelemetryWriter.cs",
+      "bytes": 8989,
+      "sha256": "fbc5dd31578e01da1b85142718b469a1ac851259aaced70dfa0a5ff7fe972cbc",
+      "gitBlobSha": "9db3c1de3542f06ab2be04c759b8b1c598006e7e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/QuakeBrain/src/QuakeBrain.Telemetry/UtilityBrain.cs",
+      "bytes": 2588,
+      "sha256": "553fc4c550b9acd0b4fdeb047b65c0ebcc6cde04d9a40e882867a2018087004d",
+      "gitBlobSha": "5ae518cbc0f3b94f8a08e97235835fe437cf6441",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeClient/Build-ScavLifeClient.ps1",
+      "bytes": 253,
+      "sha256": "49459150980878065d786f51d4f3eeb1c06230ce83e64f56a3eebef51f41b758",
+      "gitBlobSha": "b5b3289745a23b88bfcd944065bd511c459a1b5b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeClient/README.md",
+      "bytes": 729,
+      "sha256": "a0565b8a6c04d622187f6e2d4be825ae146216a6bc18455c772a80db599ecfed",
+      "gitBlobSha": "4a180cafa19c23a880e1e0db55be6b6bfbe59370",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeClient/src/Codex.ScavLife.Client/Codex.ScavLife.Client.csproj",
+      "bytes": 1646,
+      "sha256": "37dee7dc5d1c6d66c9fa0605c1732e9fa84c4e6b6b241748346d7d1c8c4910e6",
+      "gitBlobSha": "70644f62a67bdac74c1b2a9a792dc9e3c95e42ad",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeClient/src/Codex.ScavLife.Client/Plugin.cs",
+      "bytes": 10752,
+      "sha256": "213a97ad0254bc74e5722846c52b4e29147c37616e00832bb841f9b8412ef11c",
+      "gitBlobSha": "dfae1e2a34f7f256b65c35ea5fde355ae06cf916",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeConsole/README.md",
+      "bytes": 1728,
+      "sha256": "587edd0dfe98ae734bdd78ba9667aba52cd8700f4c65b89f002ccfcddaa50d60",
+      "gitBlobSha": "04ba11eecdd0ef6f28b1d8f6d6b923e01098a33c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeConsole/Start-ScavLifeConsole.ps1",
+      "bytes": 49178,
+      "sha256": "49f92a0f3b9103f3ccf869f6fc42b9b57587c4e77de550ae2c2ed048c8100588",
+      "gitBlobSha": "2f4fc206bf1eb9dc62b0cae215c5984abf43332d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeConsole/www/app.js",
+      "bytes": 28510,
+      "sha256": "a843196d7ad0ce8d83daac245ba397f15558b01c48ac3782034e00cc73708f06",
+      "gitBlobSha": "e59f1835e8b857e3a4721f3644d050d4de673f19",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeConsole/www/index.html",
+      "bytes": 16594,
+      "sha256": "8258c5efcf7f74c3698ef923bfc8589470807a29a30a00485b58b39fd31b0a36",
+      "gitBlobSha": "d35ce25d47118d26ff3851d9893de7a23da9537f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeConsole/www/styles.css",
+      "bytes": 7537,
+      "sha256": "e23887eaadc04e66e87e8e79dd1b81b68f80339867e0adc831826d6f5bb8a4ee",
+      "gitBlobSha": "f1e2aa475a928b565a9b5b34610e27830b1d7a41",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/Build-ScavLifeFramework.ps1",
+      "bytes": 256,
+      "sha256": "f3e7e9380ac86db15db551f9204c3612ba69b7e5a79d2421999fb46055483e60",
+      "gitBlobSha": "fea8190fcb1806360514db4b6ff0103b0b9aa867",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/README.md",
+      "bytes": 2046,
+      "sha256": "8c0d2ff20f27591096e46ba9e34bf09723f0eb136877a61db829a7aadcd9c11a",
+      "gitBlobSha": "416d0fcd4cbceec11b4c2e48881b34b13fe71985",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/Set-ScavLifeCustomization.ps1",
+      "bytes": 3275,
+      "sha256": "96a705be9df59a103cd73c24b7b1b49194d63a11cf12aad6f683cebe0bec4fb4",
+      "gitBlobSha": "40cbe4d00d8e16a060df0254f8baaedc29ef33b7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/Test-ScavLifeFramework.ps1",
+      "bytes": 4746,
+      "sha256": "90161ab829fe12ef72c5df79c7544c5be8e7726e72b0807f0d2475d5d52541ca",
+      "gitBlobSha": "c923e5af6de508184a47b5f180d4b974cdf3cf2f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/config/config.json",
+      "bytes": 720,
+      "sha256": "686a0bbc326128edd9e8c43065c664eec6819d2b81e5be86d55f5ddab191c171",
+      "gitBlobSha": "549c2cd64b77f685eae5504f9b7bee227bd42dbc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/Codex.ScavLifeFramework.csproj",
+      "bytes": 1118,
+      "sha256": "69019da1d6a32d84ff65043e6f042b295eb515d60e2be24814d302cbaddb5920",
+      "gitBlobSha": "8e40834bb9f7c8bedd76ce4207e74fcbba8c649c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ModMetadata.cs",
+      "bytes": 1040,
+      "sha256": "346284b4f996d01bf45a66367fd70c894571714e55a303c029a84f8d8cae8cc2",
+      "gitBlobSha": "8949b32907785daf92f718535bc247d4c3556d75",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeFrameworkMod.cs",
+      "bytes": 857,
+      "sha256": "9bd6968a2df1154e4ea74704fdf5066e6bdc06c921cb01e138c5f77af768b8fe",
+      "gitBlobSha": "b4aaa48e45196f060e24281e20b91821418b03f2",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeModels.cs",
+      "bytes": 13809,
+      "sha256": "9a46792cfa089aa28b50842c17277b619d521ec8a560d82752f1e4997426f267",
+      "gitBlobSha": "1ca9518090beb1ffcb4254e758cbdd35e7ea87d7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeProfileSyncPatch.cs",
+      "bytes": 943,
+      "sha256": "726b9050b4690db8ef28c2dfce4b7513b569912061292bec00a0b911e7dffb25",
+      "gitBlobSha": "94e4e6b5e63796227ab88bec2b31db4a83166648",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeRaidPatches.cs",
+      "bytes": 1879,
+      "sha256": "6570ff3db32b0584074c759037a624a75dae75c432314cd32e16a38ffbc2a692",
+      "gitBlobSha": "a93d8246870e293205617389f5708f9ea740685d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeService.cs",
+      "bytes": 77946,
+      "sha256": "ae21785d452336cf4b3a226538e526c9bee0dd948a018070cc5b2b92546fb5cb",
+      "gitBlobSha": "a07b32051528a31920b63679d3997f4bb74218e8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/ScavLifeFramework/src/Codex.ScavLifeFramework/ScavLifeStaticRouter.cs",
+      "bytes": 4170,
+      "sha256": "eb1fd71f20d70b8f878e1aa1bd77c14e0533e44f3f669ffd559a600b121530fe",
+      "gitBlobSha": "df013b384e772b88a154d9393f2bea22879db692",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/SeasonalDateBoundary/LICENSE",
+      "bytes": 1421,
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "gitBlobSha": "d78455d0eb6591bfa258e11fc00fd5cc58340a05",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/SeasonalDateBoundary/README.md",
+      "bytes": 590,
+      "sha256": "1988d5d99511833df5b8e956b71007ceb9dc0901672a43c2c8a68d4032bd33c8",
+      "gitBlobSha": "2ec379335863a52ead2d14e505861a77f0577149",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/SeasonalDateBoundary/SeasonalDateBoundary.cs",
+      "bytes": 2713,
+      "sha256": "434d90691edef0a6dcf372f9bc5b4d98e09e73e366c5bcf94e5473079b22b9c1",
+      "gitBlobSha": "e06b6a0538075e3d9cd48b8502377818f781e221",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/SeasonalDateBoundary/TestBoundary.cs",
+      "bytes": 2330,
+      "sha256": "f1d2d54f0df0190f410abe1e29aee89985f4399d812c1f75a585a99c8e598953",
+      "gitBlobSha": "600a07d94b76cb2b451187fbe90ff6b7be1c5ae0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/SeasonalDateBoundary/build.py",
+      "bytes": 328,
+      "sha256": "ef57d3c7d608840494fecfc221f104b844b94b2153c98e867ff3fe890d796a88",
+      "gitBlobSha": "8cf85cf6605520b7b004f57bb1f1d0e26f692a48",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/VagabondScavAccess/Build-VagabondScavAccess.ps1",
+      "bytes": 257,
+      "sha256": "372a56661ee38c15fc4dacfbf3c158920d2a43e798fd81c17f468c5697b8c331",
+      "gitBlobSha": "b01813dfe7116c6502a072ed3892a760260c876f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/VagabondScavAccess/src/Codex.VagabondScavAccess/Codex.VagabondScavAccess.csproj",
+      "bytes": 2183,
+      "sha256": "a7f605ba7e2cf9e5958187e06df5cd56089b08139ffc3508f64b0cd5dd02a397",
+      "gitBlobSha": "354e5372dd45da3c3dc375831cc90e4972998e27",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/custom-tools/VagabondScavAccess/src/Codex.VagabondScavAccess/Plugin.cs",
+      "bytes": 5355,
+      "sha256": "d01fb82dc11d78ccbcc46053ce2ddcd0e79d74a74f8726142ae7ecd13136c023",
+      "gitBlobSha": "d9159b58fd4c3a33f3cef061150c75cba9782797",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/AI-AND-INSURANCE.md",
+      "bytes": 1519,
+      "sha256": "bf6318bc40a1ec2432e16465008fd4647b0c8c2944141060441df142bff853f3",
+      "gitBlobSha": "7ca3c1a48d704e62001e013c1f8728624f0b4f4a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/AI-USE.md",
+      "bytes": 1461,
+      "sha256": "fef4bf95ce3a679e4e5dcf20954de7c0e04d05e2aa8bd09ef5d260390aa0448d",
+      "gitBlobSha": "bd0b4464c1424b9869f990ce2f231ab00b0646ec",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/CHANGES.md",
+      "bytes": 5930,
+      "sha256": "bade335800bc3044b293ad41be65d9a75576519214fc515ef6954d9798d1bccc",
+      "gitBlobSha": "d9995862ea571415e5d14c470c5e2d96ac2497c9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/CLIENT-UPDATES.md",
+      "bytes": 2986,
+      "sha256": "6cc479a3bc6b1ae21fe27e431ffd43ee5a37288f03a477e2639e0503f6d9d8fe",
+      "gitBlobSha": "02cc0e83cc568d2d777a6248c9ef638bf7474336",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/DIAGNOSTICS-AND-RECOVERY.md",
+      "bytes": 9705,
+      "sha256": "b7a56c95ab997a26590126c0e7bba4d96c8012d49e863719ee52c993c7c31f33",
+      "gitBlobSha": "25bee5f48a8eeb906acbdf4b15dd7d1bd1e825e8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/DOWNTIME-CHECKS.json",
+      "bytes": 3453,
+      "sha256": "736dd8379b9361d06ec764a41f7b749ac93f56a8d346b44cd237208119714921",
+      "gitBlobSha": "89e21f540913e66f9616332ec96da6443f6dcc2c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/FILE-SYNC.md",
+      "bytes": 3066,
+      "sha256": "233ef027878b0721c409da1cf27b1c67887235e4796a1d99961de117d5786de5",
+      "gitBlobSha": "6ecc6faf44cba1d23226f9e31e0d859a78122ece",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/HOST-FIX-CHECKS.json",
+      "bytes": 2707,
+      "sha256": "94aa0c98370a5e322803ddb1ac1abab3f83165a5d3831ef5e5e87ef9c64c999e",
+      "gitBlobSha": "da97a279fcf0d38706fc272529c353537111f34c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/HOST-TOOLS-CHECKS.json",
+      "bytes": 2764,
+      "sha256": "d44f4a6ee118aba2f23148f4c23aa268d77473852d4f09defa08edf0578dde10",
+      "gitBlobSha": "434183a42bc16568824852f0626fa0ec4e2207d7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/HUB-INTEGRATION.md",
+      "bytes": 3049,
+      "sha256": "3bb8014f41dd131e52a571ca70f9e69c02165a69f3257849f14958831bfeecfa",
+      "gitBlobSha": "e0e276956bb82db9c2cceaf6019d487d7f0f2260",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/JOIN-OUTLANDS.md",
+      "bytes": 3402,
+      "sha256": "e543ca24acb8ba3e322bc749f2e29240c460f938fd24b3f7406c1c363dbc45e6",
+      "gitBlobSha": "b51525253da7b569ce423da97546d626ff6ead77",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/MOD-RESEARCH-2026-10-24.md",
+      "bytes": 2594,
+      "sha256": "6cf71854e245e1c5f54560bc440a41fec81a9143d97d13f77547b39903b177c1",
+      "gitBlobSha": "79ae09c4d2aa05766f378a777cffca5e68fcf754",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/MODS.md",
+      "bytes": 13331,
+      "sha256": "1a0e4184510f14330d25b8c19acea401a1eff59758592502b272fca013f3d812",
+      "gitBlobSha": "ad50fae2b647e66241649d6960b5d0f74f876e3f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/NATIVE-LOG-RETENTION.md",
+      "bytes": 2272,
+      "sha256": "1b42bdfe88f967b0a92a5ea9b6328d2d54bd8da7b88d275b2c7aa081d64097d4",
+      "gitBlobSha": "81813af0e0792371de09e6494c3045111bfaf63d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/OPERATIONS.md",
+      "bytes": 11030,
+      "sha256": "f119429c8a0a8e7b2740677b1f41a8722f8cfab52b71072805bc133d2bd0b431",
+      "gitBlobSha": "fca94f813ac9a1cd92957fbfe0b3aeacc986b16b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/OWNED-MODS.md",
+      "bytes": 2879,
+      "sha256": "86e1fa19a1c3de68cbe84e02fee7604ceaa7f77a0a3253dd964fa4789373aed5",
+      "gitBlobSha": "debb1f8ad3b4a8d80382960a805b95d4d44771a7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/POST-0.4-RAID-REVIEW.json",
+      "bytes": 3481,
+      "sha256": "db077a1aeeaccfd0210e1e89e00f0ec44061c354bcc55d99d26807df11962290",
+      "gitBlobSha": "f2ccff889edcb6dfccae045a5646011ca7e36198",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/PUBLIC-DISTRIBUTION.md",
+      "bytes": 2065,
+      "sha256": "fdedc842d6052e54bd1b61ccddee69592647144853d2111b30dbecf5152a3242",
+      "gitBlobSha": "5e8ff4338d1237c902bdf4979d09632889689779",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/RECOVERY-CHECKS-2026-10-26.json",
+      "bytes": 2990,
+      "sha256": "c90d4971ba86f34b6d5a64d6c4da8cc6abc10977c82a56e5852b58118b05e157",
+      "gitBlobSha": "36a0afc6ad5ba789d8cae685bfa12a7c394214d5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/REHEARSAL-RESULTS.json",
+      "bytes": 6507,
+      "sha256": "4202d6ed0a9f6dc494346c0cfec6a4414188add80a4e37ff8ffd1b85a3097576",
+      "gitBlobSha": "6d19c9cc4dc2324bde2e2d53a822564743db10f6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/RELEASE-NOTES.md",
+      "bytes": 1588,
+      "sha256": "d06096fd8ce130e991ddd2462e3c8fc5a3625bfd49fd4dd378a958a057b8c9c2",
+      "gitBlobSha": "7f3cad7b63de7de996d32eff125ca7751846cb46",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/RITUAL-CHECKS.json",
+      "bytes": 2163,
+      "sha256": "91ba5c1a47e6eef92b3940b669bbd7b61c984de5853dea4d8b98bcf09cc1c4c5",
+      "gitBlobSha": "9858dfb6ea3eee8ae68e6844a28607fb0f0826dc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/SELF-HOSTING.md",
+      "bytes": 3983,
+      "sha256": "e1fea48e09d924f38fc6a37f7582cb3065051bdd0ab94cce4aa4ae0eaa49c76d",
+      "gitBlobSha": "15c9dadfdce336d2990b56c69ed86aa8e46ac239",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/SPAWN-PRESET.md",
+      "bytes": 2305,
+      "sha256": "9f47cbdbd999dbb24e94e299b66bace60dec3a12ebed8e70288fc2e095a2b392",
+      "gitBlobSha": "75d80cacbe30f49dc36389b6e171fc1efef4fe87",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/TEST-PLAN.md",
+      "bytes": 1448,
+      "sha256": "e63a360c6f41381d01d13e5412ae733e94389e20756d781af342fb9554c60e11",
+      "gitBlobSha": "bdf527d9aa756ccf67ee35df8332a751ffa235c6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/VERIFICATION.md",
+      "bytes": 3160,
+      "sha256": "e28de7e3fd44506738aad49e439b695f3e599763248c40c3dc48ac485ad27e7d",
+      "gitBlobSha": "715aba299f02e75a5ba09704cf56866697042d64",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/docs/VIDEO-GUIDE.md",
+      "bytes": 1317,
+      "sha256": "3d96697812f2edffc70ed1a40c566149d7e9108b0f36777b8d524f12dd557a2b",
+      "gitBlobSha": "63eff6fdddc218edd4e2efe052606103c93d13d2",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/.gitignore",
+      "bytes": 111,
+      "sha256": "fb788a7884b50c4f081487fc236dbd9a87d894f36ddce7c056d329e41b76818a",
+      "gitBlobSha": "6378d8c802a0d7fcafc51fbd010b8aa5fb12077d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/GAMEPLAY.md",
+      "bytes": 980,
+      "sha256": "464821a02ede9878d82845a886ca1126b7d9fb5fda481dfc163ea6eedb2a430e",
+      "gitBlobSha": "cd553ce061866b5717831256fb3dbd15a7c3fe4f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/HOSTED-COMPATIBILITY.json",
+      "bytes": 1401,
+      "sha256": "7f6b65d9222f99d5db97efa72278d2dcd8a15e85deb94fd426aa905e4cd7b781",
+      "gitBlobSha": "96b02cef67206b7961cf7a0cf55c20e17000f390",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/LICENSE",
+      "bytes": 1422,
+      "sha256": "ed122b0e5fb9d3367be64d2d412b57e4bb643e2c24086e8cdad91a71f1380f9d",
+      "gitBlobSha": "5f2b52235a7a9435b66293678c46ab1ea2b0170a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/README.md",
+      "bytes": 6695,
+      "sha256": "8b34ecfa9a44d0d26c528d7faf7d42a5d066aa94272470b48c0a06903c9ff5b1",
+      "gitBlobSha": "a6efc22a179a9e365cf36e5935450db873bd80ef",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/SOURCE-MANIFEST.json",
+      "bytes": 25421,
+      "sha256": "42a036f7f071bbd2fdd2be680d49efaa7d691019edf53893eb7b0e8f4a8fbfae",
+      "gitBlobSha": "59b61892d39b5bd1b771559f5273acf57b6440d7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/VALIDATION.json",
+      "bytes": 2886,
+      "sha256": "d804e6b6e3d9acef6a84d0cb696490603cd0c8fa074391060c1adbb9eb0610d2",
+      "gitBlobSha": "7ff0d43db163d9d89a7211b03811b6d9a66b164e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/VALIDATION.md",
+      "bytes": 886,
+      "sha256": "3c5f97ee3bd6ea0b33afa6714499e479fc33b5e790365d3da6bd52ff77f8d254",
+      "gitBlobSha": "41d187137d342db72dddf8380fac6754db330c8e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/Backend.Dockerfile",
+      "bytes": 580,
+      "sha256": "2e1a0078c255e060ff47b2a0a9a875ab9e10057376ebe74b2168c29ea91fc471",
+      "gitBlobSha": "271000b7773716c198135bd0d4dfbc0d7d176737",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/Headless.Dockerfile",
+      "bytes": 747,
+      "sha256": "9292d685a3a4444560d97754dd23f5386b92f7f5c62c603a518e8bc44de25386",
+      "gitBlobSha": "fbae358ba5c4441485876dfc636c173f36eb38f3",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/backend-entrypoint.sh",
+      "bytes": 215,
+      "sha256": "539a9c6dc0505a1e77c799d26ec28e8b9f7ee9812a536fb00ec3fcfa29e02cfc",
+      "gitBlobSha": "3a08eb0631d3e1b3810307b8c30d4a782308688a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/docker.sh",
+      "bytes": 441,
+      "sha256": "4e3271271c141737da48f2c3fe5c2380a450414f910fb3484c302b9aca3260a7",
+      "gitBlobSha": "e0097a38ac1066faacaade92a422c57e8ca6a2c3",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/headless-entrypoint.sh",
+      "bytes": 1251,
+      "sha256": "382fec43f73d9d4d247ebd9deb4203ddba1cb19471bbcde845d70a6b2855e870",
+      "gitBlobSha": "665d81298d395f2d90c9f114c78acc4b7b09443a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/healthcheck.py",
+      "bytes": 943,
+      "sha256": "711c2c4b3ba3ff227049c62ab4d047661c5b95b3bde911107c8f09c309319cc6",
+      "gitBlobSha": "410fabe2f999ae2eb059ae699cd21d2f75b82dcd",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/containers/stacks/spt-fika/compose.yaml",
+      "bytes": 2608,
+      "sha256": "33ec89d778b0ed284fe8ed316206fda4ad00939e406ac66154c1ca38515d728c",
+      "gitBlobSha": "431207187a7f8ae4c953a5ab52c4db6a86c58391",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/downloads/Play-Outlands-Public-1.3.0.zip",
+      "bytes": 21032,
+      "sha256": "e683fa1645e21a3efddfffa2831fb6d72990644eb6e7f39a6979ea22f1d98d1a",
+      "gitBlobSha": "126374bf572e0439f75b4ccf731f3fbe31f05ebd",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/downloads/Play-Outlands-Public-1.3.0.zip.sha256",
+      "bytes": 97,
+      "sha256": "3308d4c32f711fbbe1d0995802d1e7be0ee486d3a90a58af9543dd67cf34d1af",
+      "gitBlobSha": "d3637cd4721ebe40bb0f6189b1bf7684fbe47e35",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/downloads/Play-Outlands-Public-1.4.0.zip",
+      "bytes": 21871,
+      "sha256": "03129504e8eb52481822ca91906e5faa821fa07a508d163c5b65f08de4c804cf",
+      "gitBlobSha": "9286aee6c697448a20190801fc60d458c5c8e70a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/downloads/Play-Outlands-Public-1.4.0.zip.sha256",
+      "bytes": 97,
+      "sha256": "66f6e7656240813682f2bbfb864da2c23585cfcbe5cd5b4dcc9d84244bbe5538",
+      "gitBlobSha": "bd519116e404f9aee72b9b3af0792f66af13c81b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/.dockerignore",
+      "bytes": 80,
+      "sha256": "c668a88de6ade9840c15f657e52cb2ce0e9a1c8f026ff01e9df39bc5079a81d7",
+      "gitBlobSha": "c46f565d09d381cf92ae82f8a6041e350df7828d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/.gitignore",
+      "bytes": 160,
+      "sha256": "e8d59cfc38a5511565cf7b6f7926c06871c174aa1854357b7721bea9c3b37250",
+      "gitBlobSha": "4d7a6c0c0a41710e6c53f33074aaed2c0f0c470a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/AGENTS.md",
+      "bytes": 1320,
+      "sha256": "ac9378e2f553cf89d9840ef1a14a43a820334458c4241f3147356e98b9be0cd4",
+      "gitBlobSha": "5e93af6471e35159429c5ac72757bbfa1efe4368",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/Dockerfile",
+      "bytes": 362,
+      "sha256": "0cfc2baddc74d4bc86ea122712165ac6d6c7d74653ace5d9140b1cc976c18b54",
+      "gitBlobSha": "2713511aff4b914be07fa19e402ad5340da601a6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/README.md",
+      "bytes": 21596,
+      "sha256": "e85626907cd2db97e1153f7e5e22d9c6a9189e6844fe18ed16fa36902af6a198",
+      "gitBlobSha": "6f8be45614f390788f329ab85831c5252a5ecd6f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/app.py",
+      "bytes": 29212,
+      "sha256": "1df4ee745c641d68a74c84fbfe3343e3b52e53422e9e976ad9b956f981dd4cd1",
+      "gitBlobSha": "c2a6184b885ff7adeeda2a799b873904cd0454e6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-pack/README.md",
+      "bytes": 3562,
+      "sha256": "2085a0e99e54e2a1a2bb1b7e36aaa539ee39e9b242985feefe1f3c2c1f762537",
+      "gitBlobSha": "48a51c19d942f6eee41d225425d19c77738d5aaa",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-pack/build.py",
+      "bytes": 14002,
+      "sha256": "7dbc329ee4526a3b45dfcf884eebf11e60459db48ddc4a9b858ae833bf4a8a30",
+      "gitBlobSha": "79c5f02a7d9d97ae4220f8ca9967bddf19e44500",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-pack/inventory.json",
+      "bytes": 78859,
+      "sha256": "294ee7797ccaeb2f3fdd5093e259fa745fa190d181d3a4dda0c3f5a3f165b773",
+      "gitBlobSha": "2f500429a161f2e9ecd1a66dd8ff0a0c5ef77be5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-pack/test_pack.py",
+      "bytes": 8669,
+      "sha256": "5210332038ae4f8d3d8a2324f3298e1a06fa60de9c8c29c6bcb1fb44a20795b9",
+      "gitBlobSha": "146f71947812eda979694eebf78e9104e0d9e819",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/Install Play Outlands.cmd",
+      "bytes": 401,
+      "sha256": "5a6077394abc6fb5b1c6e0ca7cc3edf61c7cb5e0fb7d5549b3df2773b37d2913",
+      "gitBlobSha": "e19d7d018421fd21d64f2b806de8c45a1c590139",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/Install-PlayOutlands.ps1",
+      "bytes": 6307,
+      "sha256": "704d4866aedc7aebbada5d30b25f039ce70f22f447b9de489ac821bfa963f31d",
+      "gitBlobSha": "cb679f3f44fcb74d7deba5d8e3f91936a174c201",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/LICENSE",
+      "bytes": 1422,
+      "sha256": "ed122b0e5fb9d3367be64d2d412b57e4bb643e2c24086e8cdad91a71f1380f9d",
+      "gitBlobSha": "5f2b52235a7a9435b66293678c46ab1ea2b0170a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/Outlands Client Updater.cmd",
+      "bytes": 429,
+      "sha256": "2874d8e1aeb1a943f81c8817f23f859e57ab7d13009b7956033123d432a96508",
+      "gitBlobSha": "6b5f2f118d32c11e56a490ff21691d9dc62642e0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/README.md",
+      "bytes": 7505,
+      "sha256": "99b3d7aa4c3f3bbb95f7e293c3a7973dd954000bd409f7bfd8b145a84babb683",
+      "gitBlobSha": "5f056be34e0655a7076a53aba3d860e11891220f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/README.txt",
+      "bytes": 4739,
+      "sha256": "eeee3003f72235c5174153635d0dac5c0b656ec4955b184aa671d0217d633a45",
+      "gitBlobSha": "b8068771dac46aee1549d9d17d7fb9a2550cc290",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/Update and Play.cmd",
+      "bytes": 91,
+      "sha256": "e6dfbbc2d1be4e1eed44e04481ae81024952c23da3b4dc4907d1fc83f7e4c7f9",
+      "gitBlobSha": "ccf9f7cf52f178e9dfd19d2bf2dcb0c578cd64c5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/Update-Outlands.ps1",
+      "bytes": 41103,
+      "sha256": "9e8447d86dba21ca3ac90ef563a359954a6409fbda91c9c7a3e095db4ef91ab6",
+      "gitBlobSha": "d59b1fcf23a03e6df75ddcc34584aeda07ae1d39",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/client-policy.json",
+      "bytes": 33356,
+      "sha256": "7458d1d67f80b8161d9430085bd89ddb7f185cd77b8a86ad50297ed5e950eef0",
+      "gitBlobSha": "09a9b03501aa372d611ffdc486d4cc7b3f56fad5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/server-profile.example.json",
+      "bytes": 85,
+      "sha256": "02c60b99151f91985762d675efe6f72d82b97ffda131e169bddde73ec1bc14ca",
+      "gitBlobSha": "f0539bbdee850f58cb99ea11dcb62db608f8c023",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/tests-server-profile.ps1",
+      "bytes": 2212,
+      "sha256": "f48a7a6bade7efdcc880555052607296560c5afa903f43fb0f2105d7b48bd594",
+      "gitBlobSha": "5c2c20999fe2b370403bacec8c0ba5b4a7adc50c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/tests-shortcut.ps1",
+      "bytes": 4213,
+      "sha256": "fdb037fd21d512ed448da83577f30f4bdf7118398b6e588b0c2030d0361ba04f",
+      "gitBlobSha": "bbcd94667ced28019639bd52c8b71e4b1db5067f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/tests-sync.ps1",
+      "bytes": 10967,
+      "sha256": "2ab2aaf96fa2e170ad133297ca0c2cdc207169c814f535f21c0fca0ec8971c3e",
+      "gitBlobSha": "c6b14e2d45451aa75493dae1f489ea95be1caf6f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client-updater/tests.ps1",
+      "bytes": 19095,
+      "sha256": "e80ea4949b14f31d2cfd42444251ae84928a48dbce247e228e513de6473bfc18",
+      "gitBlobSha": "b0e87a9966eb382e46ba879b410bad807d76d31b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/client_updates.py",
+      "bytes": 5126,
+      "sha256": "4675ecd31ab19500dcb0776b56e3567c1c7e0aca633ec9d3d814377779dc9113",
+      "gitBlobSha": "ccf1af5218d5bb66367c9cf61c9abadaba77a6e2",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/compose.yaml",
+      "bytes": 1193,
+      "sha256": "463e9157581f0b85021a4709a67b4f13d84a4290d9ea149f0678bb7092b8c9e7",
+      "gitBlobSha": "5933b72476bf0d7041e36e3a3135dc95aebf942c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/config.example.json",
+      "bytes": 259,
+      "sha256": "684e2718a27c95df2bb25a17660369e76c712ad2c4e7d13afba85eb236e8ff0b",
+      "gitBlobSha": "ea174b0b5f60c71ce96cf321b6394de9ee3478cc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/configure-local.py",
+      "bytes": 1451,
+      "sha256": "909b3d8b3760982954ec1185efff16966fa60b8f2a6597008ea583c710bb7a7c",
+      "gitBlobSha": "a6c93f60a46594ae720083bbe029f36abed79a6e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/content_status.py",
+      "bytes": 10062,
+      "sha256": "2965771f426be1667b5646e01e4f6af20dc98c1f30f350f88a74632627c79c6a",
+      "gitBlobSha": "0c936f0f25700d6ae6d50bcd36acadbad2dbb3b1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/deploy-local.py",
+      "bytes": 2206,
+      "sha256": "3d837da77d0c68204403134f8fb59a55cf3436820458a35a11c27e382e92a518",
+      "gitBlobSha": "65c6b72aeb40a1e7f020314940e580bb4a089914",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/desktop/icons/logs.svg",
+      "bytes": 904,
+      "sha256": "2b4d6b6767b4bd85c31adf7d154223c7346a4a3fb2199500d6baa9ef19e0e359",
+      "gitBlobSha": "cc21bba7b8ba2799cdb6634f7274d9423b809278",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/desktop/icons/metrics.svg",
+      "bytes": 792,
+      "sha256": "6e6f6faac31b6adc60059a42620260142acd57e45b0e095e5f02ac8c1b0f6516",
+      "gitBlobSha": "5ca89ebc70e06ec5d947e45fb9fb14276538c8de",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/desktop/icons/players.svg",
+      "bytes": 731,
+      "sha256": "9c84450a91839c3e3eb237284ed122f5d249f8e647d574e6f1d9976dca82e451",
+      "gitBlobSha": "652501029026daa9088ffc6d968c690733241e8e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/desktop/install-shortcuts.py",
+      "bytes": 2906,
+      "sha256": "2794b6d6496c69128fd75f9d3a867c9704092c11e98064deac7804e216502044",
+      "gitBlobSha": "7f01837fbd7bb3c75c408a2b537ccacaec3520d4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/desktop/open-view.py",
+      "bytes": 2183,
+      "sha256": "f11715890918b5a9c12be79671530db9afd2346c5d096b9cabc8008983d14411",
+      "gitBlobSha": "2f5aa2893f2522a42df2c28af69dd00fe59e76cf",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/diagnostics_status.py",
+      "bytes": 4418,
+      "sha256": "3ad2fb97c29a84e0c7c7d9fc38fcd46fc9ea9dfb056f929620f7056344171546",
+      "gitBlobSha": "b860f5b8180d909e1b682b39be835816cf33761e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/hub-integration/README.md",
+      "bytes": 2559,
+      "sha256": "4af44af08f933dff3568cce5f97fcf81af489d649d1124ecd0e46720fe2137fc",
+      "gitBlobSha": "6cb4161595ad9a249706d61078a7d95f59fca7e9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/hub-integration/render.py",
+      "bytes": 3339,
+      "sha256": "d0d8af772f9c4c3afc477e81c12642534a5812e37e868e35085b75baded65d0b",
+      "gitBlobSha": "c78bce1fa5035f1a34b9dc831b48a68ab47241ce",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/README.md",
+      "bytes": 9906,
+      "sha256": "2dbc8e2231b4bd94a5b2f7ffa9a1af1a0912f68ca0bbee775a886686faac055d",
+      "gitBlobSha": "ff8a78ceb2dc160daa572ccb0249e507e17ff47a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/encrypted_backup.py",
+      "bytes": 7026,
+      "sha256": "951b4d1aa0053c76341d06fb6011f03c5e11a1e48b2d5eead8db537de7d06711",
+      "gitBlobSha": "f9b2d7beaa320bfc7de47936901ffa25a7863c9a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/engine.py",
+      "bytes": 8559,
+      "sha256": "fe492d311c96b50e19b702e04b9c1610b0ef14037d81c3287cd67164e93d83b7",
+      "gitBlobSha": "555dabe0c19114d3021b176050f20127f49bf074",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/install.py",
+      "bytes": 2881,
+      "sha256": "dee08c3a689701387474132766c7ab497154e321b99f701dc21665231b11cf9a",
+      "gitBlobSha": "e09155ed85b8af4001b84318b2855944731e3cd4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/native_log_archive.py",
+      "bytes": 13586,
+      "sha256": "0d041677d1925fb31fdaf571daba4713afde8226213fd99a08758f1440149c7a",
+      "gitBlobSha": "d02dfb2335075964cb48afeba646717425293184",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/recovery.py",
+      "bytes": 2899,
+      "sha256": "7f5def2028c17905be90ae40633ebb0a0cd27d0cb435e2832cf169c6b0789888",
+      "gitBlobSha": "a4c17992677b1efac3a49b61c0d85da6f2988421",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/test_backup_recovery.py",
+      "bytes": 4947,
+      "sha256": "7870be1df95035b20713df5275d374aae6deb6688385f739c0633806e90d21dd",
+      "gitBlobSha": "e9967e3d2315b3e10da7a7aaff0ac3443769006c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/test_maintenance.py",
+      "bytes": 21170,
+      "sha256": "d76ee4ebac3424a5bfc711609bdc04069d5b8d73e5d82d949cba92b4a2ac6965",
+      "gitBlobSha": "9402c92039cf89e68eed68fe203eb98b06180854",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/test_native_log_archive.py",
+      "bytes": 14051,
+      "sha256": "8a43f2e0c40a25d30e64ed658243e40f15ae40b50806e94dafc8ce74c5e79901",
+      "gitBlobSha": "cfc4a28ce5ff85a0a6b5048c370f225b4a7a56b6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/maintenance/worker.py",
+      "bytes": 21531,
+      "sha256": "fb545bd793ad0cb45bb30d8ef3b1ce8142d00ac3af4abc01a423a94fb95bbd8a",
+      "gitBlobSha": "d10e391b8d14531a03cb7ff246244b57fc1573d2",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/ClientPackPolicy.cs",
+      "bytes": 11851,
+      "sha256": "5b298dcd5ff9827041084e390b7fe29688d5b1b1b574ad852c93c98512db95c7",
+      "gitBlobSha": "6c99c213183b3ddb0e7fcad98a5a3d87d6ce05c5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/InspectPlugins.cs",
+      "bytes": 2220,
+      "sha256": "eb04a03db877ca4972f280bf7e631450c727e7fa9cba3107f1c3f854416712e0",
+      "gitBlobSha": "f14f6bac9315cb19b71126372cbab16cce949200",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/README.md",
+      "bytes": 7256,
+      "sha256": "7075012fbe3b0c8b1f4a1d149e0ce5157006a9e57ea827b6f61cdb5ebd515b8e",
+      "gitBlobSha": "f79e3a74c5a178fce230c96aa452d9cbfe30656a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/ReleaseGate.cs",
+      "bytes": 6372,
+      "sha256": "003b27866ce7cb072ca27e9146c7eeba8dcc58c07bf3cf60d9659733973376a4",
+      "gitBlobSha": "e5613185759005bbc2118d2b0a0d724cdf7e30ae",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/TestPolicy.cs",
+      "bytes": 19389,
+      "sha256": "b1cc935672de54d379ced67982cfc8b0141e2cccdc2d9d85e3c22e7de9565059",
+      "gitBlobSha": "51859799706666fa232903975d217ade18c93c45",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/build.py",
+      "bytes": 3196,
+      "sha256": "8e3b56b11d746a7f9d94b1901c3b514dab26caa09884f7e5382cc833b2e950f2",
+      "gitBlobSha": "389ff21b36c3ca22e342ca210ef462dc1ef09877",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/generate.py",
+      "bytes": 4899,
+      "sha256": "afb16a8c678046b1a60d5be99cb1052ad560404b76ab28d084db6dafd4923590",
+      "gitBlobSha": "b8d8be229502cf22f199b2bcbe5a89de8128e928",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/client-pack-policy/scan.py",
+      "bytes": 2447,
+      "sha256": "6b0419a88d7204151edb6a897bd1a4bc51cad0cc4393912c2320d79294770e69",
+      "gitBlobSha": "36df2346861a2ee91c3c2c868a58c6fe9d87e569",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/live-content/LiveContent.cs",
+      "bytes": 19138,
+      "sha256": "932959442fd8e55a8e7d581f5dce443af165b9771057201013e2bde1f7ae17fc",
+      "gitBlobSha": "2e2de7917d56ca8c8a8a53cef14ba20f2a1b96df",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/live-content/README.md",
+      "bytes": 7562,
+      "sha256": "7cd07c9cfcf1ea85d541dbba7666aca789343ae3f4154ea0f60ba07ec3a3c0fd",
+      "gitBlobSha": "dcf91d9c6280ade6ea73ff983daa43eb7d66202c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/live-content/TestPolicy.cs",
+      "bytes": 9383,
+      "sha256": "73b66af70bc61eabc2b2b236100e24fa91177d1a2b193074ad7395f9572fd8de",
+      "gitBlobSha": "14aa1fa49f91c73227a92dc976f84816ae14845b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/live-content/build.py",
+      "bytes": 319,
+      "sha256": "9861aceedea022eca799cc1790d8d8d9d505d68418f5549f6d7f95d4d027749b",
+      "gitBlobSha": "ba2ad56483bafd68aade8c3ea9f5fcefed7916ad",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/live-content/settings.json",
+      "bytes": 322,
+      "sha256": "dfd0639c7f125aa240118dceb1fad57f771fa27fdddac1d1274d200c7511b20e",
+      "gitBlobSha": "295dfddbca3a4db995a063b3ddd41af54f79d307",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/local-quest-turnins/LocalQuestTurnIns.cs",
+      "bytes": 6138,
+      "sha256": "901a12406d4a146ea78d2bf700d52959307f6a57d205c52f4fb1f0e4c56d2db1",
+      "gitBlobSha": "9df9f5d99218a0840603ffcbb4a27298d99a1801",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/local-quest-turnins/README.md",
+      "bytes": 2745,
+      "sha256": "e65ecd016d67446d8c73caa90e88f22a39937ab9df31266a07a59547029267fe",
+      "gitBlobSha": "4130c22c6fa5d63a88ee4017b7c4dcaba6095850",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/local-quest-turnins/TestPolicy.cs",
+      "bytes": 10732,
+      "sha256": "70b1b41b740caede64755a92101b761932271b918e47ab668a51f308c81b1634",
+      "gitBlobSha": "02015b6f30a44af808aeb0d1a245565a78f185a5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/local-quest-turnins/build.py",
+      "bytes": 3032,
+      "sha256": "6d7fc81cfc097ed20ddda6da6d492ea4266c8e55dd1b1441356360bd8bbb09ac",
+      "gitBlobSha": "d7989d13d4a2e8f5eef68467fe841b46ad05772d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/maintenance/Maintenance.cs",
+      "bytes": 12678,
+      "sha256": "0e28f1094ed1b4854864d579c8ff93d4938df7adb7540448cf7b12be6158aff6",
+      "gitBlobSha": "f9ecbb9d60f3533ba726e2a6df65967a9df7bb0c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/maintenance/README.md",
+      "bytes": 4439,
+      "sha256": "ec2712394fcbbc5a1ba612838deb774d7ae585e064649a93bff2ac818b33f3c4",
+      "gitBlobSha": "ba248ea9fdc45de212080df36b8a8e620a966831",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/maintenance/TestPolicy.cs",
+      "bytes": 15037,
+      "sha256": "8a28eeef18506b5060ec4c37fa2f36d94e4d92b0b51f2225c1f062988d63fffc",
+      "gitBlobSha": "70fa4d9a628b0ed23c5d95531abc506c43634f0c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/maintenance/build.py",
+      "bytes": 3104,
+      "sha256": "a5b1a7d0b89be6dd1b880c0843ca8c6dc11179ab82134bef09ff1948876f12fa",
+      "gitBlobSha": "c4cdf2331ebc83471bf647a5733567e1ef86ea86",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/AnimationRecovery.cs",
+      "bytes": 4389,
+      "sha256": "c5efaa2e396a6a2a83e615ae4a1cddc429fdf58deec6c44fd8a1d1a05a66a4ab",
+      "gitBlobSha": "3e094b501a7eedb78c5a8da104d7c4012d1b3242",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/AnimationRecoveryPolicy.cs",
+      "bytes": 446,
+      "sha256": "bc2ae1466007fc9f0d32e12745536831de708def0681040288132128340b59ad",
+      "gitBlobSha": "46698d24b05a48adda6ee6df3b3a7beee686dd2a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/BoundedWriter.cs",
+      "bytes": 3132,
+      "sha256": "7cb26f035bcb02580b67bfa6bca6fa92cfe907d7e744259f1e4be0d1892a6a01",
+      "gitBlobSha": "44e25a4764598e66fc4d41bd1892f201fdab555f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/InspectAnimationContracts.cs",
+      "bytes": 9987,
+      "sha256": "cfd167601dca6472b031c38d8bdecf5d8a60005f3adf84b3805f78fb66283523",
+      "gitBlobSha": "0ed27f50cf18a221fdd889e1b99ba39a0c5dfa98",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/Metrics.cs",
+      "bytes": 9018,
+      "sha256": "2902db17643d9eddfac8a14ef754160467b98e0ced07f6f166045bd30f325d7b",
+      "gitBlobSha": "c754a0fd66bdce5df6a57a4e633d86536dca92b7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/Plugin.cs",
+      "bytes": 14074,
+      "sha256": "062ea61809f0f937fe98bc5fba3a00c541881ccc1327769fc8708880cbf5939c",
+      "gitBlobSha": "418a880af4f88a19f2daa8503aa694bf3050d220",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/README.md",
+      "bytes": 6215,
+      "sha256": "610243b3f541daccffc227bb07c364b9841a6a150922b3cc7a144ae748cd714e",
+      "gitBlobSha": "3eea3a3522fb22859075f77fa1cd18bbaad179f9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/TestAnimationRecoveryPolicy.cs",
+      "bytes": 922,
+      "sha256": "5c9f7a2d922e93ec4e2d9de55ac386b58b76aba718ebb2daa1c3f8a4f6854415",
+      "gitBlobSha": "52cecd0a2c223ace1f1f665fd6c37f77f0308517",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/TestMetrics.cs",
+      "bytes": 10706,
+      "sha256": "04eb9d61db8513738cfe2829d734e0ca6246cbb27f7b71493f2a5748e2865d54",
+      "gitBlobSha": "364c11ee38ae6b482517db9560e2195ca1d0286a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/raid-diagnostics/build.py",
+      "bytes": 3648,
+      "sha256": "96c776693c2d80c797e9822ca7a6e3bc0e7f387d05bce630a7b3a88fe8142c05",
+      "gitBlobSha": "09a80a119029ce652ae6531811e562639bafb6db",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/INSTALL.txt",
+      "bytes": 2221,
+      "sha256": "2eb2bb03bbf4decd20ba50f83ab0d5ff7e33a689bab42e805f0b58f0af7bb798",
+      "gitBlobSha": "2d393025ef9416ca7ad12d2f670c4a31f368b707",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/InspectContracts.cs",
+      "bytes": 11448,
+      "sha256": "1a19daacccd6babc35d540d883e0f5adcf14a9296c158c6069d8a60a1be89987",
+      "gitBlobSha": "c0461bab2af5a754ef8ea5be7903791d349a11df",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/InsuranceSkipPatches.cs",
+      "bytes": 1859,
+      "sha256": "d46830f106169dbeccd486374885efb27209e51af1bd9f5739e5d914ec1484cc",
+      "gitBlobSha": "34fb1a71d9e02ce7486dd3ae742947fb778dba89",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/QuestAccessPolicy.cs",
+      "bytes": 562,
+      "sha256": "5a9ef3f23111fb8d3bdff3cd263b361802a0365fd6c933e5e1a092ff85dec6b8",
+      "gitBlobSha": "d332e38519315b07c81abd44b712b4a8178d3195",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/README.md",
+      "bytes": 6838,
+      "sha256": "71c88b58ca4f940273a91b0dd2e1b12279399dbaea5231bdfafee82aa4a374de",
+      "gitBlobSha": "500218bd262fc8d5be1542f62cdea7f9a10c3a9c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/RemoteQuestsPlugin.cs",
+      "bytes": 12239,
+      "sha256": "51d9d4dfa683a5b10705afbfcc4d2b4a8d2099c5cca47e92d3f71c6294019d2f",
+      "gitBlobSha": "a6dd1618e9d643045ef0907931ac093bd5c834c1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TestInsurance.cs",
+      "bytes": 3202,
+      "sha256": "8613b896598b781b57b5089d7dc485c3660656cff323621eb8b232be8bb0fa96",
+      "gitBlobSha": "96362594616f87c5ec9e69c456285da2c60567a9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TestNavigation.cs",
+      "bytes": 10390,
+      "sha256": "1d223f80b855a82376da0d67f0e2e83780f5984d0c79c09ef3367a6ca3c63146",
+      "gitBlobSha": "d0ed8f7a483c564a89d24375efd51ec4d58be171",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TestPolicy.cs",
+      "bytes": 1183,
+      "sha256": "cd516ab347b73b6c1450473f09ea4c8644482e3bbcf6d6ea6a367028466189de",
+      "gitBlobSha": "4a7e3aebab0f37dfcaffe178a4c6e5eaedafce03",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TestTurnIns.cs",
+      "bytes": 9243,
+      "sha256": "d1ec51d792f91ce136336818a194332a2a91c9b9d63f994fd809e2291c78e070",
+      "gitBlobSha": "b5b019c026f561def1cf7426b0675fe5a983ab14",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TestUiStubs.cs",
+      "bytes": 10349,
+      "sha256": "4f3697fe811df9c581afdb0abdd965a2fa8dfb0471772a25e9c3f620c6168463",
+      "gitBlobSha": "54771270b20452a5ae1b120b143c1dd4a77af782",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TestZombieSafety.cs",
+      "bytes": 2719,
+      "sha256": "07034a20301b38fd5176495f03c0fefae02e8340932c2f020a6cfe0fc11511cf",
+      "gitBlobSha": "2c6f9a6d2027f30c11bad77ba076d813ef469e6e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/TurnInPatches.cs",
+      "bytes": 8393,
+      "sha256": "fc96e00529071d941f3d34d1eabeeba1aa8f6a5e2d04182ce7ee6dc5749b72ae",
+      "gitBlobSha": "6c6810ff02a135cbff1f50a398b0481c24f12ce9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/ZombieSafetyPatches.cs",
+      "bytes": 2172,
+      "sha256": "5d4f182736cfe365a91168df64876f3be1b210e88e504e2ea5884bdc9bd0d44b",
+      "gitBlobSha": "f1011a75aaaba151d94a47374aa9cba01935733c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/remote-quests/build.py",
+      "bytes": 7673,
+      "sha256": "e37e710426ce4765629cb1052efcea96607eaa64e79d89889f3771dfef18952c",
+      "gitBlobSha": "64e27db7dab374cf1583736fcd75a3088a2d213a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/scav-war/HeadlessBotCap.cs",
+      "bytes": 2171,
+      "sha256": "c055cec86d245fb32bac2b26da01d852f8bbd16f5ee96b7854b1bb497cacf551",
+      "gitBlobSha": "8c7a90c7b72bdf2ad88e56900352ad6fe969c4f1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/scav-war/README.md",
+      "bytes": 3236,
+      "sha256": "a9e72ddc47bf0d06c4a29ff23e46b07be5661585775ee7e15f5f71ae6ea09fa8",
+      "gitBlobSha": "d8f9af90728d718deecbc2314f016e8667811c2b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/scav-war/ScavWarPolicy.cs",
+      "bytes": 3103,
+      "sha256": "af76bce42c78c320d92ccd286a78617404650296dbbadc4845aa753a15d3ac98",
+      "gitBlobSha": "ee1f8b481740597adbb9f352737e679a6838df37",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/scav-war/TestPolicy.cs",
+      "bytes": 7705,
+      "sha256": "607342acef70494a014d4bdbf6221f8979e61ca36117924407471583199b4bf9",
+      "gitBlobSha": "0ab0196e14551faf7f205695d7e48171fb5f7604",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/mods/scav-war/build.py",
+      "bytes": 3006,
+      "sha256": "56cae0de1357ce8b587a533470d87b86ee358f5a78c1d642d1e06d9c682f9db9",
+      "gitBlobSha": "47498d02048e87827efdb59af24bbdf4039ab75b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/NETWORK.md",
+      "bytes": 1776,
+      "sha256": "5e76f36b31bf2c415bbd6987e74098b4beb64c68159b3d6670dbff4c3cde8dcd",
+      "gitBlobSha": "e65bcf540cc3d4c451a83f7381a54a90af8b55bf",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/configure-narconet-client-policy.py",
+      "bytes": 5885,
+      "sha256": "6c3848d44beb321903b1efc863d7fab6bdfb2b9b8537eb43cc2dbc18f744db44",
+      "gitBlobSha": "2c1129cf97482c6c0d4d3aa214760134b856769b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/enable-private-hosting.sh",
+      "bytes": 1313,
+      "sha256": "aaf11124b5850bf16cb0f584096728138ad350de974e669975928325210ad168",
+      "gitBlobSha": "4e1f10a67c3ed1f77f62d8e3a9ab16b2047e64eb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/halloween.py",
+      "bytes": 10370,
+      "sha256": "cf793016235fb4fdbbe148bf81040f7dfa9a001d08d71be445c773b3a94b95e6",
+      "gitBlobSha": "e7c6bba83b96d126175af51105419ccc2fc34f3b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/node01-spt-tailnet.service",
+      "bytes": 248,
+      "sha256": "db7e6f4b04d08d10f05a376b5423167c728a425d4fe67018f8bc2a8764387b7e",
+      "gitBlobSha": "dca9d5e6382a0fdf252fffdb6e955d40c40918ad",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/publish-client-bundle.py",
+      "bytes": 12781,
+      "sha256": "e6edef24e1a12ddda52860cd7a1e0973a9dc78d7f883eb8180221ce22ffa51d6",
+      "gitBlobSha": "8cc94f8b6504746fc9a12edee841ca2bc0062e04",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/spawn-preset.json",
+      "bytes": 21357,
+      "sha256": "069a8b03dc2bdbc0fb0378aec5adc7be6f82d2f782e7c4cad0898a06b1eb756d",
+      "gitBlobSha": "8fc92988b91aedc7f3bc02fb6f1ea3517ae3d107",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/spawn_preset.py",
+      "bytes": 3419,
+      "sha256": "9e10f53c8a774a09658b19a81bb56285161e7a9b23d2a06ba46a39a30caa837e",
+      "gitBlobSha": "55e50473c79930b681186c9dff04ff36ca575d95",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/ops/tailnet-firewall.nft",
+      "bytes": 639,
+      "sha256": "11292f7f6cbc9a1037776f93cd8df860a0f440043ab54b14306619663b1b5248",
+      "gitBlobSha": "627315f71a5033c5edca316d1c24ab8e6830cec3",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/source_manifest.py",
+      "bytes": 5049,
+      "sha256": "c76196f71b491d0e413ad13fa1b703f4afb5fe7f4fbf81015e8165b6993fcae2",
+      "gitBlobSha": "7298d7812e306303ed7387d1fa46ce6f50a221fd",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_app.py",
+      "bytes": 22031,
+      "sha256": "cfdb71131580f85c13adcb3354007abc9026a128341f0019daeb4708e277daac",
+      "gitBlobSha": "ff395469358a3785b02bbf9e32208d10f5f73f17",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_client_bundle.py",
+      "bytes": 14423,
+      "sha256": "09c52f0bd59a80144714ce9f616c19bc03ff75396cd3b8311df1aaf96f8a2d80",
+      "gitBlobSha": "11afb5cd31b95d2d744edc7872f5615eaa887602",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_client_updates.py",
+      "bytes": 4908,
+      "sha256": "c675967aecfb0c6b0ce6eff6d10f674312e7979512f1c15bb3c97d8e8b5af7cc",
+      "gitBlobSha": "37c43d2d5668546e5152eb936b5fbf02cfe66295",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_content.py",
+      "bytes": 11322,
+      "sha256": "522c1ba24c9f318cef996e5bdbddb037830909b7dcacb12e8200440eab842918",
+      "gitBlobSha": "79a0ab9e777b2f9ab9b9626eda8251376b888aa8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_diagnostics.py",
+      "bytes": 3945,
+      "sha256": "c70935750efa993555ff59948d4a1a2fe16b8d5890eeb6f12c3d454583393c17",
+      "gitBlobSha": "67c35903c64ee6ba98a505e868b0aa4640ec878d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_narconet_policy.py",
+      "bytes": 4263,
+      "sha256": "d033ebd09d839934540f1d13369040928a1cd909bf020ecaa3ee1954d0762d29",
+      "gitBlobSha": "ae2ebfc305517ba02b9dd40a31e3761f4de21eda",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_player_portal.py",
+      "bytes": 2828,
+      "sha256": "e69c99ded2dc6ef470dfc42cb7351cb603410bad8deb4acaca3bb471400a2c7e",
+      "gitBlobSha": "46105440b9b2c9e71f9a2bc021eca06d737da794",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/tests/test_spawn_preset.py",
+      "bytes": 6325,
+      "sha256": "dc3aa9eadb9d5f9716c6a713419d474341ac11bea78207ce43153cea3fbfc727",
+      "gitBlobSha": "c200b5d13432f144d8b720a9af9477f5851326f1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/app.js",
+      "bytes": 30873,
+      "sha256": "f240cb371468f54adfaafa84ab54f67023bd72af3c3064840775438d8d0d4c0e",
+      "gitBlobSha": "f1cacd77e488eae622ab904de3f4518e77a5721c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/index.html",
+      "bytes": 15786,
+      "sha256": "7faa7c87a8a43cd5cbdb76da338db4c70f82f210733334911517ebe8b92eb69e",
+      "gitBlobSha": "050612147871021b158caae8b2267e5c248b7a35",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/play.css",
+      "bytes": 3561,
+      "sha256": "b04f3aa306c353034f1127fb56d3f563c644311b0aa792cce3caebb1536a5b65",
+      "gitBlobSha": "d5467821013518f835a1dfe020272e7e1366ab3a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/play.html",
+      "bytes": 4877,
+      "sha256": "989613357fc417915285c576b8509dc013d7960c99dba2213f635708eddf377c",
+      "gitBlobSha": "888705d49ca8ab218af953a849da8207e74e4e3b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/play.js",
+      "bytes": 3452,
+      "sha256": "639d187bc193a240d60d8d8839d07d7b5ed486f7a6cce2e579245ca0a8ff2f5d",
+      "gitBlobSha": "52f4e2801b790563942ec50d8ec9ab06cf6c765d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/release.json",
+      "bytes": 270,
+      "sha256": "a8cb3c0d3733f8dd2f4e14b7e9fb0e83100534e6c6e890b5300bb932351f7ff4",
+      "gitBlobSha": "b9a5f1ac2dfa645790d1ea94023e124cc5b7437e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/host-kit/player-dashboard/web/styles.css",
+      "bytes": 28592,
+      "sha256": "d115a3edfb6cba057b6376439613329c73edc3d286dbc9d8ee571dcc928fcd58",
+      "gitBlobSha": "bd7fe646e14d28bfb4f0a4aed897de8073c3c0c7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/ARMORY-SOURCE-BUILD-PROOF.json",
+      "bytes": 18036,
+      "sha256": "51f47fa339c30b567d7c9b135fc6cfdb7c3a0c91c050e95952749a8c9ab4072a",
+      "gitBlobSha": "0e66beed31112e5d91995d8e3b278cb704a87c0b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/AUTHORED-BUILD-PROVENANCE.json",
+      "bytes": 6892,
+      "sha256": "d4a467cf263cccf244bdeaa91bbb077379bf0b46315211afcd1e89d9cbbfc914",
+      "gitBlobSha": "de3001176bddead50583c314ce3fe2b271e180c7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Apply-Outlands-Gameplay.ps1",
+      "bytes": 4056,
+      "sha256": "c2db98e9d3d4dcc2384f98f1ef10f072b685f5cb6c818204a61a92994388c6bc",
+      "gitBlobSha": "5f5f99db3e2362dd8d1f7e91cac495658ee05a12",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/BACKPORT-COMPILER-TEMPORARIES-PROOF.json",
+      "bytes": 1474,
+      "sha256": "d3802a68154a75ca731c61898dfa48113084ddf7694da150b1179150fd391845",
+      "gitBlobSha": "83273cd5dbfff3820d2bb8f0a281e06ab0b24328",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/BACKPORT-SOURCE-BUILD-PROOF.json",
+      "bytes": 2302,
+      "sha256": "cd8fd117eeb7a357957e37985fceae6e01550e23cdfdf69cb12202b295bd7fb4",
+      "gitBlobSha": "6fd0212dee790f4ad263b98041aec0cbceeeb51c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/BASELINE-TRANSITION.json",
+      "bytes": 2676,
+      "sha256": "7491dea1f931c51504517bad14caf4c5e0c3ac3c4771e624ed1afa885563975f",
+      "gitBlobSha": "246d662024f739e7dff9debfbc8cc5fe91570907",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/BUILD-STATUS.json",
+      "bytes": 1698,
+      "sha256": "408ed3a4f842baea59e826d11014fcda48eda0abb1f24de22578987db41a22ec",
+      "gitBlobSha": "968ec99bcb1dfef47701abdb8d48e3d16280a328",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Build-Outlands-Sources.ps1",
+      "bytes": 11590,
+      "sha256": "7f9306062b18014a971ba20c09c613c7a812e33c49323e3a687edeb64c15dacc",
+      "gitBlobSha": "e10e62e15123d7cc85bf0f4be99f25d5385f9586",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/CHANGES.md",
+      "bytes": 18108,
+      "sha256": "57eba8701de5c6e99bee7268d301eac32c00c255b588dcb3630619d49f57b30a",
+      "gitBlobSha": "9782596a74283136bab994f968859d1d08ca9ff5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/COMBAT-CHECKS.json",
+      "bytes": 3679,
+      "sha256": "2db86a050310d6effb49ef75e08fd58c4783eb5d92af65ec6135a9d12275edf3",
+      "gitBlobSha": "79e8cde1551624d5b2ba0820e28742c39405222e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/CONFIGURATION-PROVENANCE.json",
+      "bytes": 94755,
+      "sha256": "6f33d2d74eca2e159e8cd0ae845f038e19f1e2e6430b0bae5aca4253c0c0685e",
+      "gitBlobSha": "01e3fd25f3c73bfeeede985d3d5439d733888b91",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/HOST-FIX-CHECKS.json",
+      "bytes": 2707,
+      "sha256": "94aa0c98370a5e322803ddb1ac1abab3f83165a5d3831ef5e5e87ef9c64c999e",
+      "gitBlobSha": "da97a279fcf0d38706fc272529c353537111f34c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/INSTALLER-FIXTURE-RESULTS.json",
+      "bytes": 1292,
+      "sha256": "6f839435dcfc5d9bf930fcd207b4a7bff19edb7f27c04aba4e5c7ad57799652e",
+      "gitBlobSha": "84753267cf9eece975fc971be63cd6f14d8a0d0a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Install-Outlands-Authors.ps1",
+      "bytes": 25963,
+      "sha256": "49dc0ebc31a4d36d56013c0968bd505aa5fd861b0fe9349d9d68a742df12a918",
+      "gitBlobSha": "4ddfef8daf02fb50f8c16194bc426ba387a420ef",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/LICENSE",
+      "bytes": 1421,
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "gitBlobSha": "d78455d0eb6591bfa258e11fc00fd5cc58340a05",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/MANUAL-FILES.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "gitBlobSha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/OMITTED-INACTIVE-FILES.json",
+      "bytes": 497,
+      "sha256": "ed096ea5ed1f51e8e133994a4e9e1e285bd409ad4e8d94edecd06fe753de36ec",
+      "gitBlobSha": "cf9bb01ffc9d76eba2e7531fe79d03898a385bbc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Outlands-Setup.ps1",
+      "bytes": 13374,
+      "sha256": "c2243c887ec9bfa47a375e01e811b82c992b16e48bf0d57218abbafd3779457e",
+      "gitBlobSha": "c6f4fb9d88fd4111b8af7eba322b6ad7ba5c6d53",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/PATCHER-SOURCE-BUILD-PROOF.json",
+      "bytes": 287,
+      "sha256": "d51d44744f6514234f9bb38f8c5d73ecde96b7a07a75131fe37bc44d5fd47ed5",
+      "gitBlobSha": "34f834bfd658ac0d7ae1e310cbe38ad39a7c9945",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/PLAYING.md",
+      "bytes": 4118,
+      "sha256": "b36df30c0e187610b716d193195a1b2927cb465b064178ab1d41bf411167e6e9",
+      "gitBlobSha": "d53144596c90eb9bfd5ecc3c68f2d755e4dd0d33",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/POPULATION-CHECKS.json",
+      "bytes": 2600,
+      "sha256": "4e201e6a1b31249d0dda240f6651f92cca2500f01348f56aa05c203fe6477a69",
+      "gitBlobSha": "051db20b33adbdc67e55251279c33f9210330aeb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/Install Play Outlands.cmd",
+      "bytes": 401,
+      "sha256": "5a6077394abc6fb5b1c6e0ca7cc3edf61c7cb5e0fb7d5549b3df2773b37d2913",
+      "gitBlobSha": "e19d7d018421fd21d64f2b806de8c45a1c590139",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/Install-PlayOutlands.ps1",
+      "bytes": 7341,
+      "sha256": "1a57b910f2c11876df08d453ef29456a5c071f448abe625f5509f2c379e1fd8e",
+      "gitBlobSha": "6da7aff1aaa1e5bf2b568f0be02f45279ea8a408",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/LICENSE",
+      "bytes": 1422,
+      "sha256": "ed122b0e5fb9d3367be64d2d412b57e4bb643e2c24086e8cdad91a71f1380f9d",
+      "gitBlobSha": "5f2b52235a7a9435b66293678c46ab1ea2b0170a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/Outlands Client Updater.cmd",
+      "bytes": 429,
+      "sha256": "2874d8e1aeb1a943f81c8817f23f859e57ab7d13009b7956033123d432a96508",
+      "gitBlobSha": "6b5f2f118d32c11e56a490ff21691d9dc62642e0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/README.txt",
+      "bytes": 2467,
+      "sha256": "55bffd9b124790ff69669d8d8b7d345bc8168ace241bb9d650b268f9dddd6b17",
+      "gitBlobSha": "cd027c28c5bfa1c3a788190cffd73108ce8d0632",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/Update and Play.cmd",
+      "bytes": 91,
+      "sha256": "e6dfbbc2d1be4e1eed44e04481ae81024952c23da3b4dc4907d1fc83f7e4c7f9",
+      "gitBlobSha": "ccf9f7cf52f178e9dfd19d2bf2dcb0c578cd64c5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/Update-Outlands.ps1",
+      "bytes": 42421,
+      "sha256": "780f9635c8f07f1834f95696bccb7e993b37bf680866c8aad0c97534eda71fa6",
+      "gitBlobSha": "19af84d667b1c48cb9694468c0981ba24c80a888",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/client-policy.json",
+      "bytes": 33356,
+      "sha256": "7458d1d67f80b8161d9430085bd89ddb7f185cd77b8a86ad50297ed5e950eef0",
+      "gitBlobSha": "09a9b03501aa372d611ffdc486d4cc7b3f56fad5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Play Outlands/server-profile.example.json",
+      "bytes": 85,
+      "sha256": "02c60b99151f91985762d675efe6f72d82b97ffda131e169bddde73ec1bc14ca",
+      "gitBlobSha": "f0539bbdee850f58cb99ea11dcb62db608f8c023",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/README.md",
+      "bytes": 2888,
+      "sha256": "8db4b81833415b5433a7e6e8f6fc0bac0a2f9fcf1e2609bb2c29c2d02358ae22",
+      "gitBlobSha": "86aca455c9287bf9bfc14c6ad67919cf8fd3f7cb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/REVIEWED-BINARIES-RESULTS.json",
+      "bytes": 2068,
+      "sha256": "cabc37c5c597d69e32e03006f7fd0212d4a6369d6b668ce93fa8388308eab17e",
+      "gitBlobSha": "51d341fdc63f75c4430bb717dc89c03c3493403b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/RITUAL-CHECKS.json",
+      "bytes": 2163,
+      "sha256": "91ba5c1a47e6eef92b3940b669bbd7b61c984de5853dea4d8b98bcf09cc1c4c5",
+      "gitBlobSha": "9858dfb6ea3eee8ae68e6844a28607fb0f0826dc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/SEASONAL-CHECKS.json",
+      "bytes": 3204,
+      "sha256": "d943c7dceb24a62d388716b201e059c67bef911936af255739563af508355214",
+      "gitBlobSha": "bb6844a338208d492ba9a9913331ae4b4f724ebb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/SHA256SUMS",
+      "bytes": 9758,
+      "sha256": "1bfb925198007a28f727ca429571deb9e0f01525095d715ef2e08aba90d687f7",
+      "gitBlobSha": "9c656b71061c5a560d5c943e7eec2c1dd6e56fbd",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/SOURCE-BUILD-PROVENANCE.json",
+      "bytes": 5690,
+      "sha256": "ef16d636106a500f08b256381db555c41b73829a71aac8bc3066dcf703d97c3b",
+      "gitBlobSha": "25acdd3612d2bcd0eed75a8003fbabcdc407f1e8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Set-Outlands-Connection.ps1",
+      "bytes": 5412,
+      "sha256": "866ea381eeb21d1dcaede60dc05d0a88c72f39fa3d77fbac1b6681cb075bb70a",
+      "gitBlobSha": "e6fa3f27c969271efa9bb2b5694d2cfdee2d94e9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Start-Outlands-Client.cmd",
+      "bytes": 115,
+      "sha256": "18691d94feb31b27d8a2c64fd320d60a3a1195a84d0c88a31ac4c41f92fd6a85",
+      "gitBlobSha": "a2425ab58be0434b51281ccc8da887703fd646ed",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Start-Outlands-SelfHost.cmd",
+      "bytes": 117,
+      "sha256": "3a9b21f8d52f9891a83cd89986d91086639fbef365434805b98b4d1bbe23b6b8",
+      "gitBlobSha": "92fbf205260735aa8368f152d14b212b6ca0a3f8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Start-Outlands.cmd",
+      "bytes": 114,
+      "sha256": "ffdc3e1b568e8e3296df9a189d085e89f869dd811a1002f5b8118097d379a593",
+      "gitBlobSha": "a4eabb0ffb7bef0735b3c102e3ac66387320c232",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/Start-Outlands.ps1",
+      "bytes": 3561,
+      "sha256": "e40ca6a70123c274caabfbb4f92a8585e542a92bfa5210a75a8e5bd4429186c0",
+      "gitBlobSha": "3e2afd144764509ee841178d88ef25f0dda74c84",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/THIRD-PARTY-NOTICES.md",
+      "bytes": 4514,
+      "sha256": "38f75e7a0fb5299d7a2f0ab9ed4aa2dac6b64c52d901bb68d89443ce3ef1c75a",
+      "gitBlobSha": "a7b9e8e9f1351ac4eaa80b0d1929166f9b3b08a4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/VALIDATION.json",
+      "bytes": 2886,
+      "sha256": "d804e6b6e3d9acef6a84d0cb696490603cd0c8fa074391060c1adbb9eb0610d2",
+      "gitBlobSha": "7ff0d43db163d9d89a7211b03811b6d9a66b164e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/PROVENANCE.json",
+      "bytes": 813,
+      "sha256": "7b0708c046b06df79d34081d661e35ff05ac90bf33eed0212916715555c41291",
+      "gitBlobSha": "6d0c15aabf2c953034fa2d70d1e45acad003d20e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/README.md",
+      "bytes": 841,
+      "sha256": "1713405845372f9852b212eafc0f4a23b60d4559b7d45da85ccd540fbc9bd27e",
+      "gitBlobSha": "ee1ca6c6548576f13a28281dd29ea7e7cf9869ef",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/minimal-hardcore/Codex.MinimalHardcoreProfile.csproj",
+      "bytes": 1671,
+      "sha256": "b302da19f3eb6d17ee17659f1048268b4e6e69dbfd11fcdf8602ced4772c82fb",
+      "gitBlobSha": "b3aa8dd2365261f0c2c227a2eaba4c73385d161f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/minimal-hardcore/HardcoreProfileLoader.cs",
+      "bytes": 1865,
+      "sha256": "4656bd4ce2299673d199eb1ed08cb129f2ab02ab8183d5e3c4bb8229392bc840",
+      "gitBlobSha": "5da38ad88053ca5cea4bf4386e3099793c4f0ece",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/minimal-hardcore/HardcoreProfileTransformer.cs",
+      "bytes": 7469,
+      "sha256": "d78670bc33abb13b52413d438ca96b1ee01806a10abb7744530c0c219f8f0bb8",
+      "gitBlobSha": "5b02a9f581f06067d92e839433cca521afd4d2e1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/minimal-hardcore/LICENSE",
+      "bytes": 1421,
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "gitBlobSha": "d78455d0eb6591bfa258e11fc00fd5cc58340a05",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/minimal-hardcore/ModMetadata.cs",
+      "bytes": 977,
+      "sha256": "95eddfdd8af67b9c4dfa5589973ce817f93bdd8e79a6b541c0fcdd84ef2e7582",
+      "gitBlobSha": "15e32579c68650b89f5e74298c8549ece3b980b1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/prestige-requirements/Codex.PrestigeRequirements.csproj",
+      "bytes": 1667,
+      "sha256": "65032c959fccac6d077c9cf308fc9b97fc1472b215e82dd617153b3844317981",
+      "gitBlobSha": "88f4dd565d394bb8621cd7e324485c693483a5ea",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/prestige-requirements/LICENSE",
+      "bytes": 1421,
+      "sha256": "3ad9c0ddaf1b6c01cc8093ab5fcf7693715289d48dc2b6c686cfb926ce5dba16",
+      "gitBlobSha": "d78455d0eb6591bfa258e11fc00fd5cc58340a05",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/prestige-requirements/ModMetadata.cs",
+      "bytes": 969,
+      "sha256": "2c69d6b9bd4bf4bda63e3cc6a0010696ab184bca83482b68556da03142fe2440",
+      "gitBlobSha": "1cde15abb259ec8283fec30afb317772a3d98b3b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/prestige-requirements/PrestigeRequirementLoader.cs",
+      "bytes": 1108,
+      "sha256": "e6412a5fd6a13aa36c7db095e77a7aabb65b66152a04aef97f701ee243ae846c",
+      "gitBlobSha": "17a87122a14b39a704b7706d1bf7c5a9236388b0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/authored-source/prestige-requirements/PrestigeRequirementTransformer.cs",
+      "bytes": 3301,
+      "sha256": "6368e42835224a48b7244e9d791c31587070b22feb25687010d3f0a9688c5141",
+      "gitBlobSha": "e61f34a1caf2615d1160961825ecfb0f5d6bf92c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/base-config-overrides.json",
+      "bytes": 5777,
+      "sha256": "9a217300956abd9415d5a127e4487d49556870043cb4e6e9bd4aa17c9fc46d06",
+      "gitBlobSha": "1c5cc9bb86c5fecfdf6e5cbacc47849162b250f6",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/base-prerequisites.json",
+      "bytes": 4552,
+      "sha256": "a43519de584f6b84f07fc9aec53290f45bc2aa117b441b60c7df5973166b46dc",
+      "gitBlobSha": "5112186f33ae858f9cb565f8afe07c57a29bee08",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/build.json",
+      "bytes": 1698,
+      "sha256": "408ed3a4f842baea59e826d11014fcda48eda0abb1f24de22578987db41a22ec",
+      "gitBlobSha": "968ec99bcb1dfef47701abdb8d48e3d16280a328",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/download-plan.json",
+      "bytes": 2301388,
+      "sha256": "c69cd424e24a6df59d5443dd82acec9c9822bbbe37df9ff034b737cb8ecadf18",
+      "gitBlobSha": "67111347c9f61f286c65464a2a0b37d743ce2e94",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/fixed-plugin-policy.json",
+      "bytes": 4181,
+      "sha256": "8954720b5e2b000e9b14a00c40b42011735d3d8e82970507ea330d2cf2426c01",
+      "gitBlobSha": "d426eb125153177e3cc394554380d9be216f07cc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/legacy-0.4.0-lock.json",
+      "bytes": 694566,
+      "sha256": "d90023885d93869ed0517908d46c4f0be09248807a4532c08be520dee359dedd",
+      "gitBlobSha": "a617eab1d5efb7fbad776c75a3e9d3e6e627ecd0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/FleaSimulatorMetaData.cs",
+      "bytes": 1193,
+      "sha256": "011962871e6f27ed96f807ea5fc3b43b4de6b27eff61b7d3a36cec95a0d315f2",
+      "gitBlobSha": "458cef6b8b40f7f9b9cb0c46f56d7a84c1376fe5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Generators/FleaOfferGenerator.cs",
+      "bytes": 4174,
+      "sha256": "582029629946f7b1eaa67190af6ba51b5598db1b18ef011cd20f80ca96032e21",
+      "gitBlobSha": "7b6d128e1a16fcfbf99746c8776896ee36b3a722",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Helpers/ChaosHelper.cs",
+      "bytes": 1647,
+      "sha256": "893d5224e1683e980ca0a938d65b63a3f0b947bb907efc35882fca2abd42b766",
+      "gitBlobSha": "d260340c7d56616511c4b72cc9f9c1eeb5bb1bd1",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Helpers/OfferHelper.cs",
+      "bytes": 5529,
+      "sha256": "40b8bc8f8bfc249ac8b8c32618377d8993cd3d11fb28684c9c0aacc37f705967",
+      "gitBlobSha": "c76a8be7b3fa645d8eb4ad838484e2866520d961",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Helpers/RagfairConfigHelper.cs",
+      "bytes": 2802,
+      "sha256": "d0f3962aae2b289385a22cabc08f1e7d4b41a5ea20b27a1ed53f5c537a7429f8",
+      "gitBlobSha": "7d54de1ee79eeaca16afa119a2ca12f4e74871aa",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Helpers/SellHelper.cs",
+      "bytes": 18866,
+      "sha256": "40783161590d4c16fb3fd75a3c2fe05beb24e10958f830aaeb23dda76877f30a",
+      "gitBlobSha": "5e23f5f40e1c9824a8596a60fd6f3a25bdb059fe",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/LICENSE",
+      "bytes": 1089,
+      "sha256": "59e265148b01c79ec30e3381150ad7b8557701cef2aa9082b112e3d3480e2f09",
+      "gitBlobSha": "76c1dd71ea5c760742c2327b948c1d547c7c3d39",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Models/Config/CoreConfig.cs",
+      "bytes": 4185,
+      "sha256": "50b7328690e7583ac8fb0e64ec066b806a73bae1d5ade1880946d15ebad1cf6e",
+      "gitBlobSha": "038620622dc34fd97d913fbcc5e8e371a248ca87",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Models/Config/DataConfig.cs",
+      "bytes": 4586,
+      "sha256": "ccdf006a52b859672cd60649a1faeb2463d3a02b121c738297a54b41be36d982",
+      "gitBlobSha": "65c98db9d3273aedb404f12b2e0557ef6803b73d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Models/Config/PresetConfig.cs",
+      "bytes": 716,
+      "sha256": "7bd3c1ef6ecb6b0a25f883b1d848e48da684d92a10bdc8a43c659b7578a49e82",
+      "gitBlobSha": "e663da7d7146dc5c15bbee8888b2b6d7e9abbabf",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Models/Config/ProgressiveItemConfig.cs",
+      "bytes": 666,
+      "sha256": "3bb9da7ebf6bf44727af0f5c94f033e2b99d90cf2c74b6480487281d674a437b",
+      "gitBlobSha": "327f7f66f1dd058dcf6fa0223c3c3eb9c6ff8013",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Models/State/ItemState.cs",
+      "bytes": 519,
+      "sha256": "8e644d1d310c3b17ea0893b13160d8b5c6f3040e23fd323b99c18c5c762a7682",
+      "gitBlobSha": "4235b97785bad22dc7ad3f7c61b501a6f70e25da",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Models/State/SaveState.cs",
+      "bytes": 854,
+      "sha256": "470411b24db622f443c7ade4cb7654a1ac69820db6831e8725554d27c998326b",
+      "gitBlobSha": "9262c2e898008bb88286d5d5754ce9e977de55a5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/OnLoad/PreLoad.cs",
+      "bytes": 1397,
+      "sha256": "bd3d72f34fb599f9f82a52dc2eb3f6d7eecb3780c148b05cb8c5ced4b4da2b73",
+      "gitBlobSha": "7fbbffaf295b666d3d259915c276be67c15a6bec",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/OnLoad/PreRagfair.cs",
+      "bytes": 811,
+      "sha256": "b4dd48ad5d8b94ad92a34d4f867cdbe9974b1318b0ae8dd342b20a4edaa2f021",
+      "gitBlobSha": "d611dd536ed4a61051e6586afb630bf256b127a9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Overrides/Controllers/RagfairControllerOverrides.cs",
+      "bytes": 3878,
+      "sha256": "74d668e297f024754dffea050a0f6d39416ec036adcd7e93e6faa3d7929c3c01",
+      "gitBlobSha": "bd8992a9a233d3aec0dcd4b90efc7b4362466d52",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Overrides/Generators/RagfairGeneratorOverrides.cs",
+      "bytes": 2232,
+      "sha256": "2a64ae8387459643822e2c6073fe83b68ed390ab73e75f9b55fc882604167201",
+      "gitBlobSha": "8306e4ae36c3eb8894c940eb71ea60afa1311a4b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Overrides/Helpers/RagfairServerHelperOverrides.cs",
+      "bytes": 1482,
+      "sha256": "0c533dd0766ab24fc632420d9535319b9a2fd6b4592ab94b371bb390f03f6aa4",
+      "gitBlobSha": "9a526ca4e714e553328dd5376495beaef8dbf1b9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Overrides/Servers/RagfairServerOverrides.cs",
+      "bytes": 1752,
+      "sha256": "4db87bad3e9aefca65a7ad2c222c1ebe0811964f0d675e6f04e4b1203eb5446b",
+      "gitBlobSha": "d979e470abf24542fbafc46b107485fb6ef04be4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Overrides/Services/RagfairPriceOverrides.cs",
+      "bytes": 1594,
+      "sha256": "47bbd953d5dc4813595f606b0651a53508996368ee07d65edc543fdfda722f05",
+      "gitBlobSha": "37a1d70ca48ffa13b38b59db18df5dd1267f5e50",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Services/DebugService.cs",
+      "bytes": 3666,
+      "sha256": "2396f3eefb381d5a52572bf678e15c823111148f2a555f132370a0c4f0224521",
+      "gitBlobSha": "531f4a0b6a4318065ab604736c19168b02693c28",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Services/ItemDataService.cs",
+      "bytes": 9323,
+      "sha256": "633170aeee406a21dddd1aa08beb65161e7c2b193af8b9ec8b9f0768da32f030",
+      "gitBlobSha": "54f8a8c1d17425156f85a4557f55aa5a35af8194",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Services/PresetService.cs",
+      "bytes": 4833,
+      "sha256": "fa97160f2a6bd00711bf11de9f0570d9614dfe1774c795c328f72bca4e9da77e",
+      "gitBlobSha": "6a1eb606b24032785023d3d78f387d70cfca4ebc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Services/SimulationService.cs",
+      "bytes": 6900,
+      "sha256": "9d308d61266d6fa1d93afc5d66e48232420e27e16b5fad5dc06a8bd15cee261c",
+      "gitBlobSha": "b5e4b4076991fdc9bb94867eb6539fedf9ef2f4c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Utils/FleaMathUtil.cs",
+      "bytes": 927,
+      "sha256": "5cb5054453cb8c8cdbbcf278f71680ba89bd06ba77c9e417883845872f0ecaae",
+      "gitBlobSha": "afd0cbda95203410de04f9032babf5a4f7fa2f4d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/Utils/FleaSaleMath.cs",
+      "bytes": 1617,
+      "sha256": "cd7341dbe0b6823373a0eb823c0eab1b94b56405e60d1616c1345804ab8b428d",
+      "gitBlobSha": "5352412cda15916e5c8d79749f5ea98638f409ef",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/licensed-source/fleasimulator/fleasimulator.csproj",
+      "bytes": 1353,
+      "sha256": "57f10a8a5b121812d337c9ab81f117d2ca14150e3487e269790412f3de566708",
+      "gitBlobSha": "e0a85313c96fc8fb667e4b21905029dc4ecd2f5d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/mod-downloads.json",
+      "bytes": 81906,
+      "sha256": "1aac80843e3411809f7c376c9d2ecefa86deadd15324d0493a960c2ef126d8a9",
+      "gitBlobSha": "331ca11a4f738090a1f2234bacf5e52be3b997a2",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/owner-layer.zip",
+      "bytes": 2346286,
+      "sha256": "f5bfd93843e29ccdadcbf20b0e9f6c560fe22335e9c52ac38de29c10c17a8fd7",
+      "gitBlobSha": "32a8b4245add6ad87a403e8486bdc3d5dccd6225",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/setup-lock.json",
+      "bytes": 1393780,
+      "sha256": "ecd115698d7699f24f1f6682c4292d5fd1d78933e1161cffb6cb2361a7acd9ac",
+      "gitBlobSha": "b15dff42d526c680d0796a2dc9f3c2386352624a",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/tests/Test-PlanConsistency.ps1",
+      "bytes": 4931,
+      "sha256": "11fe4c11a5f4fdbda84a81364f48080234ee1ad2f92bece48792b0284b8285ef",
+      "gitBlobSha": "75d6ff05482a3439b7760ccc2dcb9c3b38163c7d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/tests/TestReviewedBinaries.cs",
+      "bytes": 6944,
+      "sha256": "8f574c44429aac0b89c0eaa9e65fba9ed9e9e87d47bb879a4069b6a980773dad",
+      "gitBlobSha": "078706f248184fd17a4db8a7b796dae126db4371",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/installer/tests/test_installer_fixtures.py",
+      "bytes": 11950,
+      "sha256": "b270ed8ad81b3a00fa32c745debe2322fdaf48a53a4ea105ed61d6d65bcc6c4e",
+      "gitBlobSha": "39bf332671fd796ec549ecaced0eb3379031b500",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/manifests/owned-projects.json",
+      "bytes": 3249,
+      "sha256": "35cb503196be8b44a7ba13da3cb891b9f63325e6030a4160955627cd2c6c2206",
+      "gitBlobSha": "41d2113979f1e07886b0872b164beb53dda27541",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/manifests/source-provenance.json",
+      "bytes": 46443,
+      "sha256": "8518424469017377ec1a97fb4afeec3849989c77dac09fb12c2ae2710540d070",
+      "gitBlobSha": "62b079e67ff5e7ddc94bb6bcc87fac09da48f0c9",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/scripts/BUILDING.md",
+      "bytes": 2229,
+      "sha256": "3c8232b73d6e9a9187d976dac7302aafab39d16067e85eb270b105c19c42fe89",
+      "gitBlobSha": "a523eab9c541c20e5d4ddcb059931bfd5e8de21d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/scripts/Build-Outlands.ps1",
+      "bytes": 2813,
+      "sha256": "8a005f32ec7a8808cb074fb0ffbd391863923c688ae8272414629e4d2eea5ef5",
+      "gitBlobSha": "b14ed5969384ed8fbdd8fc96814d98c274165e1d",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/scripts/build_authored.py",
+      "bytes": 7306,
+      "sha256": "61f586536a7ecfb1128a224a0fd5a221fd3f38076fd191b0b083954a498162d9",
+      "gitBlobSha": "67f2d1c2ee862e6f442ae7ef13f7f7494a92304c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/scripts/test_reviewed_binaries.py",
+      "bytes": 4608,
+      "sha256": "7653c1848f28205c59989c58e7a403370308639455e99e1a31c130b639bc2bf0",
+      "gitBlobSha": "d7c50faff9b07113befbc06ada74c17a4d9639d0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "0.5.15-rc.1/package/scripts/verify_candidate.py",
+      "bytes": 8530,
+      "sha256": "b4098be39ab4fc02041edb33d7bdbf08ec59afef259f68888ee67046024ef11d",
+      "gitBlobSha": "080f1a23c725f20bb0343dd4f5de53712f4b0934",
+      "gitMode": "100644"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2743,
+      "sha256": "68b36d8b584e03fd6e2e93c05c3bf9b6875d5cc3b0f76cd5ea74f50bdadb4ae8",
+      "gitBlobSha": "4b0a11e20691414d9f181d45c97ae212a7bc1f1f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/README.md",
+      "bytes": 5240,
+      "sha256": "4ed66689520843bc808ee7cf172aa2d526bb82215fea11cc6c5bf7a6e5caf06f",
+      "gitBlobSha": "225913472d899479e26b173fe29e464eca63060f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/VALIDATION.json",
+      "bytes": 1624,
+      "sha256": "f8ef60d53041593a97424e2e1402d43f22ad712d788b0bcb27830ed4e234c82c",
+      "gitBlobSha": "7effcc83b5b715346eca4f424719950b3a348825",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/containers/install-memory-buffer.py",
+      "bytes": 6430,
+      "sha256": "936d75930189302f6d02de479bc1f673837708dcb7701ae9e212abb7fea96234",
+      "gitBlobSha": "470534e462cfd311b3bc6a8f101bca240e21c2b0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/containers/tests/test_memory_buffer.py",
+      "bytes": 7030,
+      "sha256": "694f6f0f763c84fab91daa28db1a3300ef6c32354aef7429bfeda0ff801b3ead",
+      "gitBlobSha": "2eb89e19feace9b493e39b65513ac803acb75d7f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/fika-notification-logging/FikaNotificationLogging.cs",
+      "bytes": 7214,
+      "sha256": "675ccbde3f59d3179b897222941397178c4997ecda6dfc467fc36c4b2f035626",
+      "gitBlobSha": "6c93e57867b6af77389b68d78d3890beee8ce40b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/fika-notification-logging/LICENSE",
+      "bytes": 1078,
+      "sha256": "8fcb7e1b2c28b0fa9407d2b98ab2a774f987785563d7bfc5ca9e37ad0b49dce5",
+      "gitBlobSha": "0382fe6881215e6a8f613e92fd6e36bf056a8bb8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/fika-notification-logging/README.md",
+      "bytes": 5677,
+      "sha256": "3d04d5ec7f71ce5394ad3726bdd20bfaeee858aed422aa3a69fd724dddc43dea",
+      "gitBlobSha": "dcbb3fde9d4d00c4abcd665b33de7bb50dd07aa4",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/fika-notification-logging/TestNotificationLogging.cs",
+      "bytes": 11041,
+      "sha256": "dd6839a61b49729e90969bb637b1f143bc7b591872b62f1f4d6ef7fcec15db92",
+      "gitBlobSha": "d72ed3cc19346a28cc74847b9c82163cc6c7fd0c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/fika-notification-logging/build.py",
+      "bytes": 5794,
+      "sha256": "42fe65e600c6c6e4c600f95de42f47baf0e76eae1353e96aec9719f857565688",
+      "gitBlobSha": "ba353fa56d0ae9e077242518acca8a67cf8543e0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/InspectContracts.cs",
+      "bytes": 5653,
+      "sha256": "e6520ca0c2f8c87f369e53282417f4349e6d23cda50427e631d520419638a39c",
+      "gitBlobSha": "7ae7b926b606e4cfafc6553861b7591bfe554d92",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/LICENSE",
+      "bytes": 1078,
+      "sha256": "8fcb7e1b2c28b0fa9407d2b98ab2a774f987785563d7bfc5ca9e37ad0b49dce5",
+      "gitBlobSha": "0382fe6881215e6a8f613e92fd6e36bf056a8bb8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/MemoryGuard.cs",
+      "bytes": 1786,
+      "sha256": "7795e46290b59e2b8149a8bf8fad7c81d4aa89b4cf5795e1b76b959ebc4362f7",
+      "gitBlobSha": "2ef944167d7a4ec700788dfe401ac1ab16d5d97c",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/NativeContract.cs",
+      "bytes": 4593,
+      "sha256": "ebe7ad7348b15be54a3d1650441329a6a3ec88f9808cd8cf5c83df7e7d808369",
+      "gitBlobSha": "7cf841ccb27ff3f28bc3fcdfac951faa03b1753b",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/Plugin.cs",
+      "bytes": 2392,
+      "sha256": "60d371c407715f99a908bd59843e5de145034e585008035a60c55cb9bcbc85fd",
+      "gitBlobSha": "f84a5b3ebc6903ee9b7f5613ad89d83358ff9aac",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/README.md",
+      "bytes": 4654,
+      "sha256": "ef509bac4d83327ff107c647113b81ecaf5783b541f2e9c08bcfc379535d4bc4",
+      "gitBlobSha": "4523e8a0beba2f241a4ce0ed1a2a3a4c134000dc",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/TestMemoryGuard.cs",
+      "bytes": 5012,
+      "sha256": "7514a023e0705eaa4fe6be31d15bd359aa1d323050eea7ca33a9742fba472166",
+      "gitBlobSha": "d1db3ff9a9b8ce6bbfd596a97b589fb0905c15f0",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-memory-stability/build.py",
+      "bytes": 7972,
+      "sha256": "fcc2755c6f1431f4df47c3f0f876ea3d6d2c29bc574a81c36ff1e9edfc179979",
+      "gitBlobSha": "db2de6fdda8099ae611b0728fb2ce2f950b6bcbb",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/InspectContracts.cs",
+      "bytes": 8593,
+      "sha256": "ff0c604bb7a21db950fb469148c6c4882a33d5f311b501dd8396b33bacb29a70",
+      "gitBlobSha": "b29e390398ebbed808f806e06de434d7b779cf11",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/LICENSE",
+      "bytes": 1078,
+      "sha256": "8fcb7e1b2c28b0fa9407d2b98ab2a774f987785563d7bfc5ca9e37ad0b49dce5",
+      "gitBlobSha": "0382fe6881215e6a8f613e92fd6e36bf056a8bb8",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/LifecycleGuard.cs",
+      "bytes": 2032,
+      "sha256": "59028fa2948a7605a0d59f170a4674c40c8ec8e40b6cad36b4957d5791fbed1c",
+      "gitBlobSha": "6a5fade0ce02695a2bdc99aee7c7b286c2b14665",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/NativeContract.cs",
+      "bytes": 2655,
+      "sha256": "350154f2d33e0bcdd60640fbd3926b7eb752a6b034d99cd2c36d96a31c403dd5",
+      "gitBlobSha": "453236e8aa5734b0664abc9302486c2e331ce217",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/NativePins.cs",
+      "bytes": 1285,
+      "sha256": "5efe35b34114956f7d62c28e221ab63f3ddcb36a9d12beecca661c2c841a2a4e",
+      "gitBlobSha": "0b4819f6d62bfa0dcd35cc0d92b423b444b5741e",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/PREPATCH-PROFILE.json",
+      "bytes": 4279,
+      "sha256": "056b08a393910709d87d1bde6f0d1025f6d23b7cd048685bb34c966baafec52e",
+      "gitBlobSha": "0e2123f34efbd6ced34fcc38becad9e4ce2c458f",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/Plugin.cs",
+      "bytes": 2414,
+      "sha256": "0e3d473b264858d43e3649e4bea07b8b514695d637901abf4229600ba6f07de7",
+      "gitBlobSha": "d1dabbe5e66005d17468b59a0a8edf962af57625",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/README.md",
+      "bytes": 6154,
+      "sha256": "687fb1a8fa45a4e2eb5295cb6d2d5da544a390ad1ca7cc27a76c4ba3f4f416e6",
+      "gitBlobSha": "0fbd727c6c745dcf407f6c3126e54e419f0cb284",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/ReferenceFiles.cs",
+      "bytes": 4248,
+      "sha256": "1b59f4849ddb5e3ae0432474e3c2c10c11a36930bca4ecc48e2cd32a55ecf2cf",
+      "gitBlobSha": "da421b45fd418b7769fed4f46a93aef5d52d7f20",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/SemanticBody.cs",
+      "bytes": 2020,
+      "sha256": "ad98b4e6be589773b40834a49f10f8e7bdabee21f7838a782d94f84aec0dbfbb",
+      "gitBlobSha": "c7e563d31ae0368a172fc49c1ad81d5166fb51b7",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/TestPrefix.cs",
+      "bytes": 6199,
+      "sha256": "a82cfa98a5dab88ea3f863d9ec0cacb37b6ee14a79e2063b79c3643c27939cb5",
+      "gitBlobSha": "ac6d176b14ce0b48afdbcbe966f4f7180e932cef",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/TestReferenceFiles.cs",
+      "bytes": 6197,
+      "sha256": "2f5c541ccd73951ee2a34ce57a21bb782c71519ea5f53da542d639fb44013dce",
+      "gitBlobSha": "d1d5e6b0c8073fb6e0172197ebfdae85dfc132f5",
+      "gitMode": "100644"
+    },
+    {
+      "path": "host-stability/linux/mods/headless-render-stability/build.py",
+      "bytes": 8314,
+      "sha256": "e54de074f323790ded056c00b0e71cb7593d875c84fe3b772a2605cfb234ece4",
+      "gitBlobSha": "c44a1fb8b675e6141fb07d30a37ea45dcecd5c7d",
+      "gitMode": "100644"
+    }
+  ],
+  "excluded": [
+    "profiles",
+    "raw logs",
+    "private configuration and keys",
+    "Wine prefixes",
+    "proprietary reference libraries",
+    "generated host-fix binaries"
+  ],
+  "acceptance": "Fresh Windows and shared-raid checks pending"
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "compiler": {
+    "sdk": "9.0.316",
+    "referencePack": "9.0.18",
+    "cscSha256": "5993931852ca3cf11f7fde074d676f43413d1af0e4367839bcaffcc8e517cf2f"
+  },
+  "sptReferences": [
+    {
+      "name": "SPTarkov.Common.dll",
+      "sha256": "574536f16866250c435eaa9bb287227c9d3bbeb05a32fada89ea122830c68543"
+    },
+    {
+      "name": "SPTarkov.DI.dll",
+      "sha256": "fc35ee1dc6d0fa949157aae10264a2cdc5c3234c2a581b99103fa2efc99d6400"
+    },
+    {
+      "name": "SPTarkov.Reflection.dll",
+      "sha256": "5639317f0022cda33657b57b3a0172b52bc467f11939858eed058efc37baadbc"
+    },
+    {
+      "name": "SPTarkov.Server.Core.dll",
+      "sha256": "80ffc1ea8ffc8ed5fe117db5bdcf8df7b645a902b40d2a906c7a1d762afcb4c0"
+    },
+    {
+      "name": "SemanticVersioning.dll",
+      "sha256": "1ec4e9d7312678e23e40724207d871d0dd68a9518e39fe8165beb6e5f98b0961"
+    },
+    {
+      "name": "0Harmony.dll",
+      "sha256": "79db7c7a788f43f4242ca4cdc1cce20cb5c214b2255a5a91586340384f5e3ed3"
+    }
+  ],
+  "buildOptions": {
+    "deterministic": true,
+    "sourcePathMap": "/_/outlands",
+    "generatedSourcePathMap": "/_/build",
+    "nullable": "enable",
+    "languageVersion": "latest"
+  },
+  "fikaReferences": [
+    {
+      "name": "FikaShared.dll",
+      "sha256": "3b24e1a458ab7d9855c1cc2be5ca4865ee8d8be12e3ce30d448e3821581269ca"
+    },
+    {
+      "name": "FikaServer.dll",
+      "sha256": "64e01f21f0a460406d8ea24eb9fbedfbe2e10a973767ec6cbdda04626896e1d0"
+    }
+  ],
+  "projects": [
+    {
+      "project": "AiPopulationTuning",
+      "componentVersion": "0.2.1",
+      "artifact": "AiPopulationTuning/Codex.AiPopulationTuning.dll",
+      "sha256": "30db92b819328d5bcdf9112d3804390c68bac76bb74d0270d10a58ea2943874a",
+      "bytes": 28672,
+      "testOutput": "231 population checks passed",
+      "testSource": {
+        "path": "custom-tools/AiPopulationTuning/tests/TestPopulation.cs",
+        "sha256": "3a71b621220f746bb953f59f2cc0d55ae5b931c1809926c63e747fc086d4d97a"
+      },
+      "sources": [
+        {
+          "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningConfig.cs",
+          "sha256": "3851754deee4d63a9c37c4f8415461134fe4a601da09bef1e9ad768b4a147acc"
+        },
+        {
+          "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningMod.cs",
+          "sha256": "77d3e5791466cb46349fb072734e086eef1cdb0a3ee5f017b77e7950a530a4ac"
+        },
+        {
+          "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/AiPopulationTuningService.cs",
+          "sha256": "85f4acfd10d132d08d6df6588513299747ab26475e8bb8c0450ad50b44e392ef"
+        },
+        {
+          "path": "custom-tools/AiPopulationTuning/src/Codex.AiPopulationTuning/ModMetadata.cs",
+          "sha256": "da487a42fe064bbe9b1fc38e38b353d3adcd552a78770fc78a087dc671e89806"
+        }
+      ]
+    },
+    {
+      "project": "OpenScavTransits",
+      "componentVersion": "0.2.2",
+      "artifact": "OpenScavTransits/Codex.OpenScavTransits.dll",
+      "sha256": "7c253b5d0461cbc7bc8a4fb43f133b712206fbb1538837ed13dee1ef4449ec25",
+      "bytes": 37888,
+      "testOutput": "Trader availability checks passed",
+      "testSource": {
+        "path": "custom-tools/OpenScavTransits/tests/TestTraderAvailability.cs",
+        "sha256": "f3ed6d2abd52b3078896313fcd2970a43be99859e7db4dd5a429c8debce4a0e6"
+      },
+      "sources": [
+        {
+          "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/ModMetadata.cs",
+          "sha256": "7f20fa2793f73bd1ad7d634c90d1702e4d82dfc137f75fe0a51177630b3b6a53"
+        },
+        {
+          "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsConfig.cs",
+          "sha256": "193fb4283a293c72a0dc6f69fa9a6f8dde24227f39cfdb295bbdd71833aa759a"
+        },
+        {
+          "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsMod.cs",
+          "sha256": "9aa16dd2fe97ffde71b77fc8c7a98e1316d94bdbf34d85ce1c87fc6a65082446"
+        },
+        {
+          "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/OpenScavTransitsService.cs",
+          "sha256": "abe733574d44a4ce44f888b4a4a6938d88fa02468a76c12625294ae1e0ab3603"
+        },
+        {
+          "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/TraderAvailabilityPatches.cs",
+          "sha256": "81ab2673a4f9d804428af086568506547f2137a356ad47aedae065ea8bcd9529"
+        },
+        {
+          "path": "custom-tools/OpenScavTransits/src/Codex.OpenScavTransits/TraderAvailabilityService.cs",
+          "sha256": "62a92d1d02553ac4fc7801d56a48ebbb345de614a52fc90be4bf92bf1ff788df"
+        }
+      ]
+    },
+    {
+      "project": "LiveContent",
+      "componentVersion": "1.3.1",
+      "artifact": "LiveContent/Outlands.LiveContent.dll",
+      "sha256": "1370a6d9ae469bf18465f30720dab0caae16c3d791400348fd191f99bf277b76",
+      "bytes": 54272,
+      "testOutput": "5285 live content calendar/hostility checks passed.",
+      "testSource": {
+        "path": "host-kit/player-dashboard/mods/live-content/TestPolicy.cs",
+        "sha256": "73b66af70bc61eabc2b2b236100e24fa91177d1a2b193074ad7395f9572fd8de"
+      },
+      "sources": [
+        {
+          "path": "host-kit/player-dashboard/mods/live-content/LiveContent.cs",
+          "sha256": "932959442fd8e55a8e7d581f5dce443af165b9771057201013e2bde1f7ae17fc"
+        }
+      ]
+    },
+    {
+      "project": "SeasonalDateBoundary",
+      "componentVersion": "1.0.0",
+      "artifact": "SeasonalDateBoundary/Outlands.SeasonalDateBoundary.dll",
+      "sha256": "747d0669e86ce43032568fac463fe1e00abb17a982f1320e2a29b33fe9ed02e5",
+      "bytes": 10240,
+      "testOutput": "10155 native seasonal date checks passed, including the final tick of December 31 and patch removal.",
+      "testSource": {
+        "path": "custom-tools/SeasonalDateBoundary/TestBoundary.cs",
+        "sha256": "f1d2d54f0df0190f410abe1e29aee89985f4399d812c1f75a585a99c8e598953"
+      },
+      "sources": [
+        {
+          "path": "custom-tools/SeasonalDateBoundary/SeasonalDateBoundary.cs",
+          "sha256": "434d90691edef0a6dcf372f9bc5b4d98e09e73e366c5bcf94e5473079b22b9c1"
+        }
+      ]
+    }
+  ],
+  "deployed": false,
+  "release": "0.5.15-rc.1",
+  "scope": "Reviewed authored server modules only; built against pinned operator-supplied SPT/Fika libraries; no deployment.",
+  "reproducibleBuildsVerified": 2,
+  "notes": [
+    "AI, OpenScav and LiveContent component versions identify reviewed source and intentionally differ from installed versions. Actual method outputs match the reviewed runtime. Seasonal DLL exactly reproduces installed patch.",
+    "Population/trader internal helpers use exact production source in test assemblies; separate actual packaged-DLL tests passed.",
+    "Pinned SPT 4.0.13 ConfigServer deprecation warnings are expected; SPT 4.1 is unsupported."
+  ]
+}

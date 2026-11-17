@@ -1,0 +1,33 @@
+name: node01-player-dashboard
+services:
+  dashboard:
+    image: node01/spt-player-dashboard:0.1.0
+    build:
+      context: ${DASHBOARD_SOURCE_DIR:-.}
+    container_name: node01-player-dashboard
+    restart: unless-stopped
+    init: true
+    network_mode: host
+    user: "1000:1000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    environment:
+      DASHBOARD_CONFIG_FILE: /run/config/dashboard.json
+      FIKA_API_KEY_FILE: /run/secrets/fika_api_key
+    volumes:
+      - ${DASHBOARD_SOURCE_DIR:-.}/deployment/config.json:/run/config/dashboard.json:ro
+      - ${DASHBOARD_SOURCE_DIR:-.}/deployment/fika_api_key:/run/secrets/fika_api_key:ro
+      - ${DASHBOARD_SOURCE_DIR:-.}/deployment/downloads:/run/downloads:ro
+      - ${DASHBOARD_SOURCE_DIR:-.}/deployment/public-state:/run/public-state:ro
+    healthcheck:
+      test: [CMD, python3, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3010/healthz', timeout=3).read()"]
+      interval: 20s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: "3"}

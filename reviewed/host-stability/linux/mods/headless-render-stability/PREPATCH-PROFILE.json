@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "description": "Exact owned SPT 4.0.13 / Fika Headless 1.4.13 prepatch profile; private game dumps are verification inputs and are not redistributed.",
+  "patcherFiles": {
+    "MoreBotsPrepatch.dll": "77ce3c405c87c582de6b976de8d5a4efa46257fec5c5623e7d49fb669fd23068",
+    "spt-prepatch.dll": "b39e30ae28d584e2e3e6e2f2ec9dcd825a785f4b9a6263f144d869371cc2e7a8",
+    "WTT-ContentBackportPatcher/WTT-ContentBackportPatcher.dll": "645d3693d57964f3e7df4788ab00c30138761a237799312cf42a9d9437d58123",
+    "UnityToolkit/System.Runtime.CompilerServices.Unsafe.dll": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297",
+    "UnityToolkit/UnityToolkit-Prepatcher.dll": "aae1be1b5292aa1b468f154dcd1c28fcc557a7557eb2f27fd83cb1b1d0a13eef"
+  },
+  "pluginPresenceFiles": {
+    "spt/spt-common.dll": "c37586af07801bbd3445bc5691bc1299d391005959cac8ec2a6f171758cc7b42",
+    "spt/spt-reflection.dll": "50b6b6b2ffc3110734ff890c6dd08daf7814f6e37d1edb5119f15cb87382ab5b",
+    "spt/spt-core.dll": "2b223747ec8e6b84947d96aac4ff3875cbdf6e130f0d1932399cfff8d382c4f3",
+    "spt/spt-custom.dll": "f08e8b6d4d23bd473f94bbe2519325e6c00de43988a54d7391b0e46873eaf7d4",
+    "spt/spt-singleplayer.dll": "4d5aaedb358665f315030cfb32eb33de2225314b3bd826f956abea1ab64d939c",
+    "MoreBotsAPI/MoreBotsPlugin.dll": "6f8792812b745f1c3ee0b216059e934c7987c136940d89887774ed64df192ee6",
+    "WTT-ContentBackportClient/WTT-ContentBackportClient.dll": "35db8dd0609db696dd1e19dfdaf28e783eff7c993ce91cc9ca3783249e4a8919"
+  },
+  "fileOnlyFikaReferences": {
+    "Fika.Headless.dll": "91f3830609a659a0b54ea90c9f5dd2929807ce72c2edb3cc2b07992f74048dd3",
+    "Fika.Core.dll": "6b56f43ac9fe6296537be8fbfe2f78da36da73842540602687ba9baba51f938b"
+  },
+  "proof": {
+    "independentFreshPrefixes": true,
+    "independentFreshProcesses": true,
+    "sameInputs": true,
+    "identicalLoadedPins": true,
+    "identicalPatchedAssemblySha256": true,
+    "identicalPatcherExecutionOrder": true,
+    "allSemanticComparisonsEqual": true,
+    "allOnlyProbeAwake": true,
+    "loadedPins": {
+      "BOUNDED_RESOLVED": "True",
+      "LOADED_MVID": "ad47400a-25db-462c-bf0a-531df654c3c3",
+      "GAME_SHA256": "faef6f0b9f142f9d047495ec3dccfd5d6974ac048368dc7045955cf54b117982",
+      "FIKA_SHA256": "91f3830609a659a0b54ea90c9f5dd2929807ce72c2edb3cc2b07992f74048dd3",
+      "METHOD_IL_SHA256": "91212f98ae0965473efff2a23da7e5e1709963e8fa9f3bd624f61d707dff3329",
+      "LOADED_LOCATION_EMPTY": true,
+      "MEMORY_SETTER_IL_SHA256": "9cefb6332dda8ce31a58ca559b79ddffb197b6600b1071d48878709d07943b2b",
+      "FIKA_UPDATE_IL_SHA256": "9f88e9985ee11241bfed4903ad397ebd5e14384648ef0ba4d4cc3154ebfdbf13",
+      "FIKA_CLEANUP_IL_SHA256": "9f13176ef1b676b21de02c7fa09c7d4413804c54e7aa0ff4dd64c9abc213b6f3",
+      "FIKA_LOADED_MVID": "7c3ef75d-67ac-4f70-8d13-3244c686b5b0",
+      "FIKA_MEMORY_PINS": "True",
+      "SUCCESS": "True"
+    },
+    "patchedAssemblySha256": "f12d05b933e942503e0dc509c03f999dea452046f81da69b9bb9f2bd1ca182f1",
+    "patcherExecutionOrder": [
+      "[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]",
+      "[Info   :   BepInEx] Patching [Assembly-CSharp] with [MoreBotsAPI.Prepatch.WildSpawnTypePatch]",
+      "[Info   :   BepInEx] Patching [Assembly-CSharp] with [SPT.PrePatch.SPTPrePatcher]",
+      "[Info   :   BepInEx] Patching [System.Runtime.CompilerServices.Unsafe] with [UnityToolkit.Prepatcher.Patcher]",
+      "[Info   :   BepInEx] Patching [Assembly-CSharp] with [ContentBackportPatcher.EnvironmentUiTypePatch]"
+    ],
+    "methodProof": [
+      {
+        "method": "RenderQueue.method_0",
+        "canonicalSha256": "176fc6d6145461530c1ca3b28dfa17157cba2bd1f3b47ce6d9f57b00653ec064",
+        "instructionCount": 23,
+        "tokenOperandChanges": 3,
+        "loadedIlSha256": "91212f98ae0965473efff2a23da7e5e1709963e8fa9f3bd624f61d707dff3329"
+      },
+      {
+        "method": "MemoryControllerClass.set_GCEnabled",
+        "canonicalSha256": "ca371d33d44e43c345b21c669442e2ff9b01f0a4bd3719debb832d8d07fa3ef8",
+        "instructionCount": 46,
+        "tokenOperandChanges": 16,
+        "loadedIlSha256": "9cefb6332dda8ce31a58ca559b79ddffb197b6600b1071d48878709d07943b2b"
+      }
+    ],
+    "containersRemoved": true,
+    "cleanExitClaimed": false
+  }
+}

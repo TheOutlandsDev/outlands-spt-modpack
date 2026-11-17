@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101514" />
+    <meta name="description" content="Live SPT and Fika player presence, raids, and headless client health on node-01." />
+    <title>node-01 · Raid control</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23151c1a'/%3E%3Cpath d='M10 29V11h5l10 12V11h5v18h-5L15 17v12z' fill='%23ddb97c'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#overview" aria-label="node-01 overview">
+          <span class="brand-mark" aria-hidden="true">n<span>1</span></span>
+          <span class="brand-name">node-01<span class="brand-caption">SPT / FIKA HOST</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Dashboard sections">
+          <a class="active" href="#overview">Overview</a>
+          <a href="#players-section">Players</a>
+          <a href="#raids-section">Raids</a>
+          <a href="/play/">Play Outlands ↗</a>
+        </nav>
+        <div class="topbar-end">
+          <span class="private-label"><span aria-hidden="true">◈</span> PRIVATE NETWORK</span>
+          <a id="dockhand-link" class="external-link hidden" rel="noopener noreferrer" target="_blank" title="Local host controls. Open this link on node-01 itself.">Dockhand (on node-01) <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <main id="overview">
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> HOST OPERATIONS</div>
+            <h1 id="page-title">Raid control<span class="title-period">.</span></h1>
+            <p class="page-description">Your players, raids, and headless host. All in one place.</p>
+          </div>
+          <div class="refresh-area">
+            <div class="freshness">
+              <span id="connection-badge" class="status-pill neutral"><span class="status-dot"></span><span id="connection-label">Connecting</span></span>
+              <span id="last-updated" class="muted small">Waiting for the first update</span>
+            </div>
+            <button class="icon-button" id="refresh-button" type="button" aria-label="Refresh server status" title="Refresh now">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M4 17v-5h5"/><path d="M6.1 7.1a7 7 0 0 1 11.5-1L20 9M4 15l2.4 2.9a7 7 0 0 0 11.5-1"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <div id="error-banner" class="notice hidden" role="status">
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <div><strong id="error-title">Status unavailable</strong><p id="error-detail">Trying again in a few seconds.</p></div>
+        </div>
+
+        <section id="client-update-notice" class="notice hidden" aria-live="polite" aria-labelledby="client-update-title">
+          <span class="notice-icon" aria-hidden="true">↻</span>
+          <div><strong id="client-update-title">Play Outlands before your next raid</strong><p id="client-update-message"></p></div>
+        </section>
+
+        <section class="maintenance-notice" aria-labelledby="maintenance-title" aria-live="polite">
+          <div><span class="eyebrow">PLANNED MAINTENANCE</span><h2 id="maintenance-title">Daily restart · 5:00 AM Eastern</h2><p id="maintenance-message">Checking the maintenance schedule.</p></div>
+          <div class="maintenance-timing"><span id="maintenance-state" class="small muted">Checking</span><span id="maintenance-next" class="small muted"></span></div>
+        </section>
+
+        <section class="content-calendar operations-board" aria-labelledby="content-title">
+          <div class="operations-heading"><div><div class="eyebrow">OUTLANDS LIVE · OPERATIONS</div><h2 id="content-title">Content calendar</h2></div><span id="content-mode" class="status-pill neutral">Checking</span></div>
+          <p id="content-detail">Checking today's theme.</p>
+          <div id="content-days" class="content-days" aria-label="Choose an operation day"></div>
+          <div id="content-briefing" class="operation-briefing hidden"><span id="content-campaign" class="eyebrow"></span><p id="content-story"></p></div>
+          <div id="content-operations" class="operation-grid"></div>
+          <div id="content-challenges" class="squad-challenges hidden"><div><h3>Squad challenges</h3><p class="small muted">Optional goals for your group. Self assessed; no automatic tracking or extra quest payouts.</p></div><ol id="content-goals"></ol></div>
+          <p id="content-infection" class="small muted"></p>
+          <p id="content-activation" class="small muted">Changes activate after idle maintenance at 5 AM Eastern. Scav War remains off. Seasonal details appear after host verification.</p>
+        </section>
+
+        <section class="content-calendar" aria-labelledby="diagnostics-title">
+          <div class="eyebrow">HEADLESS PERFORMANCE</div>
+          <h2 id="diagnostics-title">Raid diagnostics</h2>
+          <p id="diagnostics-state">Checking headless measurements.</p>
+          <dl class="diagnostic-values">
+            <div><dt>Simulation rate</dt><dd id="diag-fps">—</dd></div>
+            <div><dt>Frame p95</dt><dd id="diag-p95">—</dd></div>
+            <div><dt>Alive AI</dt><dd id="diag-alive">—</dd></div>
+            <div><dt>Active AI</dt><dd id="diag-active">—</dd></div>
+            <div><dt>Sleeping AI</dt><dd id="diag-sleeping">—</dd></div>
+            <div><dt>Bots with a target</dt><dd id="diag-targets">—</dd></div>
+          </dl>
+          <p id="diagnostics-detail" class="small muted">Counts come from the headless bot registry. A target does not by itself confirm shots or hits.</p>
+        </section>
+
+        <section class="metric-grid" aria-label="Live server totals">
+          <article class="metric-card">
+            <div class="metric-top"><span>Reported online</span><span class="metric-symbol mint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 4v2"/></svg></span></div>
+            <div class="metric-value" id="online-count">—</div>
+            <div class="metric-description"><span class="mini-dot mint-dot"></span> Fika player presence</div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span>Players in raid</span><span class="metric-symbol amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v4m0 10v4M3 12h4m10 0h4"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span></div>
+            <div class="metric-value" id="in-raid-count">—</div>
+            <div class="metric-description">Currently deployed</div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span>Active raids</span><span class="metric-symbol blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg></span></div>
+            <div class="metric-value" id="raid-count">—</div>
+            <div class="metric-description">Live Fika sessions</div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span>Headless ready</span><span class="metric-symbol violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4M9 9h6v6H9z"/></svg></span></div>
+            <div class="metric-value" id="headless-count">—</div>
+            <div class="metric-description" id="headless-metric-description">Available to host a raid</div>
+          </article>
+        </section>
+
+        <div class="dashboard-grid">
+          <div class="main-column">
+            <section class="panel player-panel" id="players-section" aria-labelledby="players-title">
+              <div class="panel-heading">
+                <div class="heading-group"><h2 id="players-title">Player presence</h2><span class="count-chip" id="player-list-count">—</span></div>
+                <span class="panel-caption"><span class="mini-dot mint-dot"></span> Live presence</span>
+              </div>
+              <div class="table-scroll">
+                <table class="player-table">
+                  <thead><tr><th scope="col">Player</th><th scope="col">Status</th><th scope="col">Location</th><th scope="col" class="seen-column">Last seen</th></tr></thead>
+                  <tbody id="players-body"></tbody>
+                </table>
+              </div>
+              <div id="players-empty" class="empty-state">
+                <div class="empty-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="16" cy="11" r="5"/><path d="M6 28v-3a10 10 0 0 1 20 0v3M25 7a5 5 0 0 1 0 8M29 20a8 8 0 0 1 2 5"/></svg></div>
+                <h3 id="players-empty-title">Listening for players</h3>
+                <p id="players-empty-detail">Connecting to your Fika server.</p>
+              </div>
+              <div class="panel-footnote">Fika reports player presence over WebSocket. Abnormal disconnects can take time to clear. Headless clients are shown separately.</div>
+            </section>
+
+            <section class="panel raids-panel" id="raids-section" aria-labelledby="raids-title">
+              <div class="panel-heading"><div class="heading-group"><h2 id="raids-title">Active raids</h2><span id="raid-list-count" class="count-chip">—</span></div><span class="panel-caption">Session overview</span></div>
+              <div id="raid-list" class="raid-list"></div>
+              <div id="raids-empty" class="empty-state compact">
+                <div class="empty-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="3"/><path d="M16 1v7m0 16v7M1 16h7m16 0h7"/></svg></div>
+                <h3 id="raids-empty-title">Waiting for raid status</h3>
+                <p id="raids-empty-detail">Connecting to your Fika server.</p>
+              </div>
+            </section>
+
+            <section class="panel activity-panel" id="activity-section" aria-labelledby="activity-title">
+              <div class="panel-heading"><h2 id="activity-title">Recent activity</h2><span class="panel-caption">Observed by this dashboard</span></div>
+              <ol id="activity-list" class="activity-list"></ol>
+              <div id="activity-empty" class="activity-empty"><span class="mini-dot"></span> Player and raid changes will appear here as they happen.</div>
+            </section>
+          </div>
+
+          <aside class="side-column" aria-label="Host details">
+            <section class="panel host-panel" aria-labelledby="host-title">
+              <div class="panel-heading"><h2 id="host-title">Host status</h2><span id="host-overall" class="status-pill neutral"><span class="status-dot"></span><span>Checking</span></span></div>
+              <div class="host-identity"><span class="host-device" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="7" y="3" width="18" height="26" rx="3"/><path d="M11 9h10m-10 5h10m-10 5h5"/><circle cx="21" cy="24" r="1" fill="currentColor" stroke="none"/></svg></span><div><h3 id="server-name">node-01</h3><span class="muted small" id="server-version">SPT / Fika</span></div><span class="host-uptime" id="host-uptime">—</span></div>
+              <ul id="service-list" class="service-list"></ul>
+              <p id="services-empty" class="service-empty">Waiting for service health.</p>
+            </section>
+
+            <section class="panel headless-panel" aria-labelledby="headless-title">
+              <div class="panel-heading"><h2 id="headless-title">Headless clients</h2><span class="panel-caption" id="headless-total">— clients</span></div>
+              <div id="headless-list" class="headless-list"></div>
+              <div id="headless-empty" class="side-empty">Waiting for headless status.</div>
+              <div class="headless-note"><span aria-hidden="true">↳</span><span>Ready clients can host your next raid.</span></div>
+            </section>
+
+            <section class="panel connection-panel" aria-labelledby="connect-title">
+              <div class="connection-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 15l6-6M7 17l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 8a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-1 1" transform="translate(2 0) scale(.85)"/></svg></div>
+              <span class="eyebrow">JOIN YOUR SERVER</span>
+              <h2 id="connect-title">Squad connection</h2>
+              <p>Paste this address into the SPT launcher’s server setting.</p>
+              <label class="field-label" for="launcher-url">LAUNCHER SERVER URL</label>
+              <div class="copy-field"><input id="launcher-url" type="text" readonly value="" placeholder="Waiting for server address" aria-describedby="connection-note" spellcheck="false" /><button id="copy-url" type="button" aria-label="Copy launcher server URL" title="Copy address" disabled><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4"/></svg></button></div>
+              <div class="connection-note" id="connection-note"><span class="mini-lock" aria-hidden="true">◈</span><span>Tailscale connection required.</span></div>
+              <div class="client-download">
+                <span class="field-label">CLIENT UPDATES</span>
+                <div class="client-download-links"><a class="external-link" href="/downloads/outlands-client-updater.zip" download>Download Play Outlands 1.2.0 <span aria-hidden="true">↓</span></a><a class="small muted" href="/downloads/outlands-client-updater.sha256">SHA-256</a></div>
+                <p>Extract the ZIP and run Install Play Outlands.cmd once. Then use the Play Outlands desktop shortcut to check updates and open the SPT launcher. Tailscale must be connected.</p>
+                <p id="client-bundle-status">Checking the current client bundle.</p>
+                <p>Remote Quests is included: accept new quests remotely; turn in quests and items where the trader is active.</p>
+              </div>
+            </section>
+          </aside>
+        </div>
+
+        <footer class="footer"><div><span class="footer-dot"></span> node-01 <span class="footer-separator">/</span> SPT &amp; Fika operations</div><span>Read-only dashboard <span class="footer-separator">·</span> Refreshes every 5 seconds</span></footer>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

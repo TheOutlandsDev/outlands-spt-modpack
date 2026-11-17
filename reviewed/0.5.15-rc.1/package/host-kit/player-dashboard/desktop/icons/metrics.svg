@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">Node-01 metrics</title>
+  <rect x="8" y="8" width="112" height="112" rx="25" fill="#171e1c" stroke="#41554c" stroke-width="2"/>
+  <path d="M31 20h27" stroke="#d9b67a" stroke-width="3" stroke-linecap="round"/>
+  <rect x="27" y="75" width="15" height="24" rx="4" fill="#d9b67a"/>
+  <rect x="50" y="66" width="15" height="33" rx="4" fill="#d9b67a"/>
+  <rect x="73" y="56" width="15" height="43" rx="4" fill="#d9b67a"/>
+  <path d="M26 54h11l10-15 12 20 15-28 13 15h15" fill="none" stroke="#83cdb1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 105h76" stroke="#61776b" stroke-width="3" stroke-linecap="round"/>
+</svg>

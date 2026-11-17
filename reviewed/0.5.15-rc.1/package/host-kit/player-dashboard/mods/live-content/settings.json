@@ -1,0 +1,14 @@
+{
+  "SchemaVersion": 1,
+  "Enabled": true,
+  "TimeZone": "America/New_York",
+  "RolloverHour": 5,
+  "NormalInfection": 15,
+  "GroundZeroInfection": 10,
+  "LabInfection": 60,
+  "HotspotInfection": 30,
+  "MaxCrowdSize": 6,
+  "CrowdCooldownSeconds": 180,
+  "ReinforcementWavesEnabled": true,
+  "SeasonalEvent": "Christmas"
+}

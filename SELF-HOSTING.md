@@ -7,7 +7,7 @@ versions. Downloaded third-party mods retain their individual terms.
 
 ## Reconstruct the public baseline
 
-Follow [installer setup](../installer/README.md), choose **SelfHost**, and use its
+Follow [installer setup](installer/README.md), choose **SelfHost**, and use its
 matching release ZIP, author-download plan and installation lock. Supply your
 own compatible SPT 4.0.13 / EFT 0.16.9.40087 base. Keep the game, installer cache,
 backups and runtime separate from your public Git checkout.

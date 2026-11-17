@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-16",
+  "passed": true,
+  "scannedFilesOrArchiveMembers": 1490,
+  "knownPrivateValueLabelsChecked": [
+    "headless_ProfileId",
+    "headless_BackendUrl",
+    "private_host_address",
+    "fika_api_key",
+    "private_workspace_path"
+  ],
+  "knownPrivateValueMatches": 0,
+  "privateAddressPatternMatches": 0,
+  "nestedArchivesIncluded": true,
+  "copiedBackendEvidenceReviewed": true,
+  "rawOperationalLogsIncluded": false,
+  "profilesIncluded": false,
+  "scope": "Copied package/archive/evidence plus wrapper/index; known current host values and private-IP patterns. Generated manifests contain relative paths/hashes only. This is not universal secret detection."
+}

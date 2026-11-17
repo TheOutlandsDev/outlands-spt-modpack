@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "seasonalEvent": "Christmas",
+  "previousPreset": "Outlands 0.5.13 Halloween",
+  "files": [
+    {
+      "path": "SPT/SPT_Data/configs/weather.json",
+      "changes": [
+        {
+          "path": [
+            "overrideSeason"
+          ],
+          "expected": null,
+          "value": 2,
+          "previous": [
+            1
+          ]
+        }
+      ],
+      "expectedSemanticSha256": "56b3221773700f79c26647a23815a2dadec77a2a592618d4267dae610aa1f691"
+    },
+    {
+      "path": "SPT/SPT_Data/configs/seasonalevents.json",
+      "changes": [
+        {
+          "path": [
+            "events",
+            0,
+            "enabled"
+          ],
+          "expected": true,
+          "value": false
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "endDay"
+          ],
+          "expected": "9",
+          "value": "31"
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "endMonth"
+          ],
+          "expected": "11",
+          "value": "12"
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "settings",
+            "enableSummoning"
+          ],
+          "expected": true,
+          "value": false
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "settings",
+            "removeEntryRequirement"
+          ],
+          "expected": [
+            "laboratory"
+          ],
+          "value": []
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "settings",
+            "replaceBotHostility"
+          ],
+          "expected": true,
+          "value": false
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "settings",
+            "zombieSettings",
+            "enabled"
+          ],
+          "expected": false,
+          "value": false,
+          "previous": [
+            true
+          ]
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "settings",
+            "zombieSettings",
+            "mapInfectionAmount"
+          ],
+          "expected": {
+            "Sandbox": 25,
+            "factory4": 50,
+            "laboratory": 100,
+            "Woods": 60,
+            "bigmap": 0,
+            "Shoreline": 50,
+            "Interchange": 0,
+            "RezervBase": 50,
+            "Lighthouse": 50,
+            "TarkovStreets": 50
+          },
+          "value": {
+            "Sandbox": 0,
+            "factory4": 0,
+            "laboratory": 0,
+            "Woods": 0,
+            "bigmap": 0,
+            "Shoreline": 0,
+            "Interchange": 0,
+            "RezervBase": 0,
+            "Lighthouse": 0,
+            "TarkovStreets": 0,
+            "sandbox_high": 0
+          },
+          "previous": [
+            {
+              "Sandbox": 25,
+              "factory4": 50,
+              "laboratory": 100,
+              "Woods": 60,
+              "bigmap": 50,
+              "Shoreline": 50,
+              "Interchange": 50,
+              "RezervBase": 50,
+              "Lighthouse": 50,
+              "TarkovStreets": 50,
+              "sandbox_high": 25
+            }
+          ]
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "startDay"
+          ],
+          "expected": "28",
+          "value": "1"
+        },
+        {
+          "path": [
+            "events",
+            0,
+            "startMonth"
+          ],
+          "expected": "10",
+          "value": "1"
+        },
+        {
+          "path": [
+            "events",
+            1,
+            "enabled"
+          ],
+          "expected": true,
+          "value": true,
+          "previous": [
+            false
+          ]
+        },
+        {
+          "path": [
+            "events",
+            1,
+            "startDay"
+          ],
+          "expected": "13",
+          "value": "1"
+        },
+        {
+          "path": [
+            "events",
+            1,
+            "startMonth"
+          ],
+          "expected": "12",
+          "value": "1"
+        },
+        {
+          "path": [
+            "events",
+            2,
+            "enabled"
+          ],
+          "expected": true,
+          "value": false
+        },
+        {
+          "path": [
+            "events",
+            3,
+            "enabled"
+          ],
+          "expected": true,
+          "value": false
+        },
+        {
+          "path": [
+            "events",
+            4,
+            "enabled"
+          ],
+          "expected": true,
+          "value": false
+        },
+        {
+          "path": [
+            "events",
+            4,
+            "settings"
+          ],
+          "expected": {
+            "forceSeason": 2,
+            "removeEntryRequirement": [
+              "laboratory"
+            ],
+            "replaceBotHostility": true,
+            "zombieSettings": {
+              "disableBosses": [
+                "laboratory"
+              ],
+              "disableWaves": [],
+              "enabled": true,
+              "mapInfectionAmount": {
+                "laboratory": 100
+              }
+            }
+          },
+          "value": {
+            "forceSeason": 2,
+            "removeEntryRequirement": [],
+            "replaceBotHostility": false,
+            "zombieSettings": {
+              "disableBosses": [
+                "laboratory"
+              ],
+              "disableWaves": [],
+              "enabled": false,
+              "mapInfectionAmount": {
+                "laboratory": 0
+              }
+            },
+            "enableSummoning": false
+          }
+        }
+      ],
+      "expectedSemanticSha256": "629b964dff3f81ca8c99c85e19bf81329b5ed81a2b91aa81c767368e9a320951"
+    }
+  ]
+}

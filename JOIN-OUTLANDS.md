@@ -14,7 +14,7 @@
    node-01: 351 managed files plus the five required mod dependencies/patchers.
    Run this installer once even if you used the older bootstrap: the WTT base
    patcher changed. An updater-only run correctly refuses that old base.
-5. The installer includes Play Outlands 1.4.0. You may also download Play Outlands from the public [host kit](../host-kit/README.md) or the
+5. The installer includes Play Outlands 1.4.0. You may also download Play Outlands from the public [host kit](Play-Outlands-Public-1.4.0.zip) or the
    approved host's private dashboard. Public bootstrap users need the host's
    private `server-profile.json` beside the updater; it is not a password or an
    access grant. Use the host's matching reviewed policy and base-file guidance.
