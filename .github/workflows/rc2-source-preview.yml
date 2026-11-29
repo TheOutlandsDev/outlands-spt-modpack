@@ -1,0 +1,29 @@
+name: RC2 source preview integrity
+on:
+  push:
+    paths:
+      - 'source-previews/**'
+      - '.github/workflows/rc2-source-preview.yml'
+  pull_request:
+    paths:
+      - 'source-previews/**'
+      - '.github/workflows/rc2-source-preview.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the preview inventory and file hashes
+        working-directory: source-previews/0.5.15-rc.2
+        shell: bash
+        env:
+          LC_ALL: C
+        run: |
+          test -z "$(find . -type l -print -quit)"
+          diff -u <(find . -type f ! -path './SHA256SUMS' -printf '%P\n' | sort) \
+            <(sed -E 's/^[a-f0-9]{64}  //' SHA256SUMS | sort)
+          sha256sum --strict --check SHA256SUMS
