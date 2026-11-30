@@ -1,58 +1,56 @@
-# Host your own Outlands setup
+# Host your own Outlands SPT server
 
-You may run your own independent server using the public original code and
-installer. You do not need access to the maintained Outlands server to self-host.
-Your players still need legitimate compatible game/SPT installations and matching
-versions. Downloaded third-party mods retain their individual terms.
+Use the **0.5.14 SelfHost** setup for an independent server and the matching
+**0.5.14 Client** setup for players. Each installation needs a legitimate
+compatible **SPT 4.0.13 / EFT 0.16.9.40087** base. The release pins Fika Core
+**2.2.5**, Fika Server author release **2.2.4**, and Fika Headless **1.4.13**.
+Independent operators arrange their own accounts, access and networking.
 
-## Reconstruct the public baseline
+## Install the matching host and client
 
-Follow [installer setup](installer/README.md), choose **SelfHost**, and use its
-matching release ZIP, author-download plan and installation lock. Supply your
-own compatible SPT 4.0.13 / EFT 0.16.9.40087 base. Keep the game, installer cache,
-backups and runtime separate from your public Git checkout.
+1. Get [Client + SelfHost 0.5.14](README.md#current-download). Extract the ZIP
+   outside the game folders and close the game, launcher and any server
+   processes for the installation you are preparing.
+2. Open **Start-Outlands-SelfHost.cmd**. Choose **D** to download and check the
+   required files. Point the helper at a dedicated compatible SPT folder for
+   the server and headless role. Keep that folder separate from your human
+   Client folder, even if both are on the same machine.
+3. Open the helper again and choose **I**. Check the target folder. Continue
+   without entering **INSTALL** to preview the changes, or type **INSTALL** to
+   apply them. Open the helper again and use **V** to verify the installation.
+4. Prepare your own player Client installation with **Start-Outlands-Client.cmd**.
+   Have each player use that same Client release and supply their own compatible
+   game base.
 
-The 0.5.9 reconstruction uses node-01's active 2026.10.24.3 baseline. It builds
-five WTT DLLs from pinned author source; those exact builds now run on node-01.
-SelfHost installs 2508 files, including the headless role, server mods and
-Outlands modules. Client installs 356 files and omits headless-only plugins. Use
-separate SelfHost and human Client folders. The installer applies twelve narrow
-seasonal configuration changes; it never ships the game's base configuration
-documents. Halloween, infected maps/fall settings, AI tuning, automatic Scav War
-and remote quest acceptance with local-only turn-ins match the hosted setup.
+The [0.5.14 publication record](PUBLICATION-0.5.14.json) lists **2,509 SelfHost
+files** and the package checksum. Its seasonal defaults are winter and
+Christmas, with Halloween, infected spawns and Scav War disabled. Some bundled
+guides still describe older versions or settings. Follow this page for 0.5.14.
 
-The included host kit supplies the dashboard, maintenance/updater source and
-Docker references. Prebuilt original modules and fixed policies are already in
-the installer; rebuilding authored code is optional development work. Changing
-DLLs or managed settings creates a new baseline: generate and review a new human
-inventory, updater policy and server role policy together before distributing it.
-Keep the supplied hashes when using the unmodified release. Four private host
-identity templates must be configured for your own environment; public settings
-intentionally do not include node-01's API key, profiles, host paths or addresses.
+The host kit includes dashboard and updater source, maintenance tools and Docker
+references. The supplied packages include the original modules and managed
+policies. If you change DLLs or managed settings, review and regenerate the
+matching Client inventory and host policies before distributing your changes.
 
-## Network and ownership
+## Configure your private host
 
-Install Tailscale on your own host and players. Configure the backend listener,
-advertised server URL and headless connection for your host's interface/address.
-The backend and raid host can be separate machines; each must advertise its own
-reachable address. Use your own Fika headless profile and verify ownership with a
-legitimate EFT install on the headless machine. Never copy another operator's
-profile, API key, Wine prefix, launcher credentials or certificate private key.
+- Use your own server address, Fika headless identity and legitimate game
+  installation. Configure the backend listener, advertised server URL and
+  headless network settings for your environment. The package has four private
+  host identity templates for your own settings. If you split the backend and
+  headless across machines, each must advertise an address players can reach.
+- Choose who can reach the backend and raid host. If using Tailscale, approve
+  the relevant users and devices and limit access to the necessary services.
+  Keep admin tools private and share the player connection profile only with
+  approved players.
+- Keep profiles, saves, server credentials and runtime data outside your public
+  checkout. Back up profiles and configuration before changing versions.
 
-Approve the users/devices that may play, and grant access only to the game
-backend TCP port, raid host UDP port and read-only player portal that you choose.
-The reference deployment uses TCP 6969, UDP 25565 and private HTTPS 8446. Keep
-Docker/Dockhand/admin consoles local or operator-only. Review your Tailscale
-policy: membership alone is not the intended authorization boundary. This guide
-does not change firewall, Tailscale settings, account roles or access grants.
+Start the SPT backend first and confirm the expected mods load. Start the
+headless client and check that Fika reports Ready. Then test a remote player's
+connection, a shared Ground Zero raid, both players extracting, saved progress
+and a second raid. Record the exact build and results when sharing a walkthrough.
 
-Start the backend, confirm the approved mod/policy load output, then start the
-headless client and wait for Ready. Publish your private connection profile only
-to approved players. Make profile/config backups before changing versions. Test
-local launch, a remote player, asset transfer, a shared Ground Zero raid,
-extraction/save persistence, headless relaunch and a second raid.
-
-References: [Fika headless requirements](https://wiki.project-fika.com/advanced-features/headless-client/remote-headless-client),
-[Tailscale device approval](https://tailscale.com/docs/features/access-control/device-management/device-approval),
-[machine sharing](https://tailscale.com/docs/features/sharing), and
-[access controls](https://tailscale.com/docs/features/access-control).
+[Fika headless setup](https://wiki.project-fika.com/advanced-features/headless-client/remote-headless-client) ·
+[Tailscale device approval](https://tailscale.com/docs/features/access-control/device-management/device-approval) ·
+[Tailscale access controls](https://tailscale.com/docs/features/access-control)

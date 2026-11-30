@@ -1,20 +1,25 @@
 # Outlands video links and recording checklist
 
-Use https://github.com/TheOutlandsDev/outlands-spt-modpack as the main video link.
-Use https://discord.gg/cNqhhUdFW for access requests and community help.
-Link the join and self-host guides so viewers can choose their intended path.
+Use [Start here](README.md#start-here) as the setup link in your video description.
+Viewers can [join the maintained server](JOIN-OUTLANDS.md),
+[host for their own group](SELF-HOSTING.md), or [watch the raid series](videos/README.md).
+Use [Outlands Discord](https://discord.gg/cNqhhUdFW) for hosted access and help.
 
-Before recording, hide connection profiles, live server/tailnet URLs, invites,
-keys, launcher login data, personal names/emails, player profiles and raw logs.
-Show the public README/installer and a redacted or demonstration dashboard.
-Do not record the Tailscale admin page or a QR/invite/auth link.
+## Film a first setup
 
-State the exact public installer release and whether the footage comes from the
-maintained hosted setup or an independent reconstruction. The current unmodified Client/SelfHost download matches the hosted static
-baseline; four private host identity fields are supplied independently. A source build, idle Ready screen or file audit is not
-a completed co-op test. Record a shared Ground Zero raid, extraction/save results
-and a subsequent raid before describing that exact package as playtested.
+1. Show the current download and put the exact Outlands, SPT and EFT versions
+   on screen. Say whether this is the maintained server or an independent
+   SelfHost. State whether the install was fresh or already set up.
+2. On Windows, show the Client folder, installer choices and **Play Outlands**
+   shortcut. Use a demo folder or crop personal paths. Record any private
+   connection steps off camera.
+3. Show two players loading into the same Ground Zero raid. If both extract,
+   capture the result screens and check inventory or quest progress after
+   returning to the menu. Record the second raid starting if you reach it.
+4. Label what the footage demonstrates. File integrity, launcher startup, and
+   two-player gameplay each answer a different question. Reserve claims about
+   progress persisting or a second raid for footage or results that confirm them.
 
-Viewers need a legitimate compatible EFT/SPT installation. Downloading the public
-bootstrap does not approve hosted access. Do not ask viewers to post private
-connection or device information in YouTube comments or public GitHub issues.
+Review the recording for connection profiles, private URLs, invites, keys,
+account details, player records and raw logs. Use your own legitimate compatible
+game installation. Hosted access is approved separately.

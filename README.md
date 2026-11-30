@@ -9,7 +9,8 @@ Matching Client and SelfHost setup, Play Outlands file updates, private player a
 | What to know | Details |
 | --- | --- |
 | Requirements | Your legitimate SPT 4.0.13 / EFT 0.16.9.40087 installation and the matching Fika 2.2.5 setup. The supplied Client and SelfHost entry points are Windows launch helpers. |
-| New installation | Use the [current complete download](#current-download), extract it outside the game folder and follow its included Client or SelfHost instructions. |
+| New player | Use the [0.5.14 Client download](#current-download) and follow the [Join Outlands guide](JOIN-OUTLANDS.md). |
+| Source previews | Browse [0.5.15-rc.2](source-previews/0.5.15-rc.2/README.md) for source and test evidence. **0.5.14** is the complete public installer. |
 | Existing matching client | Connect your approved Tailscale access, close the game and launcher, then use **Play Outlands**. Hosted play needs maintainer-approved access and a private host profile; a download does not grant access. |
 | Independent host | Review [SelfHost setup](SELF-HOSTING.md) and use the matching package, policy and your own private settings. |
 | Current status | [Shared-host session checks](SHARED-HOST-STATUS.md): two-player SPT activity and automatic CPU priority verified; owner reported good gameplay. Fresh Windows installation, the specific Ground Zero extraction/save sequence and candidate acceptance remain separate. |
@@ -213,19 +214,22 @@ left for its operator. See [the verified compatibility record](HOSTED-COMPATIBIL
 1. Supply your own legitimate **SPT 4.0.13 / EFT 0.16.9.40087** installation.
 2. Extract the download outside your game folder. Players run
    **Start-Outlands-Client.cmd**; independent hosts run **Start-Outlands-SelfHost.cmd**
-   in a separate dedicated host installation. Follow the included installer guide.
+   in a separate dedicated host installation. Follow the current [Client guide](JOIN-OUTLANDS.md)
+   or [SelfHost guide](SELF-HOSTING.md).
 3. Approved players obtain their private connection profile through
    [Outlands Discord](https://discord.gg/cNqhhUdFW), connect Tailscale, and then use
    **Play Outlands** every time. The updater verifies/updates the managed baseline
    before opening the launcher. Public downloads do not grant server access.
 
-**This release changes the host only. Existing matching 0.5.3 players use Play Outlands; the 351 client files are unchanged.**
+> **Correction for the 0.5.14 ZIP.** Some bundled guides still refer to 0.5.9,
+> earlier seasonal settings, or 2,508 SelfHost files. Use the current online
+> guides above and the [0.5.14 publication record](PUBLICATION-0.5.14.json).
+> The published archive and its checksum remain valid.
 
-**Existing 0.5.0 players: use Play Outlands to fetch this managed update.** New players and pre-0.5 users run the full 0.5.14 Client installer once. The WTT base
-patcher changed; the updater deliberately stops on an old base rather than
-replacing it silently. The installer backs up overwritten files/profiles and
-quarantines only exact recognized older-release leftovers. Unknown DLLs stop
-installation for review.
+New players start with the 0.5.14 Client installer. Returning players with a
+matching base use **Play Outlands**. If it reports an older or incompatible base,
+follow the Client guide. The installer backs up profiles and overwritten files,
+quarantines recognized older-release leftovers and stops on unknown DLLs.
 
 Client installs **356 files**; SelfHost installs **2509**. The installer downloads
 pinned author payloads and builds five WTT DLLs from pinned source. Those exact

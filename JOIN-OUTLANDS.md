@@ -1,41 +1,50 @@
-# Join the approved Outlands server
+# Join the maintained Outlands SPT server
 
-1. Join [Outlands Discord](https://discord.gg/cNqhhUdFW) and ask for SPT access.
-   Wait for maintainer approval. A GitHub download, Discord membership or an SPT
-   account does not itself approve a device for the hosted server.
-2. Supply your own legitimate compatible EFT/SPT installation. The maintained
-   baseline is SPT 4.0.13, EFT 0.16.9.40087, Fika Core 2.2.5 and the exact mod set
-   supplied by the approved host. Never install SPT over the retail BSG game.
-3. Install [Tailscale](https://tailscale.com/download). The maintainer privately
-   provides the appropriate machine share/invite and access approval. Do not
-   publish invites, auth keys, email addresses, device IDs or access screenshots.
-4. Download the complete **0.5.9** package, extract it outside the game folder and
-   run **Start-Outlands-Client.cmd**. It reconstructs the same human baseline as
-   node-01: 351 managed files plus the five required mod dependencies/patchers.
-   Run this installer once even if you used the older bootstrap: the WTT base
-   patcher changed. An updater-only run correctly refuses that old base.
-5. The installer includes Play Outlands 1.4.0. You may also download Play Outlands from the public [host kit](Play-Outlands-Public-1.4.0.zip) or the
-   approved host's private dashboard. Public bootstrap users need the host's
-   private `server-profile.json` beside the updater; it is not a password or an
-   access grant. Use the host's matching reviewed policy and base-file guidance.
-6. Extract the ZIP and run **Install Play Outlands.cmd** once. Select the existing
-   modded SPT folder. It creates **Play Outlands** on your Windows desktop, with
-   no Administrator rights. Connect Tailscale, close the game/launchers and use
-   that shortcut every time. It updates/verifies approved files before opening
-   SPT Launcher. Missing profile, wrong base, changed/extra DLLs or failed HTTPS
-   checks stop launch. Do not override these checks to join.
-7. Use the launcher URL and your own game profile provided by the approved host.
-   Human players must not copy headless-only plugins or another machine's Fika
-   Force IP / Force Bind IP. For this deployment select **Use Headless Host**.
-8. Start with a two-player Ground Zero raid. Verify loading, AI, extraction,
-   inventory/quest persistence and another raid after the headless host relaunches.
+Use the **0.5.14 Client** setup on Windows. You need your own legitimate copy of
+Escape from Tarkov and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087**
+installation. Outlands pins Fika Core to **2.2.5**. For a server you run yourself,
+see the [SelfHost guide](SELF-HOSTING.md).
 
-The game backend, raid UDP and dashboard remain within approved Tailscale access.
-Public source/installer publication does not enable public Internet hosting or
-router port forwarding. No enrollment keys or live connection endpoints are in
-this guide. Send redacted troubleshooting details privately in Discord; public
-issues are for reproducible code/install problems without personal data.
+## Set up a new client
 
-Existing 0.5.0 clients can receive Remote Quests 1.0.3, including the existing infected-AI rules through Play Outlands. The new infected AI guards preserve ordinary Scav consequences. Test a Ground Zero Scav extraction and verify Fence standing after killing infected; behavior still needs real play validation.
+1. Request SPT access in [Outlands Discord](https://discord.gg/cNqhhUdFW).
+   The maintainer approves access and privately supplies the necessary
+   [Tailscale](https://tailscale.com/download) access and connection files.
+2. Get [Client + SelfHost 0.5.14](README.md#current-download). Extract the ZIP
+   outside your game folders and close the game and launchers. Some bundled
+   notes refer to 0.5.9. Use the 0.5.14 steps on this page.
+3. Open **Start-Outlands-Client.cmd**. Choose **D** to download and check the
+   required files. Enter the path to your separate compatible SPT installation.
+4. Open the Client helper again and choose **I** to install. Check the target
+   folder carefully. The installer asks you to type **INSTALL** to apply
+   changes. To preview, continue without entering that word. Applied installs
+   verify the payload and back up profiles and files that will be overwritten.
+   Open the helper again and choose **V** to verify the installation.
+5. Apply the approved connection setup in private. In the Client helper,
+   **C** opens connection setup for the JSON from your host. Type **CONNECT**
+   only after checking the preview and the target. Follow the maintainer's
+   instructions for the updater profile. Keep both files private.
+6. Connect Tailscale and close any open game or launcher processes. Open
+   **Play Outlands** from the Windows desktop. A successful Client install
+   creates that shortcut. The included shortcut installer also supports a
+   matching existing Client setup. Play Outlands verifies the managed client,
+   brings changed or missing files up to date, and opens SPT Launcher.
 
-Existing 0.5.0 clients can receive Remote Quests 1.0.3, including the existing infected-AI rules through Play Outlands. The new infected AI guards preserve ordinary Scav consequences. Test a Ground Zero Scav extraction and verify Fence standing after killing infected; behavior still needs real play validation.
+## Update a matching client
+
+Use **Play Outlands** for subsequent sessions. If it reports a missing profile,
+contact the maintainer. If it reports an old or incompatible base, return to
+the 0.5.14 Client installer with a supported SPT copy. Unknown DLLs and failed
+integrity checks need review before you proceed. Keep private connection
+details, profile data, access screenshots and full logs out of public issues.
+
+## Load your first shared raid
+
+Use the account supplied or approved by your host. For the maintained Outlands
+setup, select **Use Headless Host** in Fika. Start with a two-player Ground Zero
+raid. Confirm both players load, then check extraction and inventory or quest
+progress back at the menu. Start another raid to confirm the lobby and headless
+host are ready for the next run.
+
+A GitHub download and Discord membership give you access to the public files
+and community. The maintainer approves hosted access separately.
