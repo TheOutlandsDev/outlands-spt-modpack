@@ -4,6 +4,8 @@ Matching Client and SelfHost setup, Play Outlands file updates, private player a
 
 ## Start here
 
+**New to Outlands SPT?** [Watch the raid series](videos/README.md), starting with Ground Zero, or [play Raids 01–05 and the Factory bonus on YouTube](https://www.youtube.com/playlist?list=PLegkel_OBITA).
+
 | What to know | Details |
 | --- | --- |
 | Requirements | Your legitimate SPT 4.0.13 / EFT 0.16.9.40087 installation and the matching Fika 2.2.5 setup. The supplied Client and SelfHost entry points are Windows launch helpers. |
