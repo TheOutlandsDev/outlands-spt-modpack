@@ -6,6 +6,9 @@ Play Escape from Tarkov with friends against AI in winter raids. OUTLANDS pairs 
 
 **[Download Client + SelfHost 0.5.14](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/The-Outlands-SPT-0.5.14.zip)** · [Check the download](PUBLICATION-0.5.14.json) · [Watch the raids](#watch-the-raids)
 
+**[Watch the Windows setup guide for 0.5.14 (3:17)](https://youtu.be/1yRBzH8Gy5M)**  
+Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting your own server at 2:00](https://youtu.be/1yRBzH8Gy5M?t=120) or [testing your first raid at 2:40](https://youtu.be/1yRBzH8Gy5M?t=160).
+
 ## Start here
 
 You need your own legitimate Escape from Tarkov installation and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087** folder. The release uses **Fika Core 2.2.5**. Keep the retail game folder untouched. Extract the ZIP outside your game folders.
