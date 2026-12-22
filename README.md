@@ -1,21 +1,92 @@
-# The Outlands SPT — matching node-01
+# OUTLANDS SPT · Co-op Tarkov against AI
 
-Matching Client and SelfHost setup, Play Outlands file updates, private player access and headless diagnostics for a compatible SPT installation.
+[![Two players overlooking the snowy village on Woods at sunrise](videos/media/woods.jpg)](https://youtu.be/UAT6SpR1Ag0)
+
+Play Escape from Tarkov with friends against AI in winter raids. OUTLANDS pairs a Windows player setup with a matching Fika server and headless host. Join the maintained squad with approval or run a private server for your own group.
+
+**[Download Client + SelfHost 0.5.14](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/The-Outlands-SPT-0.5.14.zip)** · [Check the download](PUBLICATION-0.5.14.json) · [Watch the raids](#watch-the-raids)
 
 ## Start here
 
-**New to Outlands SPT?** [Watch the raid series](videos/README.md), starting with Ground Zero, or [play Raids 01–05 and the Factory bonus on YouTube](https://www.youtube.com/playlist?list=PLegkel_OBITA).
+You need your own legitimate Escape from Tarkov installation and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087** folder. The release uses **Fika Core 2.2.5**. Keep the retail game folder untouched. Extract the ZIP outside your game folders.
 
-| What to know | Details |
+| What you want to do | Where to start |
 | --- | --- |
-| Requirements | Your legitimate SPT 4.0.13 / EFT 0.16.9.40087 installation and the matching Fika 2.2.5 setup. The supplied Client and SelfHost entry points are Windows launch helpers. |
-| New player | Use the [0.5.14 Client download](#current-download) and follow the [Join Outlands guide](JOIN-OUTLANDS.md). |
-| Source previews | Browse [0.5.15-rc.2](source-previews/0.5.15-rc.2/README.md) for source and test evidence. **0.5.14** is the complete public installer. |
-| Existing matching client | Connect your approved Tailscale access, close the game and launcher, then use **Play Outlands**. Hosted play needs maintainer-approved access and a private host profile; a download does not grant access. |
-| Independent host | Review [SelfHost setup](SELF-HOSTING.md) and use the matching package, policy and your own private settings. |
-| Current status | [Shared-host session checks](SHARED-HOST-STATUS.md): two-player SPT activity and automatic CPU priority verified; owner reported good gameplay. Fresh Windows installation, the specific Ground Zero extraction/save sequence and candidate acceptance remain separate. |
+| **[Join the maintained server](JOIN-OUTLANDS.md)** | Request access first. Once approved, use `Start-Outlands-Client.cmd`. Your host supplies private connection files and Tailscale access. Downloading the ZIP does not grant access. |
+| **[Host a game for friends](SELF-HOSTING.md)** | Run `Start-Outlands-SelfHost.cmd` with a dedicated SPT folder. Keep your player Client separate. Each player needs a compatible copy and the matching Client. |
+| **[Return for another raid](JOIN-OUTLANDS.md#update-a-matching-client)** | With a matching setup, connect Tailscale, close the game and launcher, then open **Play Outlands** to check for updates. |
 
-The detailed release notes below distinguish the complete download, frozen gameplay payload and updater versions. Start with the current download rather than an older archive from the history.
+Use the online guides for **0.5.14**. Some notes inside the ZIP describe older builds. [0.5.15-rc.2](source-previews/0.5.15-rc.2/README.md) is a source preview. See the [shared-host checks](SHARED-HOST-STATUS.md) for tested scenarios and remaining checks.
+
+## Watch the raids
+
+| [Full Raids](https://www.youtube.com/playlist?list=PLegkel_OBITA) | [Sniper Highlights](https://www.youtube.com/playlist?list=PLE20A7szbYjk) | [Close Quarters Firefights](https://www.youtube.com/playlist?list=PLS41kVi9mYbg) |
+| :---: | :---: | :---: |
+| [![Woods airdrop fight beside the red smoke](videos/media/raid-09.jpg)](https://www.youtube.com/playlist?list=PLegkel_OBITA) | [![Ded Claus in the M200 thermal sight on Woods](videos/media/raid-10.jpg)](https://www.youtube.com/playlist?list=PLE20A7szbYjk) | [![An AEK-973 fight at one metre on the Reserve stairs](videos/media/raid-12.jpg)](https://www.youtube.com/playlist?list=PLS41kVi9mYbg) |
+| Follow a squad from first contact to extract. | Spot a thermal signature between the pines. | See who gets the first shot on the stairs. |
+
+[Browse episodes by map](videos/README.md) · [Subscribe to TheOutlandsDev](https://www.youtube.com/@TheOutlandsDev?sub_confirmation=1)
+
+## Current download
+
+**[Download Client + SelfHost 0.5.14](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/The-Outlands-SPT-0.5.14.zip)**
+
+The current public download reconstructs node-01's active **2026.10.24.3** mod
+baseline: **351 human managed files and 27 verified base files**. Both the backend
+and headless client restarted healthy after a backed-up cutover. SelfHost uses
+the same server mods and gameplay settings, with private identity/network fields
+left for its operator. See [the verified compatibility record](HOSTED-COMPATIBILITY.json).
+
+1. Supply your own legitimate **SPT 4.0.13 / EFT 0.16.9.40087** installation.
+2. Extract the download outside your game folder. Players run
+   **Start-Outlands-Client.cmd**; independent hosts run **Start-Outlands-SelfHost.cmd**
+   in a separate dedicated host installation. Follow the current [Client guide](JOIN-OUTLANDS.md)
+   or [SelfHost guide](SELF-HOSTING.md).
+3. Approved players obtain their private connection profile through
+   [Outlands Discord](https://discord.gg/cNqhhUdFW), connect Tailscale, and then use
+   **Play Outlands** every time. The updater verifies/updates the managed baseline
+   before opening the launcher. Public downloads do not grant server access.
+
+> **Correction for the 0.5.14 ZIP.** Some bundled guides still refer to 0.5.9,
+> earlier seasonal settings, or 2,508 SelfHost files. Use the current online
+> guides above and the [0.5.14 publication record](PUBLICATION-0.5.14.json).
+> The published archive and its checksum remain valid.
+
+New players start with the 0.5.14 Client installer. Returning players with a
+matching base use **Play Outlands**. If it reports an older or incompatible base,
+follow the Client guide. The installer backs up profiles and overwritten files,
+quarantines recognized older-release leftovers and stops on unknown DLLs.
+
+Client installs **356 files**; SelfHost installs **2509**. The installer downloads
+pinned author payloads and builds five WTT DLLs from pinned source. Those exact
+builds now run on node-01. No manual mod imports or global SDK are required.
+The current 0.5.14 installer includes **Play Outlands 1.4.0** for individual-file sync. Original source/tests are included.
+[The separate bootstrap](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/Play-Outlands-Public-1.4.0.zip)
+requires a matching base installation and the host's private profile. Install it once, then use its desktop shortcut every time. It downloads only changed/missing managed files from the host before opening SPT Launcher; unchanged clients download no mod payloads.
+
+Christmas/winter settings, balanced AI waves, Scav War-off faction rules, and
+remote quest acceptance with local-only turn-ins are preserved. A live content calendar rotates hotspots and seven theme bonuses while Christmas stays active daily. Infected AI loyalty/revenge guards are now included for all players and the headless host. Daily announced
+maintenance remains 5 AM Eastern and waits for raids to finish. Independent
+hosts supply their own approved Tailscale access, addresses and headless identity.
+
+The ZIP contains the complete current installer, host-kit source, docs and tests.
+**Use its matching lock and instructions.** The browsable legacy installer folders,
+0.4.0 release, earlier source overlay and 1.2.0 bootstrap are historical snapshots;
+they do not represent this active baseline.
+
+Every independent staged file was hash/size checked, installation/backup/refusal
+fixtures passed, and a separate SelfHost backend started successfully. A fresh
+Windows install, first-connect asset transfer, and a two-player **Ground Zero**
+raid with extraction/save and a second raid remain to be tested.
+
+Retail/base SPT files, saves, credentials and private connection data are excluded.
+Original Outlands code is MIT. One existing repaired **MIT Flea Simulator** DLL is
+included with its corresponding source and full upstream notice; other vendor
+payloads are fetched from pinned author sources and retain their authors' terms.
+Do not redistribute the assembled cache/game/mod folder.
+
+[Checksums](SHA256SUMS) · [Publication record](PUBLICATION-0.5.14.json) ·
+[Earlier release history](https://github.com/TheOutlandsDev/outlands-spt-modpack/releases)
 
 ## Hosted play and resource priority — November 16, 2026
 
@@ -200,67 +271,6 @@ The dated seven-day event/recovery report belongs to 0.5.7. RITUAL-CHECKS.json
 belongs to 0.5.8. Those are retained historical evidence; neither full rehearsal
 was repeated for this host-only update. Fresh Windows installation and the shared
 Ground Zero acceptance test remain pending.
-
-## Current download
-
-**[Download Client + SelfHost 0.5.14](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/The-Outlands-SPT-0.5.14.zip)**
-
-The current public download reconstructs node-01's active **2026.10.24.3** mod
-baseline: **351 human managed files and 27 verified base files**. Both the backend
-and headless client restarted healthy after a backed-up cutover. SelfHost uses
-the same server mods and gameplay settings, with private identity/network fields
-left for its operator. See [the verified compatibility record](HOSTED-COMPATIBILITY.json).
-
-1. Supply your own legitimate **SPT 4.0.13 / EFT 0.16.9.40087** installation.
-2. Extract the download outside your game folder. Players run
-   **Start-Outlands-Client.cmd**; independent hosts run **Start-Outlands-SelfHost.cmd**
-   in a separate dedicated host installation. Follow the current [Client guide](JOIN-OUTLANDS.md)
-   or [SelfHost guide](SELF-HOSTING.md).
-3. Approved players obtain their private connection profile through
-   [Outlands Discord](https://discord.gg/cNqhhUdFW), connect Tailscale, and then use
-   **Play Outlands** every time. The updater verifies/updates the managed baseline
-   before opening the launcher. Public downloads do not grant server access.
-
-> **Correction for the 0.5.14 ZIP.** Some bundled guides still refer to 0.5.9,
-> earlier seasonal settings, or 2,508 SelfHost files. Use the current online
-> guides above and the [0.5.14 publication record](PUBLICATION-0.5.14.json).
-> The published archive and its checksum remain valid.
-
-New players start with the 0.5.14 Client installer. Returning players with a
-matching base use **Play Outlands**. If it reports an older or incompatible base,
-follow the Client guide. The installer backs up profiles and overwritten files,
-quarantines recognized older-release leftovers and stops on unknown DLLs.
-
-Client installs **356 files**; SelfHost installs **2509**. The installer downloads
-pinned author payloads and builds five WTT DLLs from pinned source. Those exact
-builds now run on node-01. No manual mod imports or global SDK are required.
-The current 0.5.14 installer includes **Play Outlands 1.4.0** for individual-file sync. Original source/tests are included.
-[The separate bootstrap](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/Play-Outlands-Public-1.4.0.zip)
-requires a matching base installation and the host's private profile. Install it once, then use its desktop shortcut every time. It downloads only changed/missing managed files from the host before opening SPT Launcher; unchanged clients download no mod payloads.
-
-Christmas/winter settings, balanced AI waves, Scav War-off faction rules, and
-remote quest acceptance with local-only turn-ins are preserved. A live content calendar rotates hotspots and seven theme bonuses while Christmas stays active daily. Infected AI loyalty/revenge guards are now included for all players and the headless host. Daily announced
-maintenance remains 5 AM Eastern and waits for raids to finish. Independent
-hosts supply their own approved Tailscale access, addresses and headless identity.
-
-The ZIP contains the complete current installer, host-kit source, docs and tests.
-**Use its matching lock and instructions.** The browsable legacy installer folders,
-0.4.0 release, earlier source overlay and 1.2.0 bootstrap are historical snapshots;
-they do not represent this active baseline.
-
-Every independent staged file was hash/size checked, installation/backup/refusal
-fixtures passed, and a separate SelfHost backend started successfully. A fresh
-Windows install, first-connect asset transfer, and a two-player **Ground Zero**
-raid with extraction/save and a second raid remain to be tested.
-
-Retail/base SPT files, saves, credentials and private connection data are excluded.
-Original Outlands code is MIT. One existing repaired **MIT Flea Simulator** DLL is
-included with its corresponding source and full upstream notice; other vendor
-payloads are fetched from pinned author sources and retain their authors' terms.
-Do not redistribute the assembled cache/game/mod folder.
-
-[Checksums](SHA256SUMS) · [Publication record](PUBLICATION-0.5.14.json) ·
-[Earlier release history](https://github.com/TheOutlandsDev/outlands-spt-modpack/releases)
 
 ## Current file synchronization
 

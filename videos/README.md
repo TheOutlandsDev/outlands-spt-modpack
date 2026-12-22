@@ -1,10 +1,25 @@
-# Watch Outlands SPT
+# Watch OUTLANDS SPT
 
-Follow the raid edits from [TheOutlandsDev on YouTube](https://www.youtube.com/@TheOutlandsDev). These are short Escape from Tarkov gameplay edits recorded on Outlands SPT.
+First-person Escape from Tarkov raids on [TheOutlandsDev](https://www.youtube.com/@TheOutlandsDev). The squad plays against AI. The edits keep the game audio and leave out voice chat.
 
-**First watch:** [Ground Zero: Stairwell to the Taxi](https://www.youtube.com/watch?v=9l-pA6hT1-Y). It opens with a stairwell fight and follows the raid through snowy streets to the taxi extraction countdown.
+| [Full Raids](https://www.youtube.com/playlist?list=PLegkel_OBITA) | [Sniper Highlights](https://www.youtube.com/playlist?list=PLE20A7szbYjk) | [Close Quarters Firefights](https://www.youtube.com/playlist?list=PLS41kVi9mYbg) |
+| :---: | :---: | :---: |
+| [![Woods airdrop fight beside the red smoke](media/raid-09.jpg)](https://www.youtube.com/playlist?list=PLegkel_OBITA) | [![Ded Claus in the M200 thermal sight on Woods](media/raid-10.jpg)](https://www.youtube.com/playlist?list=PLE20A7szbYjk) | [![An AEK-973 fight at one metre on the Reserve stairs](media/raid-12.jpg)](https://www.youtube.com/playlist?list=PLS41kVi9mYbg) |
+| Follow a squad from first contact to extract. | Spot a thermal signature between the pines. | See who gets the first shot on the stairs. |
 
-[Play the full Outlands SPT Raids playlist](https://www.youtube.com/playlist?list=PLegkel_OBITA)
+## Choose a map
+
+| Map | Episodes and moments |
+| --- | --- |
+| The Lab | [Through the blue door window](https://youtu.be/RUjvOtWmCzA) · [Nine kills with the UMP and Vector](https://youtu.be/3WW0qQEFlo8) |
+| Woods | [Airdrop in the open](https://youtu.be/7ScbhQ3Qc28) · [Ded Claus on thermal](https://youtu.be/retxqXWt4YM) · [One shot through the pines](https://youtu.be/UAT6SpR1Ag0) |
+| Reserve | [From PPSh to MP5](https://youtu.be/Naf1tDeFNGU) · [One metre on the stairs](https://youtu.be/jTkAKqEwCw0) · [A 4:50 Scav escape](https://youtu.be/7OAem6ZBMgw) |
+| Interchange | [Grenades in the mall](https://youtu.be/P6-7i47S0MI) · [Christmas at Power Station](https://youtu.be/VY3l4QuXjQA) |
+| Customs | [The tanker firefight](https://youtu.be/yaTFAi07JEg) · [154 m sniper shot with the SPEAR](https://youtu.be/CowMoleczzQ) |
+| Factory | [Three raids at Gate 3](https://youtu.be/Y5b_llQO3Pc) |
+| Ground Zero | [Get the graphics card out](https://youtu.be/vC6vp8zQ2K8) |
+
+## Original raid series
 
 | Episode | Watch | What you'll see |
 | --- | --- | --- |
