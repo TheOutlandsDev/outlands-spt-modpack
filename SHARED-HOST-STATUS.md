@@ -1,8 +1,14 @@
 # Shared game-host status
 
-Reviewed November 16, 2026. This is a dated operations summary, not a live status feed.
+Reviewed December 24, 2026. This is a dated operations summary, not a live status feed.
 
-## What is running
+## December 24 hosting checkpoint
+
+The maintained SPT backend and Fika headless host are now Ready in K3s on the original Linux game host. Existing local SSD game state and private player routing remain unchanged; the player dashboard remains a separate Docker service. DayZ and BO2 are still Docker-hosted. The original SPT game containers remain stopped for guarded rollback. No change to the published Client/SelfHost package or its checksums.
+
+The cutover verified backend-first/headless-second startup, workload readiness, process ownership and route checks. The attended gameplay, extraction, reconnect and save acceptance remains pending, as do comprehensive restart/restore acceptance and any cross-node failover. The earlier resource-governor results below are historical Docker-era evidence; they do not establish equivalent priority behavior under K3s.
+
+## November 16 historical Docker baseline
 
 SPT/Fika, DayZ and BO2 run in containers on the maintained shared host. A separate
 containerized governor reads human activity every 10 seconds and changes relative

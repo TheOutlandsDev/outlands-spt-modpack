@@ -9,6 +9,14 @@ Play Escape from Tarkov with friends against AI in winter raids. OUTLANDS pairs 
 **[Watch the Windows setup guide for 0.5.14 (3:17)](https://youtu.be/1yRBzH8Gy5M)**  
 Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting your own server at 2:00](https://youtu.be/1yRBzH8Gy5M?t=120) or [testing your first raid at 2:40](https://youtu.be/1yRBzH8Gy5M?t=160).
 
+## Maintained server hosting — December 24, 2026
+
+The maintained OUTLANDS server now runs its SPT backend and Fika headless host as Linux K3s workloads on the original game host. The existing SSD game state and private player route were preserved; the player dashboard is still a separate Docker service. This is a hybrid hosting transition, not a new client release or a public Kubernetes deployment kit.
+
+Both game workloads became Ready after the guarded cutover. Process ownership and route checks passed. Existing approved players continue using their existing Launcher and **Play Outlands** connection configuration. No client download, modpack version, checksum or SelfHost installer has changed as part of this hosting update.
+
+The attended end-to-end headless raid, extraction, reconnect and saved-progress checks are still pending. Readiness is not proof of gameplay, restart recovery or cross-node failover. Independent SelfHost users should continue following the existing [SelfHost guide](SELF-HOSTING.md). See [the dated shared-host status](SHARED-HOST-STATUS.md) for scope and remaining gates.
+
 ## Start here
 
 You need your own legitimate Escape from Tarkov installation and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087** folder. The release uses **Fika Core 2.2.5**. Keep the retail game folder untouched. Extract the ZIP outside your game folders.
