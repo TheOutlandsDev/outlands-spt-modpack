@@ -1,6 +1,20 @@
 # Shared game-host status
 
-Reviewed December 25, 2026. This is a dated operations summary, not a live status feed.
+Reviewed December 26, 2026. This is a dated operations summary, not a live status feed.
+
+## December 26 SPT update and restore
+
+The maintained SPT 4.0.13 service is back on its previously working Fika
+release. The backend and headless host passed readiness checks on Kubernetes,
+and player admission reopened. Existing players can connect with their current
+clients. The player dashboard remains in Docker.
+
+A combined Fika and mod update was withdrawn after startup rewrote configuration
+files and the deployment checks stopped the release. The previous runtime,
+configuration and admission policy were restored. Player endpoints, AI spawn
+rates and published downloads stayed the same. The attempted update is still in
+development. The first post-restore co-op raid, extraction and save reload have
+yet to be verified.
 
 ## December 24 hosting checkpoint
 
