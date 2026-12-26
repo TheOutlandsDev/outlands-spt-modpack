@@ -1,12 +1,30 @@
 # Shared game-host status
 
-Reviewed December 24, 2026. This is a dated operations summary, not a live status feed.
+Reviewed December 25, 2026. This is a dated operations summary, not a live status feed.
 
 ## December 24 hosting checkpoint
 
 The maintained SPT backend and Fika headless host are now Ready in K3s on the original Linux game host. Existing local SSD game state and private player routing remain unchanged; the player dashboard remains a separate Docker service. DayZ and BO2 are still Docker-hosted. The original SPT game containers remain stopped for guarded rollback. No change to the published Client/SelfHost package or its checksums.
 
 The cutover verified backend-first/headless-second startup, workload readiness, process ownership and route checks. The attended gameplay, extraction, reconnect and save acceptance remains pending, as do comprehensive restart/restore acceptance and any cross-node failover. The earlier resource-governor results below are historical Docker-era evidence; they do not establish equivalent priority behavior under K3s.
+
+## December 25 hosting and content checkpoint
+
+The separately maintained Kubernetes server passed a guarded content-update
+transaction: its backend startup confirmed the reviewed PMC-kit expansion and
+trader-rotation update, with backend and headless readiness verified. This is
+server-side work only, not a new published Client/SelfHost release. Real
+multiplayer raid, extraction and persistence acceptance of this candidate
+remain outstanding at this checkpoint. No new package or archive checksum is
+published by this note. A second headless worker remains separate staged work.
+
+The separate DayZ migration has also reached Kubernetes; the December 24
+Docker-hosting statement above is a historical checkpoint. For reusable hosting
+methods, see [SPT + Fika on K3s](https://github.com/TheOutlandsDev/outlands-spt-k3s)
+and [DayZ on K3s](https://github.com/TheOutlandsDev/outlands-dayz-k3s). Those
+illustrative deployment examples are separate from the stable Client/SelfHost
+package and do not expose the maintained server configuration. This is not a
+live service-availability report.
 
 ## November 16 historical Docker baseline
 
