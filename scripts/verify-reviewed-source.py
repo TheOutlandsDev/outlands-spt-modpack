@@ -58,7 +58,7 @@ def main():
     environment = dict(os.environ, PYTHONDONTWRITEBYTECODE='1')
     subprocess.run([sys.executable, '-B', str(package / 'scripts/verify_candidate.py')], check=True, env=environment)
     subprocess.run([sys.executable, '-B', '-m', 'unittest', 'discover', '-s', str(REVIEWED / 'host-stability/containers/tests'), '-p', 'test_memory_buffer.py'], check=True, env=environment)
-    for test in ('test_direct_launch.py', 'test_release_guard.py'):
+    for test in ('test_direct_launch.py', 'test_release_guard.py', 'test_notice_guard.py'):
         subprocess.run([sys.executable, '-I', '-B', str(ROOT / 'scripts/release-v3' / test)],
                        check=True, env=environment, timeout=30)
     print(json.dumps({'passed': True, 'reviewedFiles': len(rows), 'frozenPackageFiles': 376, 'archiveSha256': ARCHIVE_SHA, 'gameOrServicesStarted': False}))
