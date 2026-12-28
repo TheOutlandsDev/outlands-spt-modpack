@@ -9,23 +9,21 @@ Play Escape from Tarkov with friends against AI in winter raids. OUTLANDS pairs 
 **[Watch the Windows setup guide for 0.5.14 (3:17)](https://youtu.be/1yRBzH8Gy5M)**  
 Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting your own server at 2:00](https://youtu.be/1yRBzH8Gy5M?t=120) or [testing your first raid at 2:40](https://youtu.be/1yRBzH8Gy5M?t=160).
 
-## Maintained server hosting — December 24, 2026
+## Playing on the maintained server · December 27, 2026
 
-The maintained OUTLANDS server now runs its SPT backend and Fika headless host as Linux K3s workloads on the original game host. The existing SSD game state and private player route were preserved; the player dashboard is still a separate Docker service. This is a hybrid hosting transition, not a new client release or a public Kubernetes deployment kit.
+**Already set up with a matching client?** Connect Tailscale and open **SPT Launcher** directly. The server now accepts players with or without the optional trader tab fix. One Windows player passed the mod check and reached the menu this way. [What changed and how we tested it](SHARED-HOST-STATUS.md#december-27-direct-launcher-login).
 
-Both game workloads became Ready after the guarded cutover. Process ownership and route checks passed. Existing approved players continue using their existing Launcher and **Play Outlands** connection configuration. No client download, modpack version, checksum or SelfHost installer has changed as part of this hosting update.
-
-The attended end-to-end headless raid, extraction, reconnect and saved-progress checks are still pending. Readiness is not proof of gameplay, restart recovery or cross-node failover. Independent SelfHost users should continue following the existing [SelfHost guide](SELF-HOSTING.md). See [the dated shared-host status](SHARED-HOST-STATUS.md) for scope and remaining gates.
+**Joining for the first time or changing versions?** Ask the host for the matching private setup. The maintained server now uses Fika Core 2.3.9. The public 0.5.14 package uses Fika Core 2.2.5. SPT Launcher starts the game without installing missing mods. Use the [joining guide](JOIN-OUTLANDS.md) to choose the right path.
 
 ## Start here
 
-You need your own legitimate Escape from Tarkov installation and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087** folder. The release uses **Fika Core 2.2.5**. Keep the retail game folder untouched. Extract the ZIP outside your game folders.
+You need your own legitimate Escape from Tarkov installation and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087** folder. The public 0.5.14 release uses **Fika Core 2.2.5**. Keep the retail game folder untouched. Extract the ZIP outside your game folders.
 
 | What you want to do | Where to start |
 | --- | --- |
-| **[Join the maintained server](JOIN-OUTLANDS.md)** | Request access first. Once approved, use `Start-Outlands-Client.cmd`. Your host supplies private connection files and Tailscale access. Downloading the ZIP does not grant access. |
+| **[Join the maintained server](JOIN-OUTLANDS.md)** | Request access and confirm the client version with your host before installing. Your host supplies private connection files and Tailscale access. |
 | **[Host a game for friends](SELF-HOSTING.md)** | Run `Start-Outlands-SelfHost.cmd` with a dedicated SPT folder. Keep your player Client separate. Each player needs a compatible copy and the matching Client. |
-| **[Return for another raid](JOIN-OUTLANDS.md#update-a-matching-client)** | With a matching setup, connect Tailscale, close the game and launcher, then open **Play Outlands** to check for updates. |
+| **[Return for another raid](JOIN-OUTLANDS.md#update-a-matching-client)** | With a matching setup, connect Tailscale and open **SPT Launcher**. Use **Play Outlands** when your host requests an update. |
 
 Use the online guides for **0.5.14**. Some notes inside the ZIP describe older builds. [0.5.15-rc.2](source-previews/0.5.15-rc.2/README.md) is a source preview. See the [shared-host checks](SHARED-HOST-STATUS.md) for tested scenarios and remaining checks.
 
@@ -42,30 +40,27 @@ Use the online guides for **0.5.14**. Some notes inside the ZIP describe older b
 
 **[Download Client + SelfHost 0.5.14](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/The-Outlands-SPT-0.5.14.zip)**
 
-The current public download reconstructs node-01's active **2026.10.24.3** mod
-baseline: **351 human managed files and 27 verified base files**. Both the backend
-and headless client restarted healthy after a backed-up cutover. SelfHost uses
-the same server mods and gameplay settings, with private identity/network fields
-left for its operator. See [the verified compatibility record](HOSTED-COMPATIBILITY.json).
+The public 0.5.14 download reproduces the **2026.10.24.3** baseline with
+**351 human managed files and 27 verified base files**. Its
+[compatibility record](HOSTED-COMPATIBILITY.json) describes that release.
+Confirm the current client generation with your host before installing.
 
 1. Supply your own legitimate **SPT 4.0.13 / EFT 0.16.9.40087** installation.
 2. Extract the download outside your game folder. Players run
    **Start-Outlands-Client.cmd**; independent hosts run **Start-Outlands-SelfHost.cmd**
    in a separate dedicated host installation. Follow the current [Client guide](JOIN-OUTLANDS.md)
    or [SelfHost guide](SELF-HOSTING.md).
-3. Approved players obtain their private connection profile through
-   [Outlands Discord](https://discord.gg/cNqhhUdFW), connect Tailscale, and then use
-   **Play Outlands** every time. The updater verifies/updates the managed baseline
-   before opening the launcher. Public downloads do not grant server access.
+3. Get the matching private setup from your host. For a compatible managed
+   update, close the game and launcher and use **Play Outlands**. For normal
+   sessions with a matching client, open **SPT Launcher** directly.
 
 > **Correction for the 0.5.14 ZIP.** Some bundled guides still refer to 0.5.9,
 > earlier seasonal settings, or 2,508 SelfHost files. Use the current online
 > guides above and the [0.5.14 publication record](PUBLICATION-0.5.14.json).
 > The published archive and its checksum remain valid.
 
-New players start with the 0.5.14 Client installer. Returning players with a
-matching base use **Play Outlands**. If it reports an older or incompatible base,
-follow the Client guide. The installer backs up profiles and overwritten files,
+For a group running 0.5.14, start with the 0.5.14 Client installer.
+If your updater reports an incompatible base, check with the host. The installer backs up profiles and overwritten files,
 quarantines recognized older-release leftovers and stops on unknown DLLs.
 
 Client installs **356 files**; SelfHost installs **2509**. The installer downloads
@@ -73,7 +68,7 @@ pinned author payloads and builds five WTT DLLs from pinned source. Those exact
 builds now run on node-01. No manual mod imports or global SDK are required.
 The current 0.5.14 installer includes **Play Outlands 1.4.0** for individual-file sync. Original source/tests are included.
 [The separate bootstrap](https://github.com/TheOutlandsDev/outlands-spt-modpack/raw/refs/heads/main/Play-Outlands-Public-1.4.0.zip)
-requires a matching base installation and the host's private profile. Install it once, then use its desktop shortcut every time. It downloads only changed/missing managed files from the host before opening SPT Launcher; unchanged clients download no mod payloads.
+requires a matching base installation and the host's private profile. Use its desktop shortcut to sync a compatible managed client. It downloads only changed/missing managed files from the host before opening SPT Launcher; unchanged clients download no mod payloads.
 
 Christmas/winter settings, balanced AI waves, Scav War-off faction rules, and
 remote quest acceptance with local-only turn-ins are preserved. A live content calendar rotates hotspots and seven theme bonuses while Christmas stays active daily. Infected AI loyalty/revenge guards are now included for all players and the headless host. Daily announced

@@ -1,10 +1,31 @@
 # Shared game-host status
 
-Reviewed December 26, 2026. This is a dated operations summary, not a live status feed.
+Reviewed December 27, 2026. Each entry describes the service on that date.
+
+## December 27 direct launcher login
+
+After the December 26 rollback, the maintained service moved to the matched
+SPT 4.0.13 setup with Fika Core 2.3.9, Server 2.3.5 and Headless 1.4.15.
+The public Client + SelfHost 0.5.14 archive remains unchanged.
+
+A returning player opened SPT Launcher and saw a client mismatch. The
+server required a trader tab UI fix that the client did not report. All
+43 other required plugins matched. Opening SPT Launcher directly skips
+the managed updater, so repeating the launch could not install the fix.
+
+The maintained server now treats only `outlands.trader.tab-lifetime` as
+optional for players. If present, it must still match the approved checksum.
+The remaining player requirements and all 52 headless requirements stayed
+in place. The change preserved player endpoints and AI spawn rates.
+
+A Windows player launched directly, passed all 43 required checks, selected
+a profile and appeared online. The headless host passed 52 of 52 checks.
+A second player, a shared raid, extraction and save reload remain separate
+tests. See the [player instructions](JOIN-OUTLANDS.md#update-a-matching-client).
 
 ## December 26 SPT update and restore
 
-The maintained SPT 4.0.13 service is back on its previously working Fika
+At this checkpoint the maintained SPT 4.0.13 service returned to its previous Fika
 release. The backend and headless host passed readiness checks on Kubernetes,
 and player admission reopened. Existing players can connect with their current
 clients. The player dashboard remains in Docker.
@@ -12,9 +33,7 @@ clients. The player dashboard remains in Docker.
 A combined Fika and mod update was withdrawn after startup rewrote configuration
 files and the deployment checks stopped the release. The previous runtime,
 configuration and admission policy were restored. Player endpoints, AI spawn
-rates and published downloads stayed the same. The attempted update is still in
-development. The first post-restore co-op raid, extraction and save reload have
-yet to be verified.
+rates and published downloads stayed the same. Work on a revised update continued. At that point a post-restore co-op raid, extraction and save reload were still pending.
 
 ## December 24 hosting checkpoint
 
