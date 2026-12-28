@@ -15,6 +15,8 @@ Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting y
 
 **Joining for the first time or changing versions?** Ask the host for the matching private setup. The maintained server now uses Fika Core 2.3.9. The public 0.5.14 package uses Fika Core 2.2.5. SPT Launcher starts the game without installing missing mods. Use the [joining guide](JOIN-OUTLANDS.md) to choose the right path.
 
+**For maintainers:** [Release installer v3 and regression tests](scripts/release-v3/README.md) show how the hosted release process checks the optional trader UI rule before maintenance and again after installation. The public example runs offline with synthetic files.
+
 ## Start here
 
 You need your own legitimate Escape from Tarkov installation and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087** folder. The public 0.5.14 release uses **Fika Core 2.2.5**. Keep the retail game folder untouched. Extract the ZIP outside your game folders.
