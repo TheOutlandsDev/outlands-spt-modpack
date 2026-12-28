@@ -15,6 +15,8 @@ Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting y
 
 **Joining for the first time or changing versions?** Ask the host for the matching private setup. The maintained server now uses Fika Core 2.3.9. The public 0.5.14 package uses Fika Core 2.2.5. SPT Launcher starts the game without installing missing mods. Use the [joining guide](JOIN-OUTLANDS.md) to choose the right path.
 
+**Headless update · December 27** — The maintained host now runs [Outlands Headless Compatibility 1.1.1](SHARED-HOST-STATUS.md#december-27-headless-compatibility-111). Both compatibility hooks loaded and Fika registered the host. Existing players need no download for this change. The public 0.5.14 ZIP is unchanged.
+
 **For maintainers:** [Release installer v3 and regression tests](scripts/release-v3/README.md) show how the hosted release process checks the optional trader UI rule before maintenance and again after installation. The public example runs offline with synthetic files.
 
 ## Start here

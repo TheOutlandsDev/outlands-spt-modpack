@@ -41,6 +41,25 @@ entries, 52 required headless entries and an optional UI entry in each role.
 The five release tests exercise a simulated install sequence, including a package
 that changes after preflight.
 
+## Host-only updates
+
+The six additional tests in `test_release_guard.py` model the
+[headless 1.1.1 change](../../SHARED-HOST-STATUS.md#december-27-headless-compatibility-111).
+The two commands above now run 20 tests in total.
+
+Use `verify_host_change` with independently approved source and target
+releases and the expected target binary SHA-256. The checker runs both
+role checks, verifies the target bytes, computes CRC32C and compares it
+with the required host entry. It rejects changes to the player roles,
+other plugin requirements, client manifest or release identity. To
+test rollback, reverse the approvals and supply the previous binary
+and its approved hash. Both mismatched combinations must fail.
+
+The historical operator installer predates this host checksum. Keep its
+original pins for historical tests. Future releases need an explicit review
+of the current host pair and an independent rollback pair. The synthetic
+example cannot prove that the hooks activated in a running game.
+
 ## Reusing the example
 
 - [The role checker](check_direct_launch.py) uses the v3 rule with a fictional
