@@ -9,13 +9,13 @@ Play Escape from Tarkov with friends against AI in winter raids. OUTLANDS pairs 
 **[Watch the Windows setup guide for 0.5.14 (3:17)](https://youtu.be/1yRBzH8Gy5M)**  
 Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting your own server at 2:00](https://youtu.be/1yRBzH8Gy5M?t=120) or [testing your first raid at 2:40](https://youtu.be/1yRBzH8Gy5M?t=160).
 
-## Playing on the maintained server · December 27, 2026
+## Playing on the maintained server · December 28, 2026
 
 **Already set up with a matching client?** Connect Tailscale and open **SPT Launcher** directly. The server now accepts players with or without the optional trader tab fix. One Windows player passed the mod check and reached the menu this way. [What changed and how we tested it](SHARED-HOST-STATUS.md#december-27-direct-launcher-login).
 
 **Joining for the first time or changing versions?** Ask the host for the matching private setup. The maintained server now uses Fika Core 2.3.9. The public 0.5.14 package uses Fika Core 2.2.5. SPT Launcher starts the game without installing missing mods. Use the [joining guide](JOIN-OUTLANDS.md) to choose the right path.
 
-**Headless update · December 27** — The maintained host now runs [Outlands Headless Compatibility 1.1.1](SHARED-HOST-STATUS.md#december-27-headless-compatibility-111). Both compatibility hooks loaded and Fika registered the host. Existing players need no download for this change. The public 0.5.14 ZIP is unchanged.
+**Headless update · December 28** — The maintained host runs [Outlands Headless Compatibility 1.1.3](SHARED-HOST-STATUS.md#december-28-headless-compatibility-113). The fix handles Fika Headless's empty locale text during startup. Native registration and open logins passed. Existing matching players can use their normal SPT Launcher. Real raid and save acceptance remains pending.
 
 **For maintainers:** [Release installer v3 and regression tests](scripts/release-v3/README.md) show how the hosted release process checks the optional trader UI rule before maintenance and again after installation. The public example runs offline with synthetic files.
 

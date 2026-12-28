@@ -60,6 +60,30 @@ original pins for historical tests. Future releases need an explicit review
 of the current host pair and an independent rollback pair. The synthetic
 example cannot prove that the hooks activated in a running game.
 
+## Headless notice regression
+
+Run the additional portable checks from the repository root.
+
+```sh
+python3 -I -B scripts/release-v3/test_notice_guard.py
+```
+
+The nine added tests bring the portable suite to 29 checks. The startup checker requires activation, the approved host checksum, the
+pending operator notice, plugin verification and a WebSocket connection in
+order. An active hook with the old worker-thread error must fail. It also
+rejects missing, duplicate, reordered and wrong-checksum evidence.
+
+The fixtures use an invented checksum. These Python tests validate startup
+evidence. The matching private Unity/Wine tests run the authored C# guard,
+including Fika Headless's empty-text patches, against the installed game.
+The [incident record](../../SHARED-HOST-STATUS.md#december-28-headless-compatibility-113)
+explains the earlier harness gap and the attended rollback.
+
+The 1.1.3 maintainer workflow checks its current host pair and the independent
+1.1.1 recovery pair. Preserve the original v3 pins as historical evidence.
+A subsequent full-pack release requires a new review of its host and recovery
+pairs before publication.
+
 ## Reusing the example
 
 - [The role checker](check_direct_launch.py) uses the v3 rule with a fictional

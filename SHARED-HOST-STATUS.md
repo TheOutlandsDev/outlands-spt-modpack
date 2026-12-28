@@ -1,6 +1,49 @@
 # Shared game-host status
 
-Reviewed December 27, 2026. Each entry describes the service on that date.
+Reviewed December 28, 2026. Each entry describes the service on that date.
+
+## December 28 headless compatibility 1.1.3
+
+**The maintained host runs 1.1.3.** Fika verified the plugin set, the headless
+host registered Ready and logins reopened. The fresh headless log contained
+zero error lines and one pending operator notice. A connected raid, extraction,
+save reload and return to Ready remain acceptance checks.
+
+### What caused the 1.1.2 rollback
+
+Fika Headless intentionally replaces localized UI strings with empty text.
+The 1.1.2 hook loaded successfully, then rejected that empty text and called
+Fika's native dialog method on a background thread. The startup verifier
+detected the original threading error and restored the 1.1.1 DLL together
+with its matching policy before reopening logins.
+
+The first test harness suppressed Headless initialization and therefore
+omitted its locale patches. Replaying real English text still passed that
+incomplete test. The expanded test executed native Fika initialization with
+the installed plugin set and config. It reproduced an active 1.1.2 hook
+followed by an empty message and the same thread error.
+
+### The fix and regression coverage
+
+Version 1.1.3 handles empty notice text at the pinned Fika setup call and
+logs the installed English notice for the host operator. It leaves terms
+acknowledgement pending. Player and main-thread calls keep their native path.
+
+The paired Unity/Wine run detected all 52 required host plugins. Version
+1.1.2 logged one threading error. Version 1.1.3 logged the pending notice
+and zero threading errors. Both exited cleanly. The replay uses an offline
+menu and local response fixtures, so live authentication and raid behavior
+still require player tests.
+
+The release also passed 34 guard checks, 27 maintenance tests with recovery
+and rollback, and 13 checks against the installed admission validator.
+The portable [startup regression tests](scripts/release-v3/README.md#headless-notice-regression)
+cover the failed active-hook case, missing markers and wrong checksums.
+
+The host DLL and its required checksum changed together. The 43 required
+player plugins and optional trader UI retain their roles. Client downloads,
+player endpoints and AI spawn rates match the reviewed baseline. The public
+0.5.14 archive retains its original bytes.
 
 ## December 27 headless compatibility 1.1.1
 
