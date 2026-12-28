@@ -5,11 +5,13 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from test_direct_launch import encode, sample
-from release_guard import Approval, digest, verify
+from release_guard import Approval, crc32c, digest, verify, verify_host_change
 
 
-def fixture(version):
+def fixture(version, edit=None):
     doc = sample(version)
+    if edit:
+        edit(doc)
     fingerprint = doc["releaseFingerprint"]
     policy = encode(doc)
     manifest = encode({"bundleVersion": version, "releaseFingerprint": fingerprint,
@@ -74,6 +76,54 @@ class ReleaseBoundaries(unittest.TestCase):
                          approval.identity, ROLLBACK[0].canonical)
         with self.assertRaisesRegex(ValueError, "fingerprints"):
             verify(mixed, ROLLBACK[1], manifest, identity)
+
+
+HOST = "example.host.0"
+OLD, NEW = b"previous host fixture", b"replacement host fixture"
+
+
+def host_fixture(plugin, edit=None):
+    def update(doc):
+        doc["headless"]["required"][HOST] = crc32c(plugin)
+        if edit:
+            edit(doc)
+    return fixture("example-host", update)
+
+
+class PairedHostUpgrade(unittest.TestCase):
+    def test_known_crc32c(self):
+        self.assertEqual(crc32c(b"123456789"), 0xe3069283)
+
+    def test_install_and_restore(self):
+        for source, target in [(OLD, NEW), (NEW, OLD)]:
+            version = verify_host_change(host_fixture(source), host_fixture(target),
+                                         target, digest(target), HOST)
+            self.assertEqual(version, "example-host")
+
+    def test_reject_crossed_pairs(self):
+        for source, target in [(OLD, NEW), (NEW, OLD)]:
+            with self.assertRaisesRegex(ValueError, "wrong host CRC32C"):
+                verify_host_change(host_fixture(source), host_fixture(target),
+                                   source, digest(source), HOST)
+
+    def test_bad_binary_even_when_crc_matches_policy(self):
+        with self.assertRaisesRegex(ValueError, "unreviewed host plugin"):
+            verify_host_change(host_fixture(OLD), host_fixture(NEW), NEW, digest(OLD), HOST)
+
+    def test_changes_outside_host_entry(self):
+        for edit in (
+            lambda doc: doc["human"]["required"].update({HOST: 5}),
+            lambda doc: doc["headless"]["required"].pop(HOST),
+            lambda doc: doc["headless"]["required"].update({"example.host.1": 19}),
+            lambda doc: doc["human"]["required"].update({"example.player.0": True}),
+        ):
+            with self.assertRaises(ValueError):
+                verify_host_change(host_fixture(OLD), host_fixture(NEW, edit),
+                                   NEW, digest(NEW), HOST)
+
+    def test_reject_client_change(self):
+        with self.assertRaisesRegex(ValueError, "client files changed"):
+            verify_host_change(host_fixture(OLD), FORWARD, NEW, digest(NEW), HOST)
 
 
 if __name__ == "__main__":

@@ -2,6 +2,41 @@
 
 Reviewed December 27, 2026. Each entry describes the service on that date.
 
+## December 27 headless compatibility 1.1.1
+
+**For players** — Keep using SPT Launcher with your matching client. This
+update runs on the maintained host only. It leaves player requirements,
+downloads, endpoints and AI spawn rates unchanged. Outlands Headless
+Compatibility is a separate plugin from Fika Headless, which stays at 1.4.15.
+
+### Why a ready host could still miss the fix
+
+The preloader can load the game assembly from memory. Version 1.1.0 tried
+to resolve an empty file path and stopped before installing either hook.
+Fika could still verify the plugin list and connect the host. That made
+the Ready indicator alone insufficient to confirm these hooks were active.
+
+Version 1.1.1 checks the loaded game module's identity and verifies the
+original file in the managed game directory. Other dependency checks stay
+in place. The WTT hook filters one missing-player diagnostic after zone
+initialization. The LootingBots guard skips a weapon update when its owner
+or selector is unavailable during shutdown. Fika Core still handles cancellation.
+
+### What passed
+
+- The old build reproduced the error in an isolated Unity/Wine run. The
+  replacement installed both hooks, handled two simulated raid shutdowns
+  and removed its hooks on unload.
+- The maintained host started with the matching plugin and policy checksum.
+  The activation message appeared before Fika verified the plugins, connected
+  the host and reported Ready. Logins reopened.
+- A connected raid still needs to confirm map behavior, extraction, save
+  reload and readiness for a second raid. These checks establish startup
+  behavior only. No FPS improvement or fix for invisible AI is claimed.
+
+Maintainers can [test the host plugin and policy together](scripts/release-v3/README.md#host-only-updates)
+using synthetic files. The hosted change does not update the public archive.
+
 ## December 27 direct launcher login
 
 After the December 26 rollback, the maintained service moved to the matched
