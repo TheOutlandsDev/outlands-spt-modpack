@@ -23,6 +23,19 @@ a profile and appeared online. The headless host passed 52 of 52 checks.
 A second player, a shared raid, extraction and save reload remain separate
 tests. See the [player instructions](JOIN-OUTLANDS.md#update-a-matching-client).
 
+### Preventing a repeat in future releases
+
+An old build preview could restore the mandatory UI rule. The staged v3
+installer checks the final forward and rollback policies before maintenance,
+then verifies the installed policy before startup and publication. It accepted
+the corrected release and refused the earlier package in preflight. All 18
+operator tests passed in scratch. The current service stayed online with
+unchanged player endpoints and AI spawn rates. The checks apply to releases
+that use v3. Earlier installers remain unchanged.
+
+[Run the portable regression tests](scripts/release-v3/README.md) with
+synthetic data. The public 0.5.14 package and its checksum are unchanged.
+
 ## December 26 SPT update and restore
 
 At this checkpoint the maintained SPT 4.0.13 service returned to its previous Fika
