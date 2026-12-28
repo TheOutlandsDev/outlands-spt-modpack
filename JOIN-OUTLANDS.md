@@ -1,15 +1,37 @@
 # Join the maintained Outlands SPT server
 
-Use the **0.5.14 Client** setup on Windows. You need your own legitimate copy of
-Escape from Tarkov and a separate, working **SPT 4.0.13 / EFT 0.16.9.40087**
-installation. Outlands pins Fika Core to **2.2.5**. For a server you run yourself,
-see the [SelfHost guide](SELF-HOSTING.md).
+## Update a matching client
+
+**Already on the host’s current setup?** Connect Tailscale and open **SPT Launcher**.
+Select your usual profile. A missing `outlands.trader.tab-lifetime` UI fix alone
+no longer blocks a player on the maintained server. Without the fix you may
+still hit the post-raid trader tab problem.
+
+**Need an update?** Close the game and launcher. Use the host-approved
+**Play Outlands** shortcut for a compatible managed update. SPT Launcher
+does not download or repair files. If the updater reports an incompatible
+base, stop and check which build the host requires.
+
+**Still seeing a client mismatch?** Send the maintainer the time of the
+attempt and only the relevant FikaModHandler error in private. The maintainer
+can compare missing, mismatched and unexpected plugins with the active rules.
+Keep profile data, connection details and full logs private. Do not remove
+required mods or copy DLLs from another release.
 
 ## Set up a new client
 
-1. Request SPT access in [Outlands Discord](https://discord.gg/cNqhhUdFW).
-   The maintainer approves access and privately supplies the necessary
-   [Tailscale](https://tailscale.com/download) access and connection files.
+Request access through [Outlands Discord](https://discord.gg/cNqhhUdFW).
+You need a legitimate copy of Escape from Tarkov and a separate working
+**SPT 4.0.13 / EFT 0.16.9.40087** installation. The maintained server uses
+**Fika Core 2.3.9** as of December 27. Obtain the matching private client
+instructions and connection files from the maintainer before installing.
+
+## Public 0.5.14 setup for matching groups
+
+The following steps apply only if your host confirms **0.5.14 / Fika Core 2.2.5**.
+For a server you run yourself, see the [SelfHost guide](SELF-HOSTING.md).
+
+1. Confirm your host’s private connection and Tailscale requirements.
 2. Get [Client + SelfHost 0.5.14](README.md#current-download). Extract the ZIP
    outside your game folders and close the game and launchers. Some bundled
    notes refer to 0.5.9. Use the 0.5.14 steps on this page.
@@ -29,14 +51,6 @@ see the [SelfHost guide](SELF-HOSTING.md).
    creates that shortcut. The included shortcut installer also supports a
    matching existing Client setup. Play Outlands verifies the managed client,
    brings changed or missing files up to date, and opens SPT Launcher.
-
-## Update a matching client
-
-Use **Play Outlands** for subsequent sessions. If it reports a missing profile,
-contact the maintainer. If it reports an old or incompatible base, return to
-the 0.5.14 Client installer with a supported SPT copy. Unknown DLLs and failed
-integrity checks need review before you proceed. Keep private connection
-details, profile data, access screenshots and full logs out of public issues.
 
 ## Load your first shared raid
 
