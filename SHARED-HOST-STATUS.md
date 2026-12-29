@@ -1,6 +1,24 @@
 # Shared game-host status
 
-Reviewed December 28, 2026. Each entry describes the service on that date.
+Reviewed December 29, 2026. Each entry describes the service on that date.
+
+## December 29 winter and New Year's
+
+The maintained co-op host has year-round snow and mortars. Eligible raids
+have a 35% mortar roll. The existing Factory and Labs mortar exclusions
+remain in effect. New Year's runs through January 3 with Santa, Christmas
+and the Frostbite event off.
+
+The merged locations response confirmed one 10% Goons roll on each of the
+11 enabled normal maps and 50% rolls for regular boss waves where present.
+Special scripted encounters retain their own rules. Configured chances
+remain subject to raid spawn rules and do not guarantee encounters.
+
+The backend and headless restarted successfully, headless registered, and
+player admission reopened. A connected raid is still needed to confirm
+player-side effects and spawn behavior on the new maps. These settings
+apply to the maintained host. The public 0.5.14 Client + SelfHost download
+is the earlier release.
 
 ## December 28 headless compatibility 1.1.3
 

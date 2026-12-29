@@ -17,6 +17,8 @@ Jump to [joining a squad at 0:50](https://youtu.be/1yRBzH8Gy5M?t=50), [hosting y
 
 **Headless update · December 28** — The maintained host runs [Outlands Headless Compatibility 1.1.3](SHARED-HOST-STATUS.md#december-28-headless-compatibility-113). The fix handles Fika Headless's empty locale text during startup. Native registration and open logins passed. Existing matching players can use their normal SPT Launcher. Real raid and save acceptance remains pending.
 
+**Hosted raid update · December 29** — Snow and mortars are enabled year-round. New Year’s is active through January 3 with Santa, Christmas and Frostbite off. Goons have one 10% roll per raid on every enabled normal map. Regular boss waves have a 50% roll. [Hosted settings and verification](SHARED-HOST-STATUS.md#december-29-winter-and-new-years).
+
 **For maintainers:** [Release installer v3 and regression tests](scripts/release-v3/README.md) show how the hosted release process checks the optional trader UI rule before maintenance and again after installation. The public example runs offline with synthetic files.
 
 ## Start here
